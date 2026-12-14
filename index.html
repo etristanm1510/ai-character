@@ -281,7 +281,7 @@ function buildStatic(tod) {
   // meadow
   g.fillStyle = "#7cc04f";
   for (let x = 0; x < 200; x++) { const h = 53 + Math.round(2 * Math.sin(x / 22 + 1)); g.fillRect(x, h, 1, 60); }
-  for (let i = 0; i < 500; i++) { g.fillStyle = r() < .5 ? "#6fae4b" : "#efe2bd"; g.fillRect(Math.floor(r() * 200), 56 + Math.floor(r() * 50), 1, 1); }
+  for (let i = 0; i < 500; i++) { g.fillStyle = r() < .5 ? "#6fae4b" : "#8fd060"; g.fillRect(Math.floor(r() * 200), 56 + Math.floor(r() * 50), 1, 1); }
   // grass tufts
   g.fillStyle = "#5b9a3c";
   for (let i = 0; i < 40; i++) { const x = Math.floor(r() * 200), y = 58 + Math.floor(r() * 46); g.fillRect(x, y, 1, 2); g.fillRect(x - 1, y + 1, 1, 1); g.fillRect(x + 1, y + 1, 1, 1); }
