@@ -574,7 +574,7 @@ async function render() {
   const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "#";
   const trips = (web.log || []).slice().reverse();
   if (!trips.length) {
-    $("web").innerHTML = `<p class="empty">Every few hours the internet opens up and ${name} can choose to go exploring: searching for whatever they're curious about and reading the pages they pick. No trips yet.</p>`;
+    $("web").innerHTML = `<p class="empty">Whenever ${name} wakes up, they can choose to go exploring: searching for whatever they're curious about and reading the pages they pick. No trips yet.</p>`;
   } else {
     const t = trips[0];
     $("web").innerHTML =
