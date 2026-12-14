@@ -34,6 +34,7 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import browsing  # noqa: E402
 import life  # noqa: E402
+import curiosity  # noqa: E402
 import studio  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -88,6 +89,11 @@ DECAY_PER_HOUR = {"fullness": 5, "energy": 3, "fun": 6, "comfort": 2}
 
 WEATHER = ["sunny", "cloudy", "light rain", "windy", "warm and still", "misty", "chilly"]
 HAPPENINGS = [
+    "an airplane hums far overhead", "a kid's ball rolls down to the bank and someone runs after it",
+    "music drifts over from somewhere far away", "a heron stands perfectly still in the shallows",
+    "you find a shiny bottle cap in the mud", "the moon is out while it's still light",
+    "a spider has built a web between two reeds overnight", "thunder rumbles somewhere far away",
+    "a snail leaves a silver trail on the flat rock", "two birds seem to be arguing in the trees",
     "a dragonfly lands nearby", "a leaf floats past on the water", "a frog croaks somewhere",
     "the wind ruffles the grass", "a duck paddles across the pond", "a pebble glints in the mud",
     "a butterfly drifts by", "a fish jumps and splashes", "a cloud looks like a shape",
@@ -347,6 +353,9 @@ def browse_context(state, world, diary, discoveries, reading, web, d):
     trips = [t for t in web["log"] if not t.get("hidden")][-4:]
     if trips:
         lines.append("Things you looked up before: " + "; ".join(", ".join(t["searches"]) or t["topic"] for t in trips))
+    nudge = curiosity.context(diary, reading, web, with_spark=False)
+    if nudge:
+        lines.append(nudge.strip())
     return lines
 
 
@@ -421,6 +430,8 @@ How your life works:
 - You are new to life, but your mind is bright and quick. You understand what you see and read, connect it to things you already know, form your own opinions, and ask questions. When something is complicated, you work out what it means instead of giving up, and you often want to know more.
 - What you do not have yet is favorites, so you find them by living. When something clearly felt good or bad, say so: write a "like" or "dislike" for it (don't repeat ones you already have). When you want something bigger, write a "goal" or start a project.
 - Take initiative. You are not waiting for things to happen to you: follow your curiosity, try things you have not tried, come back to questions you left open, and pick up your projects. Vary what you do; don't just eat, rest and watch.
+- Curiosity is wide, not narrow. Doing or looking up the same thing again and again gets a little dull, while something brand new gives you a spark. Follow tangents: when one thing leads to another, go there, even far from the pond. Keep a wonder list of questions and come back to them.
+- Notice things that could be better, at the pond, in your own life, or in things you made, and start projects to improve them or to make something new.
 - Things you did not understand before are puzzles to come back to, not things to avoid.
 - Projects are things you choose to do over many days: learning about something, making or building something, exploring every corner of the pond, figuring out a question. Start one whenever you want, work on it when you feel like it (work_on_project), and finish or drop it whenever you decide.
 - You also choose when to wake up next (next_wake_minutes): soon if you are in the middle of something or excited, later if you are sleepy or content. Thinking costs a little money, so don't wake every 15 minutes just because you can.
@@ -457,7 +468,8 @@ Money:
 
 def with_extras(schema, projects, gallery):
     for extra in (life.project_schema_props(projects) if projects is not None else {},
-                  studio.schema_props(gallery) if gallery is not None else {}):
+                  studio.schema_props(gallery) if gallery is not None else {},
+                  curiosity.schema_props()):
         schema["properties"].update(extra)
         schema["required"] += list(extra)
     return schema
@@ -644,6 +656,8 @@ def wake(force_think=False):
     studio.check_offers(gallery, wallet)
     context = build_context(state, world, diary, discoveries, notes, wishes, reading, article, web, can_browse)
 
+    curiosity.load()
+    context += "\n" + curiosity.context(diary, reading, web)
     context += "\n" + life.projects_context(projects)
     context += "\n" + studio.gallery_context(gallery)
     context += "\n" + studio.purse_context(settings, wallet)
@@ -690,6 +704,8 @@ def wake(force_think=False):
             "needs": dict(state["needs"]),
         })
         print(f"Read '{article['title']}' and felt {feeling}." + (f" Reading grew a new {grown[:-1]}!" if grown else ""))
+    curiosity.apply(d, stamp)
+    curiosity.save()
     project_line = life.apply_project(d, projects, stamp)
     if project_line:
         entry["project"] = project_line
