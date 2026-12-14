@@ -5,5 +5,7 @@
   "price_per_million_input_usd": 0.10,
   "price_per_million_output_usd": 0.50,
   "max_visitor_notes_per_wake": 3,
-  "max_visitor_note_length": 500
+  "max_visitor_note_length": 500,
+  "read_every_hours": 2,
+  "reading_max_chars": 1200
 }

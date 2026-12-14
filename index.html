@@ -68,7 +68,17 @@
   .card h2 canvas { width:24px; height:24px; image-rendering:pixelated; }
   .card .body { padding: 0 16px; }
   .h-feel h2 { background:#e9795d; } .h-disc h2 { background:#5b9a3c; } .h-talk h2 { background:#4f8fc9; }
-  .h-wish h2 { background:#c08a2e; } .h-diary h2 { background:#8a5a9e; }
+  .h-wish h2 { background:#c08a2e; } .h-diary h2 { background:#8a5a9e; } .h-read h2 { background:#3f9a8f; }
+  .read-now { padding: 2px 0 10px; }
+  .read-now .title { font-weight:700; font-size:1.1rem; color:var(--ink); }
+  .read-now .snip { color:var(--muted); font-size:.92rem; margin:4px 0 8px; padding-left:10px; border-left:4px solid #cfe7e2; }
+  .feel-tag { display:inline-block; background:#3f9a8f; color:#fff; padding:1px 8px; font-size:.85rem; margin-right:6px; }
+  .feel-tag.neg { background:#9a7a6a; }
+  .older { border-top:3px dashed #e0c9a4; padding-top:8px; }
+  .older li { padding:2px 0; }
+  .topics { display:flex; flex-wrap:wrap; gap:6px; margin-top:4px; }
+  .topics span { background:#e6f4f1; padding:1px 8px; font-size:.9rem; box-shadow:0 0 0 2px #3f9a8f; }
+  a.wk { color:#2f7d73; }
 
   .bar { display:grid; grid-template-columns: 82px 1fr 34px; align-items:center; gap:10px; margin:8px 0; }
   .blocks { display:grid; grid-template-columns: repeat(10, 1fr); gap:3px; }
@@ -136,11 +146,12 @@
       <section class="px card h-wish"><h2><canvas data-icon="star" width="8" height="8"></canvas>Wishes</h2><div class="body" id="wishes"></div></section>
     </div>
     <div class="col">
+      <section class="px card h-read"><h2><canvas data-icon="page" width="8" height="8"></canvas>Reading nook</h2><div class="body" id="reading"></div></section>
       <section class="px card h-diary"><h2><canvas data-icon="book" width="8" height="8"></canvas>Diary</h2><div class="diary-page" id="diary"></div></section>
     </div>
   </div>
 
-  <footer>Hoops lives here on their own, waking up about once an hour. This page shows their memory as it is right now.</footer>
+  <footer>Hoops lives here on their own, waking up about once an hour and reading a little Wikipedia every couple of hours. This page shows their memory as it is right now.</footer>
 </main>
 
 <script>
@@ -157,6 +168,7 @@ const PLACES = {
 const ACTION_WORDS = {
   eat: "eating", sleep: "sleeping", rest: "resting", swim: "swimming", mud_bath: "having a mud bath",
   wander: "wandering", explore_closely: "exploring", play: "playing", watch: "watching", make_something: "making something",
+  read: "reading",
 };
 const NEED_LABELS = { fullness: "Full", energy: "Energy", fun: "Fun", comfort: "Comfort" };
 const NEED_COLORS = { fullness: "#7cc04f", energy: "#f2c14e", fun: "#e9795d", comfort: "#6fb3e8" };
@@ -196,8 +208,9 @@ const ICONS = {
   letter: ["........","oooooooo","oWwwwwWo","owWwwWwo","owwWWwwo","owwwwwwo","oooooooo","........"],
   star:   ["...oo...","...yy...","oooyyooo",".oyyyyo.","..oyyo..",".oyooyo.",".oo..oo.","........"],
   book:   ["oooooooo","oppppwpo","oppppwpo","oppppwpo","oppppwpo","oppppwpo","oooooooo","........"],
+  page:   [".ooooo..","owwwwoo.","owkkwwwo","owwwwwwo","owkkkkwo","owwwwwwo","owkkkwwo","oooooooo"],
 };
-const ICON_PAL = { o:"#3b2417", r:"#ff6b6b", R:"#ffb3b3", g:"#7cc04f", G:"#c6ee9b", W:"#c98f63", w:"#fffaf0", y:"#ffd84d", p:"#f4a7c5" };
+const ICON_PAL = { o:"#3b2417", r:"#ff6b6b", R:"#ffb3b3", g:"#7cc04f", G:"#c6ee9b", W:"#c98f63", w:"#fffaf0", y:"#ffd84d", p:"#f4a7c5", k:"#7a5c45" };
 
 function blit(ctx, rows, pal, x, y, { flip = false, rise = 0, riseBelow = 12, swap = null } = {}) {
   const w = rows[0].length;
@@ -381,9 +394,9 @@ function showBubble(state) {
 
 async function main() {
   drawIcons();
-  const [state, diary, disc, notes, wishes] = await Promise.all([
+  const [state, diary, disc, notes, wishes, reading] = await Promise.all([
     get("state.json", null), get("diary.json", []), get("discoveries.json", { likes: [], dislikes: [], goals: [], self_changes: [] }),
-    get("notes.json", []), get("wishes.json", []),
+    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }),
   ]);
   $("noteLink").href = `https://github.com/${REPO}/issues/new?template=note-for-hoops.yml`;
   const last = diary[diary.length - 1];
@@ -422,6 +435,24 @@ async function main() {
   $("diary").innerHTML = diary.length ? diary.slice(-40).reverse().map(e =>
     `<div class="entry"><div class="meta">${when(e.time)} · ${esc(e.time_of_day)} · ${esc(e.weather)} · ${ACTION_WORDS[e.action] || esc(e.action)} ${PLACES[e.place]?.label || ""}</div>${esc(e.diary)}</div>`).join("")
     : `<p class="empty" style="margin:0;padding:2px 0 4px">The diary is still empty. ${name} is brand new.</p>`;
+
+  const NEG = ["bored", "uneasy", "disliked it", "confused"];
+  const wiki = r => /^https:\/\/[a-z-]+\.wikipedia\.org\//.test(r.url || "") ? r.url : `https://en.wikipedia.org/wiki/${encodeURIComponent(r.title)}`;
+  const reads = (reading.log || []).slice().reverse();
+  const favs = Object.entries(reading.topics || {}).filter(([, v]) => v.score > 0).sort((a, b) => b[1].score - a[1].score).slice(0, 8);
+  if (!reads.length) {
+    $("reading").innerHTML = `<p class="empty">About every two hours ${name} finds a page from Wikipedia and reads a little of it. Nothing read yet.</p>`;
+  } else {
+    const r = reads[0];
+    $("reading").innerHTML =
+      `<div class="read-now"><div class="meta">${when(r.time)} · ${r.chosen_topic ? `went looking for more about <i>${esc(r.chosen_topic)}</i>` : "a random page"}</div>` +
+      `<a class="title wk" href="${esc(wiki(r))}" target="_blank" rel="noopener">${esc(r.title)}</a>` +
+      `<div class="snip">${esc(r.summary)}</div>` +
+      `<div><span class="feel-tag${NEG.includes(r.feeling) ? " neg" : ""}">${esc(r.feeling)}</span><b>${name}:</b> ${esc(r.reaction)}</div></div>` +
+      (reads.length > 1 ? `<div class="older"><div class="sublabel">Read before</div><ul class="plain">${reads.slice(1, 7).map(o =>
+        `<li><a class="wk" href="${esc(wiki(o))}" target="_blank" rel="noopener">${esc(o.title)}</a> <span class="meta">· ${esc(o.feeling)}</span></li>`).join("")}</ul></div>` : "") +
+      (favs.length ? `<div class="sublabel">Topics ${name} enjoys</div><div class="topics">${favs.map(([t]) => `<span>${esc(t)}</span>`).join("")}</div>` : "");
+  }
 
   const answered = notes.filter(n => n.reply).slice(-10).reverse();
   $("notes").innerHTML = answered.length ? answered.map(n =>
