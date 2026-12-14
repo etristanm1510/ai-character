@@ -1,6 +1,23 @@
 {
-  "last_read": null,
+  "last_read": "2026-12-14T21:23:54+00:00",
   "want_to_learn": "",
-  "topics": {},
-  "log": []
+  "topics": {
+    "marriage laws": {
+      "score": 0,
+      "reads": 1,
+      "became": ""
+    }
+  },
+  "log": [
+    {
+      "time": "2026-12-14T21:23:54+00:00",
+      "title": "1998 Hawaii Amendment 2",
+      "url": "https://en.wikipedia.org/wiki/1998_Hawaii_Amendment_2",
+      "summary": "Constitutional Amendment 2 of 1998 amended the Constitution of Hawaii, granting the state legislature the power to prevent same-sex marriage from being conducted or recognized in Hawaii.  Amendment 2 was the first constitutional amendment adopted in the United States that specifically targeted same-",
+      "topic": "marriage laws",
+      "feeling": "confused",
+      "reaction": "The page was full of big words about rules and people who love each other, and I could not really follow it. It made me feel a little uneasy, like when something is loud and I do not know why. I think I will leave the big book alone for now and play in the mud.",
+      "chosen_topic": ""
+    }
+  ]
 }

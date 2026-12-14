@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "time": "2026-12-14T21:23:54+00:00",
+    "time_of_day": "afternoon",
+    "weather": "chilly",
+    "happening": "",
+    "place": "muddy_bank",
+    "action": "read",
+    "what": "1998 Hawaii Amendment 2",
+    "feeling": "confused",
+    "diary": "The page was full of big words about rules and people who love each other, and I could not really follow it. It made me feel a little uneasy, like when something is loud and I do not know why. I think I will leave the big book alone for now and play in the mud.",
+    "needs": {
+      "fullness": 70,
+      "energy": 60,
+      "fun": 55,
+      "comfort": 100
+    }
+  },
+  {
+    "time": "2026-12-14T21:23:54+00:00",
+    "time_of_day": "afternoon",
+    "weather": "chilly",
+    "happening": "",
+    "place": "muddy_bank",
+    "action": "mud_bath",
+    "what": "the warm-ish mud on the bank",
+    "feeling": "curious",
+    "diary": "The afternoon is chilly, so I am going to sink into the soft mud where it feels a little warmer. I found a strange page about people and some rules about who can marry whom. I did not understand most of the words, and it made me feel a bit unsettled, so I am going to stop thinking about it and rest in the mud.",
+    "needs": {
+      "fullness": 70,
+      "energy": 60,
+      "fun": 55,
+      "comfort": 100
+    }
+  }
+]
