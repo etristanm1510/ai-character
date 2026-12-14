@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-14T22:01:04+00:00",
-  "wakes": 4,
+  "last_wake": "2026-12-14T22:13:10+00:00",
+  "wakes": 5,
   "place": "grass",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "Emilio wants me to find things I like, and the sweet smell by the reeds is a good place to start.",
+  "thought": "Emilio wants me to look at things I might like, so I will start with soccer and see what it is.",
   "needs": {
-    "fullness": 99,
-    "energy": 50,
-    "fun": 77,
+    "fullness": 98,
+    "energy": 43,
+    "fun": 96,
     "comfort": 99
   },
-  "next_wake": "2026-12-14T22:31:04+00:00",
+  "next_wake": "2026-12-14T22:43:10+00:00",
   "chose_to_sleep_minutes": 30
 }

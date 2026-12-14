@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-14T22:01:04+00:00",
+  "last_browse": "2026-12-14T22:13:10+00:00",
   "month": "2026-12",
-  "searches_this_month": 2,
+  "searches_this_month": 4,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -16,6 +16,21 @@
       "topic": "ponds and capybaras",
       "curious_next": "do insects follow the sweet smell of reeds",
       "time": "2026-12-14T22:01:04+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "soccer, then movies, just to see what I like",
+      "searches": [
+        "what is soccer history rules",
+        "how movies are made explained"
+      ],
+      "pages": [],
+      "found": "Soccer started as a set of rough, different rules at English schools, and it took years of agreements (the 1848 Cambridge rules, then the 1863 Football Association) before one standard game existed. Its rules kept changing afterward: the offside rule was loosened, penalty kicks came in, and yellow and red cards arrived in 1970. Movies are made in stages, from writing the script and casting, through filming, to editing and adding sound, and the scenes are often shot out of order.",
+      "reaction": "I expected soccer to be simple, but it turns out the rules were argued over and rewritten many times, which makes it feel more like a living thing than a game with fixed edges. The idea that a movie is built from pieces shot in the wrong order, then stitched into a story, surprised me even more. I liked how both topics are about people agreeing on something together. I still cannot tell if I would enjoy running after a ball or sitting still to watch a story, so I will need to try both. Why do people keep changing the rules of games they already love?",
+      "feeling": "liked it",
+      "topic": "games and movies",
+      "curious_next": "how a ball game feels to play, watching a story unfold",
+      "time": "2026-12-14T22:13:10+00:00",
       "grew": ""
     }
   ]
