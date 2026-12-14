@@ -32,5 +32,22 @@
       "fun": 55,
       "comfort": 100
     }
+  },
+  {
+    "time": "2026-12-14T21:38:30+00:00",
+    "time_of_day": "afternoon",
+    "weather": "chilly",
+    "happening": "a leaf floats past on the water",
+    "place": "muddy_bank",
+    "action": "watch",
+    "what": "a leaf floating past on the pond",
+    "feeling": "curious, calm",
+    "diary": "The chilly air makes the mud feel warm around my belly, so I stay put and watch a leaf drift across the water. It turns slowly, as if it has nowhere to be, and I wonder what it would feel like to float like that. Watching it helps the uneasy feeling from the big book fade a little.",
+    "needs": {
+      "fullness": 69,
+      "energy": 59,
+      "fun": 60,
+      "comfort": 100
+    }
   }
 ]

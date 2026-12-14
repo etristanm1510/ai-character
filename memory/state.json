@@ -2,16 +2,16 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-14T21:23:54+00:00",
-  "wakes": 1,
+  "last_wake": "2026-12-14T21:38:30+00:00",
+  "wakes": 2,
   "place": "muddy_bank",
-  "doing": "mud_bath",
-  "feeling": "curious",
-  "thought": "The mud is soft, and I want to be cozy before the chill gets worse.",
+  "doing": "watch",
+  "feeling": "curious, calm",
+  "thought": "Where is that leaf going, and does it know it is moving?",
   "needs": {
-    "fullness": 70,
-    "energy": 60,
-    "fun": 55,
+    "fullness": 69,
+    "energy": 59,
+    "fun": 60,
     "comfort": 100
   }
 }
