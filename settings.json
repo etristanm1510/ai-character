@@ -8,5 +8,11 @@
   "max_visitor_note_length": 500,
   "read_every_hours": 2,
   "reading_max_chars": 1200,
-  "max_owner_note_length": 4000
+  "max_owner_note_length": 4000,
+  "browse_every_hours": 4,
+  "browse_max_searches": 2,
+  "browse_max_pages": 3,
+  "browse_page_max_tokens": 4000,
+  "max_web_searches_per_month": 100,
+  "price_per_web_search_usd": 0.01
 }

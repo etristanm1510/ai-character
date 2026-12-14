@@ -72,6 +72,10 @@
   .card .body { padding: 0 16px; }
   .h-feel h2 { background:#e9795d; } .h-disc h2 { background:#5b9a3c; } .h-talk h2 { background:#4f8fc9; }
   .h-wish h2 { background:#c08a2e; } .h-diary h2 { background:#8a5a9e; } .h-read h2 { background:#3f9a8f; }
+  .h-web h2 { background:#5b6fc2; }
+  .feel-tag.web-tag { background:#5b6fc2; }
+  .search-chip { display:inline-block; background:#e8ebf8; padding:1px 8px; margin:2px 4px 2px 0; font-size:.9rem; box-shadow:0 0 0 2px #5b6fc2; }
+  a.wb { color:#3e51a3; }
   .read-now { padding: 2px 0 10px; }
   .read-now .title { font-weight:700; font-size:1.1rem; color:var(--ink); }
   .read-now .snip { color:var(--muted); font-size:.92rem; margin:4px 0 8px; padding-left:10px; border-left:4px solid #cfe7e2; }
@@ -153,11 +157,12 @@
         </div>
       </section>
       <section class="px card h-read"><h2><canvas data-icon="page" width="8" height="8"></canvas>Reading nook</h2><div class="body" id="reading"></div></section>
+      <section class="px card h-web"><h2><canvas data-icon="globe" width="8" height="8"></canvas>Web wanderings</h2><div class="body" id="web"></div></section>
       <section class="px card h-diary"><h2><canvas data-icon="book" width="8" height="8"></canvas>Diary</h2><div class="diary-page" id="diary"></div></section>
     </div>
   </div>
 
-  <footer>Hoops lives here on their own, waking up about once an hour and reading a little Wikipedia every couple of hours. This page shows their memory as it is right now.</footer>
+  <footer>Hoops lives here on their own, waking up about once an hour and reading a little Wikipedia every couple of hours, and now and then choosing to explore the web on their own. This page shows their memory as it is right now.</footer>
 </main>
 
 <script>
@@ -174,7 +179,7 @@ const PLACES = {
 const ACTION_WORDS = {
   eat: "eating", sleep: "sleeping", rest: "resting", swim: "swimming", mud_bath: "having a mud bath",
   wander: "wandering", explore_closely: "exploring", play: "playing", watch: "watching", make_something: "making something",
-  read: "reading",
+  read: "reading", browse_web: "exploring the web",
 };
 const NEED_LABELS = { fullness: "Full", energy: "Energy", fun: "Fun", comfort: "Comfort" };
 const NEED_COLORS = { fullness: "#7cc04f", energy: "#f2c14e", fun: "#e9795d", comfort: "#6fb3e8" };
@@ -215,8 +220,9 @@ const ICONS = {
   star:   ["...oo...","...yy...","oooyyooo",".oyyyyo.","..oyyo..",".oyooyo.",".oo..oo.","........"],
   book:   ["oooooooo","oppppwpo","oppppwpo","oppppwpo","oppppwpo","oppppwpo","oooooooo","........"],
   page:   [".ooooo..","owwwwoo.","owkkwwwo","owwwwwwo","owkkkkwo","owwwwwwo","owkkkwwo","oooooooo"],
+  globe:  ["..oooo..",".obbgbo.","obggbbbo","obbgggbo","obbbggbo","obgbbbbo",".obbgbo.","..oooo.."],
 };
-const ICON_PAL = { o:"#3b2417", r:"#ff6b6b", R:"#ffb3b3", g:"#7cc04f", G:"#c6ee9b", W:"#c98f63", w:"#fffaf0", y:"#ffd84d", p:"#f4a7c5", k:"#7a5c45" };
+const ICON_PAL = { o:"#3b2417", r:"#ff6b6b", R:"#ffb3b3", g:"#7cc04f", G:"#c6ee9b", W:"#c98f63", w:"#fffaf0", y:"#ffd84d", p:"#f4a7c5", k:"#7a5c45", b:"#8fc6f0" };
 
 function blit(ctx, rows, pal, x, y, { flip = false, rise = 0, riseBelow = 12, swap = null } = {}) {
   const w = rows[0].length;
@@ -505,9 +511,9 @@ function rememberSeen(state) {
 }
 
 async function render() {
-  const [state, diary, disc, notes, wishes, reading] = await Promise.all([
+  const [state, diary, disc, notes, wishes, reading, web] = await Promise.all([
     get("state.json", null), get("diary.json", []), get("discoveries.json", { likes: [], dislikes: [], goals: [], self_changes: [] }),
-    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }),
+    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }),
   ]);
   $("noteLink").href = `https://github.com/${REPO}/issues/new?template=note-for-hoops.yml`;
   const last = diary[diary.length - 1];
@@ -561,6 +567,23 @@ async function render() {
       (reads.length > 1 ? `<div class="older"><div class="sublabel">Read before</div><ul class="plain">${reads.slice(1, 7).map(o =>
         `<li><a class="wk" href="${esc(wiki(o))}" target="_blank" rel="noopener">${esc(o.title)}</a> <span class="meta">· ${esc(o.feeling)}</span></li>`).join("")}</ul></div>` : "") +
       (favs.length ? `<div class="sublabel">Topics ${name} enjoys</div><div class="topics">${favs.map(([t]) => `<span>${esc(t)}</span>`).join("")}</div>` : "");
+  }
+
+  const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "#";
+  const trips = (web.log || []).slice().reverse();
+  if (!trips.length) {
+    $("web").innerHTML = `<p class="empty">Every few hours the internet opens up and ${name} can choose to go exploring: searching for whatever they're curious about and reading the pages they pick. No trips yet.</p>`;
+  } else {
+    const t = trips[0];
+    $("web").innerHTML =
+      `<div class="read-now"><div class="meta">${when(t.time)}${t.wanted && !t.hidden ? ` · wanted to find out: <i>${esc(t.wanted)}</i>` : ""}</div>` +
+      (t.searches?.length ? `<div>${t.searches.map(q => `<span class="search-chip">🔍 ${esc(q)}</span>`).join("")}</div>` : "") +
+      (t.pages?.length ? `<ul class="plain" style="margin:6px 0">${t.pages.map(p => `<li><a class="wb" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener nofollow">${esc(p.title)}</a></li>`).join("")}</ul>` : "") +
+      (t.found ? `<div class="snip">${esc(t.found)}</div>` : "") +
+      `<div><span class="feel-tag web-tag${NEG.includes(t.feeling) ? " neg" : ""}">${esc(t.feeling)}</span><b>${name}:</b> ${esc(t.reaction)}</div>` +
+      (t.curious_next ? `<div class="meta" style="margin-top:6px">Wants to look up next: ${esc(t.curious_next)}</div>` : "") + `</div>` +
+      (trips.length > 1 ? `<div class="older"><div class="sublabel">Earlier trips</div><ul class="plain">${trips.slice(1, 7).map(o =>
+        `<li>${o.hidden ? "a trip that went somewhere not nice" : esc((o.searches || []).join(", ") || o.topic)} <span class="meta">· ${esc(o.feeling)}</span></li>`).join("")}</ul></div>` : "");
   }
 
   const mail = notes.slice(-15).reverse();
