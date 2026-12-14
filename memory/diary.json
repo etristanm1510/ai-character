@@ -49,5 +49,22 @@
       "fun": 60,
       "comfort": 100
     }
+  },
+  {
+    "time": "2026-12-14T21:45:30+00:00",
+    "time_of_day": "afternoon",
+    "weather": "sunny",
+    "happening": "",
+    "place": "grass",
+    "action": "eat",
+    "what": "soft green grass blades near the edge of the open patch",
+    "feeling": "hungry but calm",
+    "diary": "The mud has warmed my belly, but my tummy is starting to ask for food, so I am going to walk up onto the open grass and nibble. Grass is cool and damp and easy to chew, and chewing keeps my mind from wandering back to the strange pages. I wonder how many blades of grass a creature my size needs to feel full.",
+    "needs": {
+      "fullness": 100,
+      "energy": 57,
+      "fun": 59,
+      "comfort": 100
+    }
   }
 ]
