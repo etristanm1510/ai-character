@@ -38,6 +38,8 @@ MIN_PRICE, MAX_PRICE = 0.5, 50.0
 # ---------------------------------------------------------------- money
 
 def new_wallet_fields(wallet):
+    wallet["note"] = ("Emilio pays for Hoops's thinking. Money Hoops earns (earned_usd) is used after Emilio's "
+                      "monthly allowance runs out. Hoops cannot buy anything; wishes and sale offers need Emilio's approval.")
     wallet.setdefault("earned_usd", 0)
     wallet.setdefault("own_spent_usd", 0)
     wallet.setdefault("earnings", [])
