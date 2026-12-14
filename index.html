@@ -603,9 +603,9 @@ function rememberSeen(state) {
 }
 
 async function render() {
-  const [state, diary, disc, notes, wishes, reading, web, proj, gal, wallet] = await Promise.all([
+  const [state, diary, disc, notes, wishes, reading, web, proj, wonders, gal, wallet] = await Promise.all([
     get("state.json", null), get("diary.json", []), get("discoveries.json", { likes: [], dislikes: [], goals: [], self_changes: [] }),
-    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }), get("projects.json", { projects: [] }), get("gallery.json", { works: [] }), get("wallet.json", {}),
+    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }), get("projects.json", { projects: [] }), get("wonders.json", { open: [] }), get("gallery.json", { works: [] }), get("wallet.json", {}),
   ]);
   $("noteLink").href = `https://github.com/${REPO}/issues/new?template=note-for-hoops.yml`;
   setupNoteBox();
@@ -699,6 +699,7 @@ async function render() {
       `<div class="note"><b>${esc(p.title)}</b><div class="meta">started ${when(p.started)}${p.why ? ` · because ${esc(p.why)}` : ""}</div>` +
       (p.log.length ? `<ul class="plain">${p.log.slice(-4).reverse().map(l => `<li>${esc(l.note)} <span class="meta">${when(l.time)}</span></li>`).join("")}</ul>` : "") + `</div>`).join("")
     : `<p class="empty">No projects yet. When ${name} wants to do something bigger than one moment, it shows up here.</p>`) +
+    ((wonders.open || []).length ? `<div class="sublabel">Wonder list</div><ul class="plain">${wonders.open.slice(-8).reverse().map(w => `<li>${esc(w.q)}</li>`).join("")}</ul>` : "") +
     (past.length ? `<div class="sublabel">Earlier projects</div><ul class="plain">${past.map(p => `<li>${esc(p.title)} <span class="meta">(${p.status === "done" ? "finished" : "dropped"})</span></li>`).join("")}</ul>` : "");
 
   $("wishes").innerHTML = wishes.length ? `<ul class="plain wishes">${wishes.slice().reverse().map(w => `<li>${esc(w.text)} <span class="meta">(${esc(w.status)})</span></li>`).join("")}</ul>`
