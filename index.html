@@ -347,7 +347,7 @@ function drawFrame(ts) {
     if (asleep) {
       ctx.fillStyle = night ? "#e6ecff" : "#3b2417";
       for (let i = 0; i < 3; i++) {
-        const k = ((t * .5 + i / 3) % 1); const zx = (flip ? x + 2 : x + 26) + Math.round(k * 6) + i, zy = y - 2 - Math.round(k * 12);
+        if (Math.floor(t * 1.2) % 4 < i) continue; const zx = (flip ? x - 2 - i * 5 : x + 26 + i * 5), zy = y - 3 - i * 5 + (Math.sin(t * 2 + i) > 0 ? 1 : 0);
         ["####", "..#.", ".#..", "####"].forEach((row, zy2) => { for (let zx2 = 0; zx2 < 4; zx2++) if (row[zx2] === "#") ctx.fillRect(zx + zx2, zy + zy2, 1, 1); });
       }
     }
