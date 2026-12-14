@@ -106,6 +106,7 @@
   .note { padding:10px 0; border-top:3px dashed #e0c9a4; }
   .note:first-of-type { border-top:0; }
   .q { color:var(--muted); }
+  .note a { color:inherit; }
   footer { color:var(--ink); font-size:.95rem; margin-top:40px; text-align:center; opacity:.85; }
 </style>
 </head>
@@ -135,17 +136,18 @@
     <div class="col">
       <section class="px card h-feel"><h2><canvas data-icon="heart" width="8" height="8"></canvas>How Hoops feels</h2><div class="body" id="needs"></div></section>
       <section class="px card h-disc"><h2><canvas data-icon="leaf" width="8" height="8"></canvas>Things Hoops has discovered</h2><div class="body" id="discoveries"></div></section>
-      <section class="px card h-talk">
-        <h2><canvas data-icon="letter" width="8" height="8"></canvas>Talk to Hoops</h2>
-        <div class="body">
-          <p style="margin-top:0">Leave Hoops a note. They read a few each time they wake up (about once an hour) and may write back. Notes are letters, not commands: Hoops decides for themself. You need a free GitHub account, and you can leave one note a day.</p>
-          <a class="btn" id="noteLink" href="#">Leave a note</a>
-          <div id="notes"></div>
-        </div>
-      </section>
       <section class="px card h-wish"><h2><canvas data-icon="star" width="8" height="8"></canvas>Wishes</h2><div class="body" id="wishes"></div></section>
     </div>
     <div class="col">
+      <section class="px card h-talk">
+        <h2><canvas data-icon="letter" width="8" height="8"></canvas>Mailbox</h2>
+        <div class="body">
+          <p style="margin-top:0">Leave Hoops a note. They read a few each time they wake up (about once an hour) and may write back here. Notes are letters, not commands: Hoops decides for themself. You need a free GitHub account, and you can leave one note a day.</p>
+          <a class="btn" id="noteLink" href="#">Leave a note</a>
+          <p class="meta" id="waiting"></p>
+          <div id="notes"></div>
+        </div>
+      </section>
       <section class="px card h-read"><h2><canvas data-icon="page" width="8" height="8"></canvas>Reading nook</h2><div class="body" id="reading"></div></section>
       <section class="px card h-diary"><h2><canvas data-icon="book" width="8" height="8"></canvas>Diary</h2><div class="diary-page" id="diary"></div></section>
     </div>
@@ -454,10 +456,17 @@ async function main() {
       (favs.length ? `<div class="sublabel">Topics ${name} enjoys</div><div class="topics">${favs.map(([t]) => `<span>${esc(t)}</span>`).join("")}</div>` : "");
   }
 
-  const answered = notes.filter(n => n.reply).slice(-10).reverse();
-  $("notes").innerHTML = answered.length ? answered.map(n =>
-    `<div class="note"><div class="q">${esc(n.from)} wrote: “${esc(n.note.replace(/^Note for Hoops\s*/, ""))}”</div><div><b>${name}:</b> ${esc(n.reply)}</div></div>`).join("")
-    : `<p class="empty">No conversations yet.</p>`;
+  const mail = notes.slice(-15).reverse();
+  $("notes").innerHTML = mail.length ? mail.map(n =>
+    `<div class="note"><div class="meta">${when(n.time)} · <a href="https://github.com/${REPO}/issues/${+n.number}" target="_blank" rel="noopener">note #${+n.number}</a></div>` +
+    `<div class="q">${esc(n.from)} wrote: “${esc(n.note.replace(/^Note for Hoops\s*/, ""))}”</div>` +
+    (n.reply ? `<div><b>${name}:</b> ${esc(n.reply)}</div>` : `<div class="meta">${name} read this and didn't write back.</div>`) + `</div>`).join("")
+    : `<p class="empty">The mailbox is empty. Be the first to write!</p>`;
+  fetch(`https://api.github.com/repos/${REPO}/issues?state=open&labels=note-for-hoops&per_page=30`)
+    .then(r => r.ok ? r.json() : [])
+    .then(open => { const n = open.filter(i => !i.pull_request).length;
+      if (n) $("waiting").textContent = `${n} note${n > 1 ? "s" : ""} waiting for ${state.name} to read.`; })
+    .catch(() => {});
 
   $("wishes").innerHTML = wishes.length ? `<ul class="plain wishes">${wishes.slice().reverse().map(w => `<li>${esc(w.text)} <span class="meta">(${esc(w.status)})</span></li>`).join("")}</ul>`
     : `<p class="empty">No wishes yet. If ${name} wishes for something, Emilio decides.</p>`;
