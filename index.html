@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoops's pond</title>
+<style>
+  :root { --ink:#2d2a26; --muted:#6f675c; --paper:#fbf7ef; --card:#fffdf8; --line:#e6dccb; --accent:#5b8a3c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: ui-rounded, "Segoe UI", system-ui, sans-serif; color:var(--ink); background:var(--paper); line-height:1.5; }
+  main { max-width: 880px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 0 0 12px; }
+  .sub { color: var(--muted); margin: 0 0 20px; }
+  .scene { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background:#cfe8f7; }
+  .scene svg { display:block; width:100%; height:auto; }
+  .status { display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; margin: 14px 0 24px; }
+  .status .now { font-size:1.05rem; }
+  .grid { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:16px; }
+  .bar { display:grid; grid-template-columns: 80px 1fr 34px; align-items:center; gap:8px; font-size:.92rem; margin:6px 0; }
+  .track { height:10px; background:#eee5d6; border-radius:99px; overflow:hidden; }
+  .fill { height:100%; background:var(--accent); border-radius:99px; transition: width .6s; }
+  .entry { padding: 10px 0; border-top: 1px solid var(--line); }
+  .entry:first-child { border-top: 0; }
+  .meta { font-size:.82rem; color:var(--muted); }
+  ul.plain { list-style:none; padding:0; margin:0; }
+  ul.plain li { padding:3px 0; }
+  .empty { color:var(--muted); font-style: italic; }
+  .btn { display:inline-block; background:var(--accent); color:white; text-decoration:none; padding:9px 16px; border-radius:99px; font-weight:600; }
+  .note { padding:10px 0; border-top:1px solid var(--line); }
+  .note:first-of-type { border-top:0; }
+  .q { color:var(--muted); }
+  footer { color:var(--muted); font-size:.85rem; margin-top:32px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Hoops's pond</h1>
+  <p class="sub" id="sub">A baby capybara figuring out who they are.</p>
+
+  <div class="scene">
+    <svg id="scene" viewBox="0 0 800 420" role="img" aria-label="Hoops at their pond">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop id="sky1" offset="0" stop-color="#bfe3f7"/><stop id="sky2" offset="1" stop-color="#e9f6fb"/>
+        </linearGradient>
+      </defs>
+      <rect width="800" height="420" fill="url(#sky)"/>
+      <circle id="sun" cx="690" cy="70" r="34" fill="#ffd66b"/>
+      <!-- ground -->
+      <path d="M0 210 Q200 180 400 205 T800 200 V420 H0 Z" fill="#9ccc65"/>
+      <!-- trees (under_trees) -->
+      <g fill="#6d4c41"><rect x="78" y="120" width="14" height="100"/><rect x="150" y="135" width="12" height="85"/></g>
+      <g fill="#558b2f"><circle cx="85" cy="115" r="48"/><circle cx="156" cy="128" r="38"/><circle cx="118" cy="100" r="34"/></g>
+      <!-- muddy bank -->
+      <ellipse cx="360" cy="262" rx="170" ry="42" fill="#8d6e63"/>
+      <!-- pond -->
+      <ellipse cx="470" cy="315" rx="230" ry="70" fill="#4fa3d1"/>
+      <ellipse cx="440" cy="305" rx="150" ry="36" fill="#6cbbe3" opacity=".6"/>
+      <!-- reeds -->
+      <g stroke="#33691e" stroke-width="4" stroke-linecap="round">
+        <path d="M690 330 q-6 -60 4 -100"/><path d="M705 335 q2 -70 -8 -110"/><path d="M720 330 q10 -55 0 -95"/>
+        <path d="M735 338 q-4 -60 8 -95"/><path d="M675 336 q-10 -45 -4 -80"/>
+      </g>
+      <!-- flat rock -->
+      <ellipse cx="200" cy="350" rx="70" ry="24" fill="#a1a1a1"/><ellipse cx="195" cy="343" rx="55" ry="14" fill="#bdbdbd"/>
+      <!-- grass tufts -->
+      <g stroke="#7cb342" stroke-width="3" stroke-linecap="round">
+        <path d="M560 230 l-6 -16 M566 230 l0 -18 M572 230 l6 -15"/><path d="M620 245 l-6 -14 M626 245 l0 -17 M632 245 l6 -13"/>
+      </g>
+      <g id="rain"></g>
+      <!-- Hoops -->
+      <g id="hoops" transform="translate(360,250)">
+        <g id="hoopsBody">
+          <ellipse cx="0" cy="0" rx="46" ry="30" fill="#a0703f"/>
+          <ellipse cx="38" cy="-14" rx="24" ry="19" fill="#a97a47"/>
+          <rect x="44" y="-20" width="22" height="18" rx="9" fill="#a97a47"/>
+          <circle cx="26" cy="-30" r="6" fill="#8a5c30"/>
+          <circle id="eye" cx="44" cy="-18" r="3" fill="#2d2a26"/>
+          <ellipse cx="63" cy="-12" rx="3" ry="2" fill="#4e342e"/>
+          <rect x="-30" y="22" width="10" height="14" rx="4" fill="#8a5c30"/><rect x="22" y="22" width="10" height="14" rx="4" fill="#8a5c30"/>
+        </g>
+        <text id="zzz" x="60" y="-40" font-size="20" fill="#455a64" visibility="hidden">z z z</text>
+      </g>
+      <!-- thought bubble -->
+      <g id="bubble" visibility="hidden">
+        <rect id="bubbleBox" rx="14" fill="white" stroke="#d7ccc8"/>
+        <text id="bubbleText" font-size="15" fill="#2d2a26"></text>
+      </g>
+      <rect id="night" width="800" height="420" fill="#0b1a3a" opacity="0" pointer-events="none"/>
+    </svg>
+  </div>
+
+  <div class="status">
+    <div class="now" id="now">Loading…</div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="card"><h2>How Hoops feels</h2><div id="needs"></div></div>
+      <div class="card"><h2>Things Hoops has discovered</h2><div id="discoveries"></div></div>
+      <div class="card">
+        <h2>Talk to Hoops</h2>
+        <p>Leave Hoops a note. They read a few each time they wake up (about once an hour) and may write back. Notes are letters, not commands: Hoops decides for themself. You need a free GitHub account, and you can leave one note a day.</p>
+        <p><a class="btn" id="noteLink" href="#">Leave a note</a></p>
+        <div id="notes"></div>
+      </div>
+      <div class="card"><h2>Wishes</h2><div id="wishes"></div></div>
+    </div>
+    <div>
+      <div class="card"><h2>Diary</h2><div id="diary"></div></div>
+    </div>
+  </div>
+
+  <footer>Hoops lives here on their own, waking up about once an hour. This page shows their memory as it is right now.</footer>
+</main>
+
+<script>
+const REPO = "etristanm1510/ai-character";
+const PLACES = {
+  pond:        { x: 470, y: 312, label: "in the pond" },
+  muddy_bank:  { x: 330, y: 252, label: "on the muddy bank" },
+  grass:       { x: 600, y: 222, label: "in the grass" },
+  reeds:       { x: 650, y: 300, label: "by the reeds" },
+  under_trees: { x: 130, y: 220, label: "under the trees" },
+  flat_rock:   { x: 200, y: 318, label: "on the flat rock" },
+};
+const ACTION_WORDS = {
+  eat: "eating", sleep: "sleeping", rest: "resting", swim: "swimming", mud_bath: "having a mud bath",
+  wander: "wandering", explore_closely: "exploring", play: "playing", watch: "watching", make_something: "making something",
+};
+const NEED_LABELS = { fullness: "Full", energy: "Energy", fun: "Fun", comfort: "Comfort" };
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+const when = iso => iso ? new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : "";
+async function get(name, fallback) {
+  try { const r = await fetch(`memory/${name}?t=${Date.now()}`); return r.ok ? await r.json() : fallback; }
+  catch { return fallback; }
+}
+
+function wrap(text, max) {
+  const words = text.split(/\s+/); const lines = [""];
+  for (const w of words) {
+    if ((lines[lines.length - 1] + " " + w).trim().length > max) lines.push(w);
+    else lines[lines.length - 1] = (lines[lines.length - 1] + " " + w).trim();
+  }
+  return lines.slice(0, 3);
+}
+
+function drawScene(state, last) {
+  const p = PLACES[state.place] || PLACES.muddy_bank;
+  const flip = p.x > 500 ? -1 : 1;
+  $("hoops").setAttribute("transform", `translate(${p.x},${p.y})`);
+  $("hoopsBody").setAttribute("transform", `scale(${flip},1)` + (state.doing === "sleep" || state.doing === "rest" ? " rotate(0) scale(1,.85)" : ""));
+  const asleep = state.doing === "sleep";
+  $("zzz").setAttribute("visibility", asleep ? "visible" : "hidden");
+  $("eye").setAttribute("r", asleep ? 1 : 3);
+
+  const tod = last?.time_of_day || "afternoon";
+  $("night").setAttribute("opacity", { night: .45, dawn: .12, evening: .22 }[tod] || 0);
+  $("sun").setAttribute("fill", tod === "night" ? "#f1f3f8" : "#ffd66b");
+  $("sun").setAttribute("r", tod === "night" ? 24 : 34);
+  if (last && /rain/.test(last.weather)) {
+    let drops = "";
+    for (let i = 0; i < 60; i++) { const x = Math.random()*800, y = Math.random()*400; drops += `<line x1="${x}" y1="${y}" x2="${x-4}" y2="${y+12}" stroke="#7fa7c9" stroke-width="1.5"/>`; }
+    $("rain").innerHTML = drops;
+  }
+
+  const thought = state.thought && state.thought !== "..." ? state.thought : "";
+  if (thought) {
+    const lines = wrap(thought, 34);
+    const t = $("bubbleText"); t.innerHTML = "";
+    const bx = Math.min(Math.max(p.x - 140, 10), 510), by = Math.max(p.y - 110 - lines.length * 18, 8);
+    lines.forEach((l, i) => {
+      const s = document.createElementNS("http://www.w3.org/2000/svg", "tspan");
+      s.setAttribute("x", bx + 14); s.setAttribute("y", by + 24 + i * 19); s.textContent = l; t.appendChild(s);
+    });
+    const box = $("bubbleBox");
+    box.setAttribute("x", bx); box.setAttribute("y", by); box.setAttribute("width", 280); box.setAttribute("height", 16 + lines.length * 19);
+    $("bubble").setAttribute("visibility", "visible");
+  }
+}
+
+async function main() {
+  const [state, diary, disc, notes, wishes] = await Promise.all([
+    get("state.json", null), get("diary.json", []), get("discoveries.json", { likes: [], dislikes: [], goals: [], self_changes: [] }),
+    get("notes.json", []), get("wishes.json", []),
+  ]);
+  $("noteLink").href = `https://github.com/${REPO}/issues/new?template=note-for-hoops.yml`;
+  if (!state) { $("now").textContent = "Couldn't load Hoops's memory."; return; }
+
+  const name = esc(state.name);
+  document.title = `${state.name}'s pond`;
+  $("title").innerHTML = `${name}'s pond`;
+  $("sub").textContent = `A baby capybara figuring out who they are. Pronouns: ${state.pronouns}.`;
+  const last = diary[diary.length - 1];
+  drawScene(state, last);
+
+  if (!state.last_wake) {
+    $("now").innerHTML = `<b>${name}</b> hasn't woken up for the first time yet. They're curled up asleep ${PLACES[state.place].label}.`;
+  } else {
+    const place = PLACES[state.place]?.label || state.place;
+    $("now").innerHTML = `<b>${name}</b> is ${ACTION_WORDS[state.doing] || esc(state.doing)} ${place}` +
+      (state.feeling ? `, feeling <i>${esc(state.feeling)}</i>` : "") + `. <span class="meta">Last woke ${when(state.last_wake)}.</span>`;
+  }
+
+  $("needs").innerHTML = Object.entries(state.needs).map(([k, v]) =>
+    `<div class="bar"><span>${NEED_LABELS[k] || esc(k)}</span><div class="track"><div class="fill" style="width:${+v}%"></div></div><span>${+v}</span></div>`).join("");
+
+  const list = (items, empty) => items.length ? `<ul class="plain">${items.slice().reverse().map(i => `<li>${esc(i.text)}</li>`).join("")}</ul>` : `<p class="empty">${empty}</p>`;
+  $("discoveries").innerHTML =
+    `<b>Likes</b>${list(disc.likes, "Nothing yet.")}<br><b>Dislikes</b>${list(disc.dislikes, "Nothing yet.")}<br>` +
+    `<b>Goals</b>${list(disc.goals, "None yet.")}` + (disc.self_changes.length ? `<br><b>Changes</b>${list(disc.self_changes, "")}` : "");
+
+  $("diary").innerHTML = diary.length ? diary.slice(-40).reverse().map(e =>
+    `<div class="entry"><div class="meta">${when(e.time)} · ${esc(e.time_of_day)} · ${esc(e.weather)} · ${ACTION_WORDS[e.action] || esc(e.action)} ${PLACES[e.place]?.label || ""}</div>${esc(e.diary)}</div>`).join("")
+    : `<p class="empty">The diary is still empty. ${name} is brand new.</p>`;
+
+  const answered = notes.filter(n => n.reply).slice(-10).reverse();
+  $("notes").innerHTML = answered.length ? answered.map(n =>
+    `<div class="note"><div class="q">${esc(n.from)} wrote: “${esc(n.note.replace(/^Note for Hoops\s*/, ""))}”</div><div><b>${name}:</b> ${esc(n.reply)}</div></div>`).join("")
+    : `<p class="empty">No conversations yet.</p>`;
+
+  $("wishes").innerHTML = wishes.length ? `<ul class="plain">${wishes.slice().reverse().map(w => `<li>${esc(w.text)} <span class="meta">(${esc(w.status)})</span></li>`).join("")}</ul>`
+    : `<p class="empty">No wishes yet. If ${name} wishes for something, Emilio decides.</p>`;
+}
+main();
+</script>
+</body>
+</html>

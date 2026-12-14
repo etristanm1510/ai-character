@@ -1,0 +1,12 @@
+{
+  "name": "Hoops",
+  "pronouns": "they/them",
+  "born": null,
+  "last_wake": null,
+  "wakes": 0,
+  "place": "muddy_bank",
+  "doing": "sleep",
+  "feeling": "brand new",
+  "thought": "...",
+  "needs": {"fullness": 70, "energy": 60, "fun": 50, "comfort": 80}
+}

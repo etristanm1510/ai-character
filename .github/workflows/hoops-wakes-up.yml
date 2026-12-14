@@ -1,0 +1,63 @@
+name: Hoops wakes up
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # once an hour, at 23 minutes past
+  workflow_dispatch:        # lets you wake Hoops by hand from the Actions tab
+
+permissions:
+  contents: write   # save Hoops's memory back to the repo
+  issues: write     # answer visitor notes
+
+concurrency:
+  group: hoops-brain
+  cancel-in-progress: false
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - name: Check for the API key
+        id: key
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "No ANTHROPIC_API_KEY secret yet, so Hoops stays asleep. Nothing to do."
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.ready == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.key.outputs.ready == 'true'
+        with:
+          python-version: "3.12"
+
+      - name: Think
+        if: steps.key.outputs.ready == 'true'
+        run: |
+          pip install -q -r brain/requirements.txt
+          python brain/hoops.py
+
+      - name: Save memory
+        if: steps.key.outputs.ready == 'true'
+        run: |
+          git config user.name "Hoops"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add memory/
+          if git diff --cached --quiet; then
+            echo "Nothing new to remember."
+            exit 0
+          fi
+          git commit -m "Hoops lived a little"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1
