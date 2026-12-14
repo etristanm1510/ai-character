@@ -126,6 +126,14 @@
   .note:first-of-type { border-top:0; }
   .q { color:var(--muted); }
   .note a { color:inherit; }
+  #noteBox[hidden], #noteBox .trap { display:none; }
+  #noteBox input, #noteBox textarea { width:100%; box-sizing:border-box; font:inherit; font-size:1rem; color:var(--ink);
+         background:var(--paper); border:3px solid var(--ink); padding:6px 8px; margin:0 0 8px; }
+  #noteBox textarea { min-height:90px; resize:vertical; }
+  #noteBox button.btn { border:0; font:inherit; cursor:pointer; }
+  #noteBox button.btn:disabled { opacity:.6; cursor:wait; }
+  #noteMsg { margin:4px 0 0; }
+  #noteGithub a { color:inherit; }
   footer { color:var(--ink); font-size:.95rem; margin-top:40px; text-align:center; opacity:.85; }
 </style>
 </head>
@@ -164,8 +172,16 @@
       <section class="px card h-talk">
         <h2><canvas data-icon="letter" width="8" height="8"></canvas>Mailbox</h2>
         <div class="body">
-          <p style="margin-top:0">Leave Hoops a note. They read a few each time they wake up and may write back here. Notes are letters, not commands: Hoops decides for themself. You need a free GitHub account, and you can leave one note a day.</p>
-          <a class="btn" id="noteLink" href="#">Leave a note</a>
+          <p style="margin-top:0">Leave Hoops a note. They read a few each time they wake up and may write back here. Notes are letters, not commands: Hoops decides for themself. You can leave one note a day.</p>
+          <form id="noteBox" hidden autocomplete="off">
+            <input id="noteName" maxlength="30" placeholder="Your name (optional)" aria-label="Your name (optional)">
+            <textarea id="noteText" maxlength="500" placeholder="Hi Hoops! ..." aria-label="Your note" required></textarea>
+            <label class="trap" aria-hidden="true">Leave this empty <input id="noteTrap" tabindex="-1"></label>
+            <div id="noteCheck"></div>
+            <button class="btn" id="noteSend" type="submit">Leave a note</button>
+            <p class="meta" id="noteMsg" aria-live="polite"></p>
+          </form>
+          <div id="noteGithub"><a class="btn" id="noteLink" href="#">Leave a note</a> <span class="meta">(needs a free GitHub account)</span></div>
           <p class="meta" id="waiting"></p>
           <div id="notes"></div>
         </div>
@@ -206,6 +222,61 @@ const when = iso => iso ? new Date(iso).toLocaleString(undefined, { dateStyle: "
 async function get(name, fallback) {
   try { const r = await fetch(`memory/${name}?t=${Date.now()}`); return r.ok ? await r.json() : fallback; }
   catch { return fallback; }
+}
+
+/* ---------- No-login note box (a small Cloudflare Worker; see pond-box/SETUP.md) ---------- */
+let boxSettings = null;
+async function loadBoxSettings() {
+  if (!boxSettings) {
+    try { const r = await fetch(`settings.json?t=${Date.now()}`); boxSettings = r.ok ? await r.json() : {}; }
+    catch { boxSettings = {}; }
+  }
+  return boxSettings;
+}
+async function boxWaiting() {
+  const { pond_box_url: url } = await loadBoxSettings();
+  if (!url) return 0;
+  try {
+    const seen = await get("pond_box.json", { last_id: 0 });
+    const r = await fetch(`${url.replace(/\/$/, "")}/notes?after=${+seen.last_id || 0}`);
+    return r.ok ? ((await r.json()).notes || []).length : 0;
+  } catch { return 0; }
+}
+let noteBoxReady = false;
+async function setupNoteBox() {
+  if (noteBoxReady) return;
+  noteBoxReady = true;
+  const { pond_box_url: url, turnstile_site_key: key } = await loadBoxSettings();
+  if (!url || !key) return;  // not set up yet: only the GitHub link shows
+  const form = $("noteBox"), msg = $("noteMsg"), send = $("noteSend");
+  form.hidden = false;
+  $("noteLink").className = ""; $("noteLink").textContent = "leave it on GitHub";
+  $("noteGithub").className = "meta";
+  $("noteGithub").lastElementChild.textContent = "(if you have an account)";
+  $("noteGithub").insertBefore(document.createTextNode("Or "), $("noteLink"));
+  let widget = null;
+  const script = document.createElement("script");
+  script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+  script.async = true;
+  script.onload = () => { widget = window.turnstile.render("#noteCheck", { sitekey: key, theme: "light" }); };
+  document.head.appendChild(script);
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const token = widget !== null && window.turnstile ? window.turnstile.getResponse(widget) : "";
+    if (!token) { msg.textContent = "Please finish the little 'are you a person' check first."; return; }
+    send.disabled = true; msg.textContent = "Dropping your note in the mailbox...";
+    try {
+      const r = await fetch(`${url.replace(/\/$/, "")}/note`, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name: $("noteName").value, note: $("noteText").value, website: $("noteTrap").value, token }),
+      });
+      const out = await r.json().catch(() => ({}));
+      if (out.ok) { form.reset(); msg.textContent = "Thanks! Hoops will read it next time they wake up. Their reply will show up here."; }
+      else msg.textContent = out.error || "Something went wrong. Try again in a bit?";
+    } catch { msg.textContent = "Couldn't reach the mailbox. Try again in a bit?"; }
+    send.disabled = false;
+    if (window.turnstile && widget !== null) window.turnstile.reset(widget);
+  });
 }
 
 /* ---------- Pixel art ---------- */
@@ -537,6 +608,7 @@ async function render() {
     get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }), get("projects.json", { projects: [] }), get("wonders.json", { open: [] }), get("gallery.json", { works: [] }), get("wallet.json", {}),
   ]);
   $("noteLink").href = `https://github.com/${REPO}/issues/new?template=note-for-hoops.yml`;
+  setupNoteBox();
   const last = diary[diary.length - 1];
   scene.state = state; scene.last = last;
   scene.tod = last?.time_of_day || "afternoon";
@@ -610,15 +682,16 @@ async function render() {
 
   const mail = notes.slice(-15).reverse();
   $("notes").innerHTML = mail.length ? mail.map(n =>
-    `<div class="note"><div class="meta">${when(n.time)} · <a href="https://github.com/${REPO}/issues/${+n.number}" target="_blank" rel="noopener">note #${+n.number}</a></div>` +
+    `<div class="note"><div class="meta">${when(n.time)} · ${n.number ? `<a href="https://github.com/${REPO}/issues/${+n.number}" target="_blank" rel="noopener">note #${+n.number}</a>` : "left at the pond"}</div>` +
     `<div class="q">${esc(n.from)} wrote: “${esc(n.note.replace(/^Note for Hoops\s*/, ""))}”</div>` +
     (n.reply ? `<div><b>${name}:</b> ${esc(n.reply)}</div>` : `<div class="meta">${name} read this and didn't write back.</div>`) + `</div>`).join("")
     : `<p class="empty">The mailbox is empty. Be the first to write!</p>`;
-  fetch(`https://api.github.com/repos/${REPO}/issues?state=open&labels=note-for-hoops&per_page=30`)
-    .then(r => r.ok ? r.json() : [])
-    .then(open => { const n = open.filter(i => !i.pull_request).length;
-      if (n) $("waiting").textContent = `${n} note${n > 1 ? "s" : ""} waiting for ${state.name} to read.`; })
-    .catch(() => {});
+  Promise.all([
+    fetch(`https://api.github.com/repos/${REPO}/issues?state=open&labels=note-for-hoops&per_page=30`)
+      .then(r => r.ok ? r.json() : []).then(open => open.filter(i => !i.pull_request).length).catch(() => 0),
+    boxWaiting(),
+  ]).then(([a, b]) => { const n = a + b;
+    $("waiting").textContent = n ? `${n} note${n > 1 ? "s" : ""} waiting for ${state.name} to read.` : ""; });
 
   const projs = (proj.projects || []).slice().reverse();
   const live = projs.filter(p => p.status === "active"), past = projs.filter(p => p.status !== "active").slice(0, 6);

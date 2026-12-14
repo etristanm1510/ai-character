@@ -16,5 +16,7 @@
   "browse_page_max_tokens": 4000,
   "max_web_searches_per_month": 300,
   "price_per_web_search_usd": 0.01,
-  "browsing_on": true
+  "browsing_on": true,
+  "pond_box_url": "",
+  "turnstile_site_key": ""
 }

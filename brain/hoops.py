@@ -35,6 +35,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import browsing  # noqa: E402
 import life  # noqa: E402
 import curiosity  # noqa: E402
+import pond_box  # noqa: E402
 import studio  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -648,6 +649,9 @@ def wake(force_think=False):
         "happening": random.choice(HAPPENINGS) if random.random() < 0.6 else "",
     }
     notes, turned_away = fetch_visitor_notes(settings, notes_log, now)
+    box_notes, box_last = pond_box.fetch(  # no-login notes from the pond site's note box
+        settings, notes_log, now, settings.get("max_visitor_notes_per_wake", 3) - len(notes))
+    notes += box_notes
     note_ids = [n["id"] for n in notes]
 
     # About every two hours, Hoops reads one short Wikipedia summary (skipped when money is low).
@@ -748,8 +752,9 @@ def wake(force_think=False):
         reply = replies.get(n["id"], "")
         notes_log.append({"time": stamp, "number": n["number"], "from": n["from"],
                           "note": n["text"], "reply": reply})
-        answer_issue(n["number"], (f"**{state['name']}:** {reply}" if reply
-                                   else f"{state['name']} read your note and wandered off to think about it."))
+        if n["number"]:  # note-box notes have no issue; their reply shows in the site's Mailbox
+            answer_issue(n["number"], (f"**{state['name']}:** {reply}" if reply
+                                       else f"{state['name']} read your note and wandered off to think about it."))
     for issue, why in turned_away:
         answer_issue(issue["number"], why)
 
@@ -759,6 +764,7 @@ def wake(force_think=False):
     save("wallet.json", wallet)
     save("wishes.json", wishes)
     save("notes.json", notes_log[-200:])
+    pond_box.save_seen(box_last)
     save("reading.json", reading)
     save("browsing.json", web)
     save("projects.json", projects)
