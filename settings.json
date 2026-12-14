@@ -1,6 +1,7 @@
 {
   "model": "claude-haiku-5-5",
   "monthly_budget_usd": 4.75,
+  "console_limit_usd": 5.0,
   "timezone": "America/Costa_Rica",
   "price_per_million_input_usd": 0.1,
   "price_per_million_output_usd": 0.5,
