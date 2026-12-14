@@ -72,7 +72,19 @@
   .card .body { padding: 0 16px; }
   .h-feel h2 { background:#e9795d; } .h-disc h2 { background:#5b9a3c; } .h-talk h2 { background:#4f8fc9; }
   .h-wish h2 { background:#c08a2e; } .h-proj h2 { background:#7a8f2e; } .h-diary h2 { background:#8a5a9e; } .h-read h2 { background:#3f9a8f; }
-  .h-web h2 { background:#5b6fc2; }
+  .h-web h2 { background:#5b6fc2; } .h-gal h2 { background:#c2577a; } .h-purse h2 { background:#b8892a; }
+  .gallery { display:grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap:18px; }
+  .work { padding:10px 0; }
+  .work .title { font-weight:700; font-size:1.05rem; }
+  .work canvas.art { width:128px; height:128px; image-rendering:pixelated; display:block; margin:6px 0; background:
+      linear-gradient(45deg, #efe4cf 25%, transparent 25%, transparent 75%, #efe4cf 75%) 0 0/16px 16px,
+      linear-gradient(45deg, #efe4cf 25%, transparent 25%, transparent 75%, #efe4cf 75%) 8px 8px/16px 16px, #fffaf0;
+      box-shadow:0 0 0 3px var(--ink); }
+  .work pre { white-space:pre-wrap; font:inherit; font-size:.95rem; margin:6px 0; padding-left:10px; border-left:4px solid #f0cfd9; max-height:16em; overflow:auto; }
+  .tag { display:inline-block; color:#fff; padding:1px 8px; font-size:.85rem; background:#c2577a; }
+  .tag.sold { background:#5b9a3c; } .tag.offer { background:#c08a2e; } .tag.kept { background:#9a7a6a; }
+  .dl { font-size:.85rem; color:#a2405f; cursor:pointer; background:none; border:0; padding:0; font-family:inherit; text-decoration:underline; }
+  .full { grid-column: 1 / -1; }
   .feel-tag.web-tag { background:#5b6fc2; }
   .search-chip { display:inline-block; background:#e8ebf8; padding:1px 8px; margin:2px 4px 2px 0; font-size:.9rem; box-shadow:0 0 0 2px #5b6fc2; }
   a.wb { color:#3e51a3; }
@@ -146,6 +158,7 @@
       <section class="px card h-disc"><h2><canvas data-icon="leaf" width="8" height="8"></canvas>Things Hoops has discovered</h2><div class="body" id="discoveries"></div></section>
       <section class="px card h-proj"><h2><canvas data-icon="leaf" width="8" height="8"></canvas>Projects</h2><div class="body" id="projects"></div></section>
       <section class="px card h-wish"><h2><canvas data-icon="star" width="8" height="8"></canvas>Wishes</h2><div class="body" id="wishes"></div></section>
+      <section class="px card h-purse"><h2><canvas data-icon="coin" width="8" height="8"></canvas>Purse</h2><div class="body" id="purse"></div></section>
     </div>
     <div class="col">
       <section class="px card h-talk">
@@ -163,7 +176,9 @@
     </div>
   </div>
 
-  <footer>Hoops lives here on their own, waking up whenever they choose, working on their own projects, reading a little Wikipedia every couple of hours, and now and then choosing to explore the web on their own. This page shows their memory as it is right now.</footer>
+  <section class="px card h-gal" style="margin-top:30px"><h2><canvas data-icon="brush" width="8" height="8"></canvas>Gallery</h2><div class="body" id="gallery"></div></section>
+
+  <footer>Hoops lives here on their own, waking up whenever they choose, working on their own projects, reading a little Wikipedia every couple of hours, now and then choosing to explore the web on their own, and making things for their gallery. This page shows their memory as it is right now.</footer>
 </main>
 
 <script>
@@ -180,7 +195,7 @@ const PLACES = {
 const ACTION_WORDS = {
   eat: "eating", sleep: "sleeping", rest: "resting", swim: "swimming", mud_bath: "having a mud bath",
   wander: "wandering", explore_closely: "exploring", play: "playing", watch: "watching", make_something: "making something",
-  read: "reading", browse_web: "exploring the web", think: "thinking", work_on_project: "working on a project",
+  read: "reading", browse_web: "exploring the web", create: "creating something", think: "thinking", work_on_project: "working on a project",
 };
 const NEED_LABELS = { fullness: "Full", energy: "Energy", fun: "Fun", comfort: "Comfort" };
 const NEED_COLORS = { fullness: "#7cc04f", energy: "#f2c14e", fun: "#e9795d", comfort: "#6fb3e8" };
@@ -222,7 +237,12 @@ const ICONS = {
   book:   ["oooooooo","oppppwpo","oppppwpo","oppppwpo","oppppwpo","oppppwpo","oooooooo","........"],
   page:   [".ooooo..","owwwwoo.","owkkwwwo","owwwwwwo","owkkkkwo","owwwwwwo","owkkkwwo","oooooooo"],
   globe:  ["..oooo..",".obbgbo.","obggbbbo","obbgggbo","obbbggbo","obgbbbbo",".obbgbo.","..oooo.."],
+  coin:   ["..oooo..",".oyyyyo.","oyyooyyo","oyyoyyyo","oyyoyyyo","oyyooyyo",".oyyyyo.","..oooo.."],
+  brush:  [".....ooo","....oWWo","...oWWo.","..oWWo..",".oppo...","opppo...","oppo....","oo......"],
 };
+// Colour letters for Hoops's own pixel pictures (same as brain/studio.py).
+const ART_PAL = { k:"#1a1010", w:"#ffffff", a:"#9a9a9a", r:"#e04646", o:"#f08c32", y:"#ffd84d", g:"#7cc04f", G:"#3f7a2a",
+  b:"#8fc6f0", B:"#2f5fa8", p:"#9a5ec2", P:"#f4a7c5", n:"#a8703f", N:"#5e3a1e", s:"#ead2a0" };
 const ICON_PAL = { o:"#3b2417", r:"#ff6b6b", R:"#ffb3b3", g:"#7cc04f", G:"#c6ee9b", W:"#c98f63", w:"#fffaf0", y:"#ffd84d", p:"#f4a7c5", k:"#7a5c45", b:"#8fc6f0" };
 
 function blit(ctx, rows, pal, x, y, { flip = false, rise = 0, riseBelow = 12, swap = null } = {}) {
@@ -512,9 +532,9 @@ function rememberSeen(state) {
 }
 
 async function render() {
-  const [state, diary, disc, notes, wishes, reading, web, proj] = await Promise.all([
+  const [state, diary, disc, notes, wishes, reading, web, proj, gal, wallet] = await Promise.all([
     get("state.json", null), get("diary.json", []), get("discoveries.json", { likes: [], dislikes: [], goals: [], self_changes: [] }),
-    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }), get("projects.json", { projects: [] }),
+    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }), get("projects.json", { projects: [] }), get("gallery.json", { works: [] }), get("wallet.json", {}),
   ]);
   $("noteLink").href = `https://github.com/${REPO}/issues/new?template=note-for-hoops.yml`;
   const last = diary[diary.length - 1];
@@ -610,6 +630,36 @@ async function render() {
 
   $("wishes").innerHTML = wishes.length ? `<ul class="plain wishes">${wishes.slice().reverse().map(w => `<li>${esc(w.text)} <span class="meta">(${esc(w.status)})</span></li>`).join("")}</ul>`
     : `<p class="empty">No wishes yet. If ${name} wishes for something, Emilio decides.</p>`;
+  const works = (gal.works || []).slice().reverse();
+  const STATUS = { kept: ["kept", "kept"], offered: ["offer", "hoping to sell"], sold: ["sold", "sold"], "not for sale": ["kept", "not for sale"] };
+  $("gallery").innerHTML = works.length ? `<div class="gallery">${works.slice(0, 24).map(w => {
+      const [cls, word] = STATUS[w.status] || ["kept", w.status];
+      return `<div class="work" id="${esc(w.id)}"><div class="title">${esc(w.title)}</div>` +
+        `<div class="meta">${esc(w.kind)} · ${when(w.time)} · ${esc(w.id)}</div>` +
+        (w.pixels ? `<canvas class="art" width="16" height="16" data-art="${esc(w.id)}"></canvas>` +
+          `<button class="dl" data-dl="${esc(w.id)}">download picture</button>` : "") +
+        (w.text ? (w.pixels ? `<div class="meta">${esc(w.text)}</div>` : `<pre>${esc(w.text)}</pre>`) : "") +
+        `<span class="tag ${cls}">${esc(word)}${w.status === "offered" && w.offer ? ` · $${(+w.offer.price).toFixed(2)}` : ""}</span></div>`;
+    }).join("")}</div>`
+    : `<p class="empty">${name} hasn't made anything for the gallery yet. Poems, stories, songs and little pixel pictures will show up here.</p>`;
+  const artOf = id => works.find(w => w.id === id);
+  document.querySelectorAll("canvas[data-art]").forEach(c => blit(c.getContext("2d"), artOf(c.dataset.art).pixels, ART_PAL, 0, 0));
+  document.querySelectorAll("button[data-dl]").forEach(b => b.onclick = () => {
+    const w = artOf(b.dataset.dl), big = document.createElement("canvas");
+    big.width = big.height = 16 * 32;
+    const ctx = big.getContext("2d"); ctx.scale(32, 32); blit(ctx, w.pixels, ART_PAL, 0, 0);
+    const a = document.createElement("a"); a.href = big.toDataURL("image/png");
+    a.download = `${state.name}-${w.id}-${w.title}`.replace(/[^\w-]+/g, "-") + ".png"; a.click();
+  });
+
+  const earned = +wallet.earned_usd || 0, own = Math.max(0, earned - (+wallet.own_spent_usd || 0));
+  const sold = (gal.works || []).filter(w => w.status === "sold").length;
+  $("purse").innerHTML =
+    `<div class="bar" style="grid-template-columns:1fr auto"><span>Own money</span><b>$${own.toFixed(2)}</b></div>` +
+    `<div class="bar" style="grid-template-columns:1fr auto"><span>Earned in all</span><span>$${earned.toFixed(2)}${sold ? ` · ${sold} piece${sold > 1 ? "s" : ""} sold` : ""}</span></div>` +
+    `<div class="bar" style="grid-template-columns:1fr auto"><span>Thinking used this month</span><span>$${(+wallet.spent_this_month_usd || 0).toFixed(2)}</span></div>` +
+    `<p class="meta">${name} can offer things they make for sale, and Emilio decides. Money from a sale becomes ${name}'s own and pays for extra thinking and exploring once their monthly allowance runs out.</p>`;
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   return { state, diary };
 }
 

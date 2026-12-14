@@ -1,0 +1,38 @@
+name: Hoops earned money
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write   # save Hoops's purse
+  issues: write     # reply to Emilio's form
+
+concurrency:
+  group: hoops-brain        # never at the same time as a wake
+  cancel-in-progress: false
+
+jobs:
+  record:
+    # Only the "Hoops earned money" form, and only from the repo owner.
+    if: contains(github.event.issue.labels.*.name, 'hoops-earned')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the money to Hoops's purse
+        run: python3 brain/earnings.py
+      - name: Save
+        run: |
+          git config user.name "Hoops"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add memory/ settings.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Hoops's purse got an update"
+          for i in 1 2 3; do
+            git pull --rebase && git push && exit 0
+            sleep 5
+          done
+          exit 1

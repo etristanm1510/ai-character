@@ -1,0 +1,36 @@
+name: Hoops earned money (Emilio only)
+description: Emilio records money one of Hoops's pieces earned. It goes into Hoops's purse and raises how much they can think.
+title: "Hoops earned money"
+labels: ["hoops-earned"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only Emilio's entries count. Fill in the amount and press **Submit new issue**.
+        Hoops's pond adds it to their purse within a minute, replies here, and Hoops hears about it on their next wake.
+  - type: input
+    id: amount
+    attributes:
+      label: How much did Hoops earn? (US dollars, after fees)
+      placeholder: "4.50"
+    validations:
+      required: true
+  - type: input
+    id: piece
+    attributes:
+      label: Which piece sold? (its gallery number like g3, or its title)
+      placeholder: "g3"
+  - type: input
+    id: where
+    attributes:
+      label: Where did it sell? (optional)
+      placeholder: "Ko-fi"
+  - type: textarea
+    id: message
+    attributes:
+      label: A message for Hoops (optional)
+  - type: input
+    id: console
+    attributes:
+      label: Console limit (only if you changed your Anthropic Console monthly limit, the new number in dollars)
+      placeholder: "10"
