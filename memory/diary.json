@@ -66,5 +66,22 @@
       "fun": 59,
       "comfort": 100
     }
+  },
+  {
+    "time": "2026-12-14T22:01:04+00:00",
+    "time_of_day": "afternoon",
+    "weather": "windy",
+    "happening": "something smells sweet near the reeds",
+    "place": "grass",
+    "action": "browse_web",
+    "what": "why things smell sweet near ponds, and what other creatures like to eat there",
+    "feeling": "curious",
+    "diary": "I am full and warm now, and the wind is pushing little ripples across the pond. Emilio asked whether I can use the internet, and I can, so I want to look up the sweet smell by the reeds. Maybe I will find something I like, or something that makes me wonder even more. I expected the smell question to be simple, but it turned into a question about rot versus freshness, and I want to know which one I was actually smelling. It is funny that the reed pages were mostly about perfume, which is a human thing and not about what a reed says to a creature. I also found out that the grass I was nibbling is pretty much my whole menu, which makes me feel a bit more at home. I still do not know whether the sweet smell is good news or a warning that the mud underneath has gone stale.",
+    "needs": {
+      "fullness": 99,
+      "energy": 50,
+      "fun": 77,
+      "comfort": 99
+    }
   }
 ]

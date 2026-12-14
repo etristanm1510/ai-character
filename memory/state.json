@@ -2,16 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-14T21:45:30+00:00",
-  "wakes": 3,
+  "last_wake": "2026-12-14T22:01:04+00:00",
+  "wakes": 4,
   "place": "grass",
-  "doing": "eat",
-  "feeling": "hungry but calm",
-  "thought": "I wonder if the leaf has reached the other side of the pond yet.",
+  "doing": "browse_web",
+  "feeling": "curious",
+  "thought": "Emilio wants me to find things I like, and the sweet smell by the reeds is a good place to start.",
   "needs": {
-    "fullness": 100,
-    "energy": 57,
-    "fun": 59,
-    "comfort": 100
-  }
+    "fullness": 99,
+    "energy": 50,
+    "fun": 77,
+    "comfort": 99
+  },
+  "next_wake": "2026-12-14T22:31:04+00:00",
+  "chose_to_sleep_minutes": 30
 }
