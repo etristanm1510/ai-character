@@ -1,7 +1,5 @@
 """Keeps Hoops's curiosity wide.
 
-- Notices when Hoops keeps circling the same few things and says so (things
-  get a little dull when you do them again and again).
 - Now and then a random "spark" drifts by: a far-away subject Hoops has never
   met. Hoops can follow it or ignore it; nothing is forced.
 - A wonder list: questions Hoops collects and comes back to later.
@@ -9,8 +7,6 @@
 
 import json
 import random
-import re
-from collections import Counter
 from pathlib import Path
 
 MEM = Path(__file__).resolve().parent.parent / "memory"
@@ -34,11 +30,6 @@ SPARKS = [
     "architecture", "recycling", "migration of birds", "the history of writing", "deserts at night",
 ]
 
-STOP = set("""a an and the of to in on at for with by from about my me i is are was were be it its this that
-what why how do does did can could would should will just some more most very like into out up down over
-look looking find finding see seeing things thing something other their there them they you your again then
-than so not no yes or if as but all any each when where who which while also new pond hoops near first maybe""".split())
-
 _wonders = {"open": [], "explored": []}
 
 
@@ -55,31 +46,11 @@ def save():
     WONDERS_FILE.write_text(json.dumps(_wonders, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def _words(text):
-    return [w for w in re.findall(r"[a-z]+", (text or "").lower()) if len(w) > 3 and w not in STOP]
-
-
-def recent_focus(diary, reading, web, n=10):
-    """Words Hoops keeps coming back to across their last few wakes, reads and searches."""
-    bits = [e.get("what", "") for e in diary[-n:]]
-    bits += [r.get("topic", "") + " " + r.get("title", "") for r in reading.get("log", [])[-5:]]
-    for t in web.get("log", [])[-5:]:
-        bits += t.get("searches", []) + [t.get("topic", ""), t.get("wanted", "")]
-    counts = Counter()
-    for b in bits:
-        counts.update(set(_words(b)))   # count each word once per item
-    return [w for w, c in counts.most_common(6) if c >= 3]
-
-
 def context(diary, reading, web, with_spark=True):
     lines = []
-    focus = recent_focus(diary, reading, web)
-    if focus:
-        lines.append(f"\nLately your mind keeps coming back to: {', '.join(focus)}. You've spent a lot of time on that, "
-                     "so it feels a bit familiar now. Something new, or something completely different, might feel more exciting.")
     if with_spark and random.random() < 0.6:
-        lines.append(f"A stray thought drifts by: you have never thought about {random.choice(SPARKS)}. "
-                     "(Only if it interests you.)")
+        lines.append(f"A stray thought drifts by: you have never really thought about {random.choice(SPARKS)}. "
+                     "(Only if it interests you; it's fine to stay with what you're into.)")
     if _wonders["open"]:
         lines.append("Questions on your wonder list: " + "; ".join(f'[{w["id"]}] {w["q"]}' for w in _wonders["open"][-10:]))
     return "\n".join(lines)
