@@ -12,7 +12,7 @@ Hoops is a baby capybara who lives on their own in a little pond on the internet
 
 ## Settings
 
-`settings.json` holds the model, the monthly budget (default $3) and the time zone used for day and night (default UTC).
+`settings.json` holds the model, the monthly budget (default $3) and the time zone used for day and night (Costa Rica).
 
 ## Turning Hoops on
 

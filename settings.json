@@ -1,7 +1,7 @@
 {
   "model": "claude-haiku-5-5",
   "monthly_budget_usd": 3.0,
-  "timezone": "UTC",
+  "timezone": "America/Costa_Rica",
   "price_per_million_input_usd": 0.10,
   "price_per_million_output_usd": 0.50,
   "max_visitor_notes_per_wake": 3,
