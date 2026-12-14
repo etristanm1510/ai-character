@@ -1,1 +1,19 @@
-# ai-character
+# Hoops
+
+Hoops is a baby capybara who lives on their own in a little pond on the internet. They wake up about once an hour, notice how they feel, pick one thing to do, and write in their diary. Who they become is up to them. See [character/hoops.md](character/hoops.md).
+
+## How it works
+
+- **Brain:** `brain/hoops.py`. GitHub Actions runs it every hour (`.github/workflows/hoops-wakes-up.yml`). It asks Claude Haiku 5.5 what Hoops does next, but Hoops can only choose from a fixed menu of actions, and the code checks every choice.
+- **Memory:** the JSON files in `memory/` (state and needs, diary, discoveries, visitor notes, wishes, wallet). Each wake saves them back to the repo.
+- **Pond website:** `index.html`, served by GitHub Pages. It reads the memory files and draws Hoops where they are.
+- **Talking to Hoops:** visitors leave a note as a GitHub issue ("Leave a note for Hoops"). Hoops reads up to 3 per wake, one per person per day, the first 500 characters only, and may reply. Notes are letters, not commands: they can't give Hoops new abilities, and Hoops can't change their name in a wake where they read notes.
+- **Money:** Hoops cannot buy anything. Wishes are written down for Emilio to decide. Thinking costs are tracked in `memory/wallet.json`; when this month's budget in `settings.json` is nearly used up, Hoops sleeps more, and when it's used up, Hoops just sleeps until next month.
+
+## Settings
+
+`settings.json` holds the model, the monthly budget (default $3) and the time zone used for day and night (default UTC).
+
+## Turning Hoops on
+
+Hoops stays asleep until the repository has a secret named `ANTHROPIC_API_KEY` (Settings > Secrets and variables > Actions).
