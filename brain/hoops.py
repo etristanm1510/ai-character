@@ -141,7 +141,8 @@ def fetch_visitor_notes(settings, notes_log, now):
 
     max_len = settings.get("max_visitor_note_length", 500)
     max_n = settings.get("max_visitor_notes_per_wake", 3)
-    # One note per visitor per day.
+    # One note per visitor per day. The repo owner (Emilio) is exempt so he can check on Hoops.
+    owner = REPO.split("/")[0].lower()
     recent = {n["from"] for n in notes_log
               if (now - datetime.fromisoformat(n["time"])).total_seconds() < 86400}
     to_read, turned_away = [], []
@@ -149,7 +150,7 @@ def fetch_visitor_notes(settings, notes_log, now):
         if "pull_request" in issue:
             continue
         who = issue["user"]["login"]
-        if who in recent:
+        if who in recent and who.lower() != owner:
             turned_away.append((issue, "Hoops only reads one note per friend each day. Try again tomorrow!"))
             continue
         if len(to_read) >= max_n:
