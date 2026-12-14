@@ -52,7 +52,10 @@
 
   .status { margin: 26px 0 30px; padding: 14px 18px; display:flex; gap:14px; align-items:center; }
   .status .chip { flex:none; background:var(--ink); color:var(--paper); padding:4px 10px; font-size:.9rem; }
-  .status .now { font-size:1.1rem; }
+  .status .now { font-size:1.1rem; flex:1; }
+  .btn.replay { flex:none; border:0; font:inherit; font-size:.95rem; font-weight:700; cursor:pointer; background:#4f8fc9; margin:0; }
+  .btn.replay:hover { background:#64a2da; }
+  .btn.replay[hidden] { display:none; }
 
   .grid { display:grid; grid-template-columns: 1fr 1fr; gap:30px 28px; align-items:start; }
   .col { display:grid; gap:30px; }
@@ -130,6 +133,7 @@
   <div class="px status">
     <span class="chip" id="chip">now</span>
     <div class="now" id="now">Loading…</div>
+    <button class="btn replay" id="replay" hidden>Watch wake-up</button>
   </div>
 
   <div class="grid">
@@ -346,27 +350,7 @@ function drawFrame(ts) {
   }
 
   // Hoops
-  if (state) {
-    const p = PLACES[state.place] || PLACES.muddy_bank;
-    const flip = p.x > 140;
-    const asleep = state.doing === "sleep", resting = asleep || state.doing === "rest";
-    const x = Math.round(p.x - 15), y = Math.round(p.y - 15);
-    const breath = (Math.sin(t * (asleep ? 1.6 : 2.6)) > 0) ? 1 : 0;
-    const blink = !resting && (t % 4) < .15;
-    ctx.fillStyle = "rgba(59,36,23,.25)"; ctx.fillRect(x + 4, y + 16, 22, 1);
-    blit(ctx, HOOPS, HOOPS_PAL, x, y + (resting ? 1 : 0), { flip, rise: breath, swap: (asleep || blink) ? EYES_SHUT : null });
-    if (state.place === "pond") {
-      ctx.fillStyle = "#4f9fd6"; ctx.fillRect(x - 1, y + 11, 32, 7);
-      ctx.fillStyle = "#9fd3f2"; for (let i = 0; i < 32; i += 2) ctx.fillRect(x - 1 + i + (Math.floor(t * 2) % 2), y + 11, 1, 1);
-    }
-    if (asleep) {
-      ctx.fillStyle = night ? "#e6ecff" : "#3b2417";
-      for (let i = 0; i < 3; i++) {
-        if (Math.floor(t * 1.2) % 4 < i) continue; const zx = (flip ? x - 2 - i * 5 : x + 26 + i * 5), zy = y - 3 - i * 5 + (Math.sin(t * 2 + i) > 0 ? 1 : 0);
-        ["####", "..#.", ".#..", "####"].forEach((row, zy2) => { for (let zx2 = 0; zx2 < 4; zx2++) if (row[zx2] === "#") ctx.fillRect(zx + zx2, zy + zy2, 1, 1); });
-      }
-    }
-  }
+  if (state) drawHoops(ctx, t, night);
 
   // rain
   if (scene.rain) {
@@ -383,19 +367,144 @@ function drawFrame(ts) {
   requestAnimationFrame(drawFrame);
 }
 
-function showBubble(state) {
-  const thought = state.thought && state.thought !== "..." ? state.thought : "";
-  const b = $("bubble");
-  if (!thought) { b.style.display = "none"; return; }
-  const p = PLACES[state.place] || PLACES.muddy_bank;
-  b.textContent = thought;
-  b.style.left = Math.min(Math.max(p.x / 200 * 100, 22), 76) + "%";
-  b.style.top = ((p.y - 24) / 105 * 100) + "%";
-  b.style.display = "block";
+/* ---------- Hoops moving around ---------- */
+// Walking leg poses (rows 15 and 16 of the sprite), cycled while Hoops waddles.
+const LEGS = [
+  [".....odddo.......odddo........", ".....oooo........oooo........."],
+  ["....odddo.........odddo.......", "....oooo..........oooo........"],
+  [".....odddo.......odddo........", ".....oooo........oooo........."],
+  ["......odddo.....odddo.........", "......oooo......oooo.........."],
+];
+const YAWN = { "24,9":"m", "24,10":"m", "24,5":"b", "25,5":"b", "24,6":"o", "25,6":"o", "25,9":"m", "26,9":"m", "27,9":"m", "25,10":"m", "26,10":"t", "27,10":"m" };
+HOOPS_PAL.m = "#6a1f1f"; HOOPS_PAL.t = "#ef8f86";
+const WANDER = { wander: [14, 3], explore_closely: [10, 2], play: [12, 3], eat: [4, 1], watch: [3, 1], swim: [8, 2], make_something: [3, 1] };
+const inPond = (x, y) => ((x - 118) / 44) ** 2 + ((y - 82) / 10) ** 2 < 1;
+const actor = { x: 0, y: 0, flip: false, seq: [], stepStart: 0, walkPhase: 0, nextWander: 0, home: null, ready: false, lastT: 0 };
+
+function withLegs(rows, frame) { const r = rows.slice(); r[15] = LEGS[frame][0]; r[16] = LEGS[frame][1]; return r; }
+function stretched(rows, n) { return rows.map(r => r.slice(0, 12) + r[11].repeat(n) + r.slice(12)); }
+
+function placeAt(place) { const p = PLACES[place] || PLACES.muddy_bank; return { x: p.x, y: p.y, flip: p.x > 140 }; }
+
+// Hoops's routine when they wake: open eyes, yawn, stretch, shake off, then waddle to where they chose to be.
+function playWake(fromPlace, state) {
+  const from = placeAt(fromPlace), to = placeAt(state.place);
+  Object.assign(actor, { x: from.x, y: from.y, flip: from.flip, home: to, ready: true });
+  const muddy = fromPlace === "muddy_bank" ? "#7a4e2d" : inPond(from.x, from.y) ? "#9fd3f2" : "#efe2bd";
+  const seq = [];
+  if (state.doing !== "sleep") seq.push({ type: "sleep", dur: 1.6 }, { type: "blink", dur: 1.1 }, { type: "yawn", dur: 1.7 }, { type: "stretch", dur: 1.5 }, { type: "shake", dur: 1.0, color: muddy });
+  else seq.push({ type: "blink", dur: .8 });
+  seq.push({ type: "walk", to: { x: to.x, y: to.y } }, { type: "settle", dur: .4, flip: to.flip });
+  actor.seq = seq; actor.stepStart = actor.lastT; hideBubble();
+}
+function placeNow(state) {
+  const p = placeAt(state.place);
+  Object.assign(actor, { x: p.x, y: p.y, flip: p.flip, home: p, seq: [], ready: true });
+  showBubble(state);
 }
 
-async function main() {
-  drawIcons();
+function drawHoops(ctx, t, night) {
+  const state = scene.state; if (!actor.ready) return;
+  const dt = Math.min(.1, t - (actor.lastT || t)); actor.lastT = t;
+  let step = actor.seq[0], el = t - actor.stepStart;
+  // finish timed steps
+  if (step && step.dur && el > step.dur) {
+    if (step.flip !== undefined) actor.flip = step.flip;
+    actor.seq.shift(); actor.stepStart = t; step = actor.seq[0]; el = 0;
+    if (!step) showBubble(state);
+  }
+  // idle wandering once the routine is over
+  if (!step && state.doing !== "sleep" && t > actor.nextWander) {
+    const [rx, ry] = WANDER[state.doing] || [0, 0];
+    if (rx && actor.home) {
+      const tx = actor.home.x + Math.round((Math.random() * 2 - 1) * rx), ty = actor.home.y + Math.round((Math.random() * 2 - 1) * ry);
+      if (inPond(tx, ty) === inPond(actor.home.x, actor.home.y)) { actor.seq = [{ type: "walk", to: { x: tx, y: ty }, slow: true }]; actor.stepStart = t; step = actor.seq[0]; el = 0; hideBubble(); }
+    }
+    actor.nextWander = t + 4 + Math.random() * 5;
+  }
+
+  let rows = HOOPS, swap = null, rise = 0, dx = 0, lower = 0;
+  const type = step ? step.type : "idle";
+  const asleep = type === "sleep" || (type === "idle" && state.doing === "sleep");
+  const resting = asleep || (type === "idle" && state.doing === "rest");
+
+  if (type === "walk") {
+    const ddx = step.to.x - actor.x, ddy = step.to.y - actor.y, dist = Math.hypot(ddx, ddy);
+    const speed = (step.slow ? 7 : 14) * (inPond(actor.x, actor.y) ? .7 : 1);
+    if (dist < .6) { actor.x = step.to.x; actor.y = step.to.y; actor.seq.shift(); actor.stepStart = t; if (!actor.seq.length) { showBubble(state); actor.nextWander = t + 3 + Math.random() * 4; } }
+    else {
+      const m = Math.min(dist, speed * dt); actor.x += ddx / dist * m; actor.y += ddy / dist * m;
+      if (Math.abs(ddx) > .3) actor.flip = ddx < 0;
+      actor.walkPhase += dt * 8;
+      const f = Math.floor(actor.walkPhase) % 4; rows = withLegs(HOOPS, f); rise = f % 2;
+    }
+  } else if (type === "blink") {
+    swap = (el % .5) < .18 || el < .3 ? EYES_SHUT : null; lower = 1;
+  } else if (type === "yawn") {
+    swap = el > .2 && el < step.dur - .3 ? YAWN : EYES_SHUT; rise = el > .3 && el < step.dur - .3 ? 1 : 0;
+    if (el > .3 && el < step.dur - .3) speak("*yaaawn*"); else hideBubble();
+  } else if (type === "stretch") {
+    const k = Math.sin(Math.min(1, el / step.dur) * Math.PI); rows = stretched(HOOPS, Math.round(k * 4)); swap = k > .5 ? EYES_SHUT : null;
+    if (actor.flip) dx = -Math.round(k * 4);
+  } else if (type === "shake") {
+    dx = Math.floor(t * 24) % 2 ? 1 : -1;
+    ctx.fillStyle = step.color;
+    for (let i = 0; i < 8; i++) { const a = i * .8 + el * 3, r = 10 + el * 14; ctx.fillRect(Math.round(actor.x + Math.cos(a) * r * 1.4), Math.round(actor.y - 6 + Math.sin(a) * r * .6), 1, 1); }
+  } else {
+    // idle or sleeping: breathe, blink now and then
+    rise = (Math.sin(t * (asleep ? 1.6 : 2.6)) > 0) ? 1 : 0;
+    if (asleep || (!resting && (t % 4) < .15)) swap = EYES_SHUT;
+    if (resting || type === "sleep") lower = 1;
+  }
+
+  const w = rows[0].length;
+  const x = Math.round(actor.x - 15) + dx, y = Math.round(actor.y - 15);
+  const swim = inPond(actor.x, actor.y);
+  if (!swim) { ctx.fillStyle = "rgba(59,36,23,.25)"; ctx.fillRect(x + 4, y + 16, w - 8, 1); }
+  blit(ctx, rows, HOOPS_PAL, x, y + lower, { flip: actor.flip, rise, swap });
+  if (swim) {
+    // water in front of Hoops, only where the pond actually is
+    for (let i = -1; i <= w; i++) for (let j = 11; j < 18; j++) {
+      const px = x + i, py = y + j;
+      if (((px - 118) / 47) ** 2 + ((py - 82) / 12.5) ** 2 > 1) continue;
+      ctx.fillStyle = j === 11 && (i + Math.floor(t * 2)) % 2 === 0 ? "#9fd3f2" : "#4f9fd6"; ctx.fillRect(px, py, 1, 1);
+    }
+  }
+  if (asleep) {
+    ctx.fillStyle = night ? "#e6ecff" : "#3b2417";
+    for (let i = 0; i < 3; i++) {
+      if (Math.floor(t * 1.2) % 4 < i) continue;
+      const zx = (actor.flip ? x - 2 - i * 5 : x + 26 + i * 5), zy = y - 3 - i * 5 + (Math.sin(t * 2 + i) > 0 ? 1 : 0);
+      ["####", "..#.", ".#..", "####"].forEach((row, zy2) => { for (let zx2 = 0; zx2 < 4; zx2++) if (row[zx2] === "#") ctx.fillRect(zx + zx2, zy + zy2, 1, 1); });
+    }
+  }
+  if ($("bubble").style.display === "block") positionBubble();
+}
+
+function positionBubble() {
+  const b = $("bubble");
+  b.style.left = Math.min(Math.max(actor.x / 200 * 100, 22), 76) + "%";
+  b.style.top = ((actor.y - 24) / 105 * 100) + "%";
+}
+function speak(text) { const b = $("bubble"); if (b.textContent !== text) b.textContent = text; b.style.display = "block"; positionBubble(); }
+function hideBubble() { $("bubble").style.display = "none"; }
+function showBubble(state) {
+  const thought = state && state.thought && state.thought !== "..." ? state.thought : "";
+  if (thought) speak(thought); else hideBubble();
+}
+
+// Where Hoops was at their previous wake, so they can walk from there.
+function previousPlace(state, diary) {
+  const seen = localStorage.getItem("hoops.place");
+  if (seen && PLACES[seen]) return seen;
+  const before = diary.filter(e => e.time !== state.last_wake);
+  return before.length ? before[before.length - 1].place : state.place;
+}
+function rememberSeen(state) {
+  try { localStorage.setItem("hoops.wake", state.last_wake || ""); localStorage.setItem("hoops.place", state.place); } catch {}
+}
+
+async function render() {
   const [state, diary, disc, notes, wishes, reading] = await Promise.all([
     get("state.json", null), get("diary.json", []), get("discoveries.json", { likes: [], dislikes: [], goals: [], self_changes: [] }),
     get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }),
@@ -405,15 +514,13 @@ async function main() {
   scene.state = state; scene.last = last;
   scene.tod = last?.time_of_day || "afternoon";
   scene.rain = !!(last && /rain/.test(last.weather));
-  requestAnimationFrame(drawFrame);
-  if (!state) { $("now").textContent = "Couldn't load Hoops's memory."; return; }
+  if (!state) { $("now").textContent = "Couldn't load Hoops's memory."; return { state, diary }; }
 
   const name = esc(state.name);
   document.title = `${state.name}'s pond`;
   $("title").innerHTML = `${name}'s pond`;
   $("sub").textContent = `A baby capybara figuring out who they are. Pronouns: ${state.pronouns}.`;
   $("chip").textContent = last ? `${last.time_of_day}${last.weather ? " · " + last.weather : ""}` : "first nap";
-  showBubble(state);
 
   if (!state.last_wake) {
     $("now").innerHTML = `<b>${name}</b> hasn't woken up for the first time yet. They're curled up asleep ${PLACES[state.place].label}.`;
@@ -470,6 +577,29 @@ async function main() {
 
   $("wishes").innerHTML = wishes.length ? `<ul class="plain wishes">${wishes.slice().reverse().map(w => `<li>${esc(w.text)} <span class="meta">(${esc(w.status)})</span></li>`).join("")}</ul>`
     : `<p class="empty">No wishes yet. If ${name} wishes for something, Emilio decides.</p>`;
+  return { state, diary };
+}
+
+async function main() {
+  drawIcons();
+  const { state, diary } = await render();
+  requestAnimationFrame(drawFrame);
+  if (!state) return;
+  let seenWake = null; try { seenWake = localStorage.getItem("hoops.wake"); } catch {}
+  if (state.last_wake && seenWake !== state.last_wake) playWake(previousPlace(state, diary), state);
+  else placeNow(state);
+  rememberSeen(state);
+  $("replay").hidden = !state.last_wake;
+  $("replay").onclick = () => { const st = scene.state, before = diary.filter(e => e.time !== st.last_wake); playWake(before.length ? before[before.length - 1].place : st.place, st); };
+
+  // While the page is open, check every 2 minutes whether Hoops has woken up again.
+  setInterval(async () => {
+    const fresh = await get("state.json", null);
+    if (!fresh || fresh.last_wake === scene.state?.last_wake) return;
+    const from = scene.state.place;
+    const data = await render();
+    if (data.state) { playWake(from, data.state); rememberSeen(data.state); }
+  }, 120000);
 }
 main();
 </script>
