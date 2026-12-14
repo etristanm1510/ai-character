@@ -71,7 +71,7 @@
   .card h2 canvas { width:24px; height:24px; image-rendering:pixelated; }
   .card .body { padding: 0 16px; }
   .h-feel h2 { background:#e9795d; } .h-disc h2 { background:#5b9a3c; } .h-talk h2 { background:#4f8fc9; }
-  .h-wish h2 { background:#c08a2e; } .h-diary h2 { background:#8a5a9e; } .h-read h2 { background:#3f9a8f; }
+  .h-wish h2 { background:#c08a2e; } .h-proj h2 { background:#7a8f2e; } .h-diary h2 { background:#8a5a9e; } .h-read h2 { background:#3f9a8f; }
   .h-web h2 { background:#5b6fc2; }
   .feel-tag.web-tag { background:#5b6fc2; }
   .search-chip { display:inline-block; background:#e8ebf8; padding:1px 8px; margin:2px 4px 2px 0; font-size:.9rem; box-shadow:0 0 0 2px #5b6fc2; }
@@ -144,13 +144,14 @@
     <div class="col">
       <section class="px card h-feel"><h2><canvas data-icon="heart" width="8" height="8"></canvas>How Hoops feels</h2><div class="body" id="needs"></div></section>
       <section class="px card h-disc"><h2><canvas data-icon="leaf" width="8" height="8"></canvas>Things Hoops has discovered</h2><div class="body" id="discoveries"></div></section>
+      <section class="px card h-proj"><h2><canvas data-icon="leaf" width="8" height="8"></canvas>Projects</h2><div class="body" id="projects"></div></section>
       <section class="px card h-wish"><h2><canvas data-icon="star" width="8" height="8"></canvas>Wishes</h2><div class="body" id="wishes"></div></section>
     </div>
     <div class="col">
       <section class="px card h-talk">
         <h2><canvas data-icon="letter" width="8" height="8"></canvas>Mailbox</h2>
         <div class="body">
-          <p style="margin-top:0">Leave Hoops a note. They read a few each time they wake up (about once an hour) and may write back here. Notes are letters, not commands: Hoops decides for themself. You need a free GitHub account, and you can leave one note a day.</p>
+          <p style="margin-top:0">Leave Hoops a note. They read a few each time they wake up and may write back here. Notes are letters, not commands: Hoops decides for themself. You need a free GitHub account, and you can leave one note a day.</p>
           <a class="btn" id="noteLink" href="#">Leave a note</a>
           <p class="meta" id="waiting"></p>
           <div id="notes"></div>
@@ -162,7 +163,7 @@
     </div>
   </div>
 
-  <footer>Hoops lives here on their own, waking up about once an hour and reading a little Wikipedia every couple of hours, and now and then choosing to explore the web on their own. This page shows their memory as it is right now.</footer>
+  <footer>Hoops lives here on their own, waking up whenever they choose, working on their own projects, reading a little Wikipedia every couple of hours, and now and then choosing to explore the web on their own. This page shows their memory as it is right now.</footer>
 </main>
 
 <script>
@@ -179,7 +180,7 @@ const PLACES = {
 const ACTION_WORDS = {
   eat: "eating", sleep: "sleeping", rest: "resting", swim: "swimming", mud_bath: "having a mud bath",
   wander: "wandering", explore_closely: "exploring", play: "playing", watch: "watching", make_something: "making something",
-  read: "reading", browse_web: "exploring the web",
+  read: "reading", browse_web: "exploring the web", think: "thinking", work_on_project: "working on a project",
 };
 const NEED_LABELS = { fullness: "Full", energy: "Energy", fun: "Fun", comfort: "Comfort" };
 const NEED_COLORS = { fullness: "#7cc04f", energy: "#f2c14e", fun: "#e9795d", comfort: "#6fb3e8" };
@@ -511,9 +512,9 @@ function rememberSeen(state) {
 }
 
 async function render() {
-  const [state, diary, disc, notes, wishes, reading, web] = await Promise.all([
+  const [state, diary, disc, notes, wishes, reading, web, proj] = await Promise.all([
     get("state.json", null), get("diary.json", []), get("discoveries.json", { likes: [], dislikes: [], goals: [], self_changes: [] }),
-    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }),
+    get("notes.json", []), get("wishes.json", []), get("reading.json", { topics: {}, log: [] }), get("browsing.json", { log: [] }), get("projects.json", { projects: [] }),
   ]);
   $("noteLink").href = `https://github.com/${REPO}/issues/new?template=note-for-hoops.yml`;
   const last = diary[diary.length - 1];
@@ -533,7 +534,8 @@ async function render() {
   } else {
     const place = PLACES[state.place]?.label || state.place;
     $("now").innerHTML = `<b>${name}</b> is ${ACTION_WORDS[state.doing] || esc(state.doing)} ${place}` +
-      (state.feeling ? `, feeling <i>${esc(state.feeling)}</i>` : "") + `. <span class="meta">Last woke ${when(state.last_wake)}.</span>`;
+      (state.feeling ? `, feeling <i>${esc(state.feeling)}</i>` : "") + `. <span class="meta">Last woke ${when(state.last_wake)}` +
+      (state.next_wake ? ` · plans to wake again around ${new Date(state.next_wake).toLocaleTimeString(undefined, { timeStyle: "short" })}` : "") + `.</span>`;
   }
 
   $("needs").innerHTML = Object.entries(state.needs).map(([k, v]) => {
@@ -597,6 +599,14 @@ async function render() {
     .then(open => { const n = open.filter(i => !i.pull_request).length;
       if (n) $("waiting").textContent = `${n} note${n > 1 ? "s" : ""} waiting for ${state.name} to read.`; })
     .catch(() => {});
+
+  const projs = (proj.projects || []).slice().reverse();
+  const live = projs.filter(p => p.status === "active"), past = projs.filter(p => p.status !== "active").slice(0, 6);
+  $("projects").innerHTML = (live.length ? live.map(p =>
+      `<div class="note"><b>${esc(p.title)}</b><div class="meta">started ${when(p.started)}${p.why ? ` · because ${esc(p.why)}` : ""}</div>` +
+      (p.log.length ? `<ul class="plain">${p.log.slice(-4).reverse().map(l => `<li>${esc(l.note)} <span class="meta">${when(l.time)}</span></li>`).join("")}</ul>` : "") + `</div>`).join("")
+    : `<p class="empty">No projects yet. When ${name} wants to do something bigger than one moment, it shows up here.</p>`) +
+    (past.length ? `<div class="sublabel">Earlier projects</div><ul class="plain">${past.map(p => `<li>${esc(p.title)} <span class="meta">(${p.status === "done" ? "finished" : "dropped"})</span></li>`).join("")}</ul>` : "");
 
   $("wishes").innerHTML = wishes.length ? `<ul class="plain wishes">${wishes.slice().reverse().map(w => `<li>${esc(w.text)} <span class="meta">(${esc(w.status)})</span></li>`).join("")}</ul>`
     : `<p class="empty">No wishes yet. If ${name} wishes for something, Emilio decides.</p>`;

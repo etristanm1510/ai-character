@@ -2,7 +2,7 @@ name: Hoops wakes up
 
 on:
   schedule:
-    - cron: "23 * * * *"   # once an hour, at 23 minutes past
+    - cron: "*/15 * * * *"  # check every 15 minutes; Hoops only wakes when they chose to (or Emilio wrote)
   workflow_dispatch:        # lets you wake Hoops by hand from the Actions tab
 
 permissions:
@@ -34,19 +34,32 @@ jobs:
       - uses: actions/checkout@v4
         if: steps.key.outputs.ready == 'true'
 
-      - uses: actions/setup-python@v5
+      - name: Is it time for Hoops to wake?
+        id: due
         if: steps.key.outputs.ready == 'true'
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "Woken by hand."
+            echo "wake=yes" >> "$GITHUB_OUTPUT"
+          else
+            answer=$(python3 brain/should_wake.py)
+            echo "Time to wake: $answer"
+            echo "wake=$answer" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.key.outputs.ready == 'true' && steps.due.outputs.wake == 'yes'
         with:
           python-version: "3.12"
 
       - name: Think
-        if: steps.key.outputs.ready == 'true'
+        if: steps.key.outputs.ready == 'true' && steps.due.outputs.wake == 'yes'
         run: |
           pip install -q -r brain/requirements.txt
           python brain/hoops.py
 
       - name: Save memory
-        if: steps.key.outputs.ready == 'true'
+        if: steps.key.outputs.ready == 'true' && steps.due.outputs.wake == 'yes'
         run: |
           git config user.name "Hoops"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

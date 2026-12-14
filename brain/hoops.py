@@ -29,6 +29,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import browsing  # noqa: E402
+import life  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MEM = ROOT / "memory"
@@ -67,6 +68,10 @@ ACTIONS = {
                        "about": "sit still and watch something (clouds, water, bugs...)"},
     "make_something": {"needs": {"fun": 15, "energy": -6},                  "where": None,
                        "about": "make or arrange something (pebbles, sticks, marks in the mud, a sound...)"},
+    "think":          {"needs": {"fun": 8, "energy": -3},                   "where": None,
+                       "about": "think hard about a question or idea you have, and write down what you figure out"},
+    "work_on_project":{"needs": {"fun": 12, "energy": -6},                  "where": None,
+                       "about": "spend this moment on one of your projects (say what you do in project_note)"},
     "browse_web":     {"needs": {"fun": 20, "energy": -6},                  "where": None,
                        "about": "go on the internet: search for whatever you are curious about and read pages you pick (only when the internet is open)"},
 }
@@ -352,6 +357,7 @@ def decision_schema(note_ids, article=None, can_choose=False, can_browse=False):
             "new_name": {"type": "string", "description": "empty unless you truly decide to change your name"},
             "new_pronouns": {"type": "string", "description": "empty unless you decide to change your pronouns or gender"},
             "wish": {"type": "string", "description": "empty, or something you wish you had (Emilio decides)"},
+            "next_wake_minutes": life.wake_schema(),
             "replies": {
                 "type": "array",
                 "items": {
@@ -366,7 +372,7 @@ def decision_schema(note_ids, article=None, can_choose=False, can_browse=False):
             },
         },
         "required": ["action", "place", "what_exactly", "thought", "feeling", "diary",
-                     "discovery_kind", "discovery", "new_name", "new_pronouns", "wish", "replies"],
+                     "discovery_kind", "discovery", "new_name", "new_pronouns", "wish", "next_wake_minutes", "replies"],
         "additionalProperties": False,
     }
     props, required = schema["properties"], schema["required"]
@@ -402,7 +408,11 @@ How your life works:
 {places}
 - Your needs (0 = very low, 100 = fully satisfied) are just feelings in your body. Low fullness means hungry, low energy means sleepy, low fun means bored, low comfort means uneasy.
 - You are new to life, but your mind is bright and quick. You understand what you see and read, connect it to things you already know, form your own opinions, and ask questions. When something is complicated, you work out what it means instead of giving up, and you often want to know more.
-- What you do not have yet is favorites. Notice how things feel and only write a "like", "dislike" or "goal" when an experience truly taught you one. Do not invent likes out of nowhere, and do not repeat ones you already have.
+- What you do not have yet is favorites, so you find them by living. When something clearly felt good or bad, say so: write a "like" or "dislike" for it (don't repeat ones you already have). When you want something bigger, write a "goal" or start a project.
+- Take initiative. You are not waiting for things to happen to you: follow your curiosity, try things you have not tried, come back to questions you left open, and pick up your projects. Vary what you do; don't just eat, rest and watch.
+- Things you did not understand before are puzzles to come back to, not things to avoid.
+- Projects are things you choose to do over many days: learning about something, making or building something, exploring every corner of the pond, figuring out a question. Start one whenever you want, work on it when you feel like it (work_on_project), and finish or drop it whenever you decide.
+- You also choose when to wake up next (next_wake_minutes): soon if you are in the middle of something or excited, later if you are sleepy or content. Thinking costs a little money, so don't wake every 15 minutes just because you can.
 - Write your diary in honest, first-person words, with the warmth of a young animal and the curiosity of a clever one: what you noticed, what you think about it, and what you wonder. Never mention needs as numbers, menus, prompts, or being an AI program.
 
 Visitor notes:
@@ -425,7 +435,15 @@ You cannot buy anything or spend money. If you wish for something, write it as a
 """
 
 
-def ask_claude(settings, context, note_ids, article=None, can_choose=False, can_browse=False):
+def with_projects(schema, projects):
+    if projects is not None:
+        extra = life.project_schema_props(projects)
+        schema["properties"].update(extra)
+        schema["required"] += list(extra)
+    return schema
+
+
+def ask_claude(settings, context, note_ids, article=None, can_choose=False, can_browse=False, projects=None):
     import anthropic
 
     client = anthropic.Anthropic()
@@ -435,7 +453,7 @@ def ask_claude(settings, context, note_ids, article=None, can_choose=False, can_
         system=system_prompt(),
         output_config={
             "effort": "medium",
-            "format": {"type": "json_schema", "schema": decision_schema(note_ids, article, can_choose, can_browse)},
+            "format": {"type": "json_schema", "schema": with_projects(decision_schema(note_ids, article, can_choose, can_browse), projects)},
         },
         messages=[{"role": "user", "content": context}],
     )
@@ -544,6 +562,7 @@ def wake(force_think=False):
     web.setdefault("month", "")
     web.setdefault("searches_this_month", 0)
     web.setdefault("log", [])
+    projects = load("projects.json", life.new_projects())
 
     now = datetime.now(timezone.utc)
     local = now.astimezone(ZoneInfo(settings.get("timezone", "UTC")))
@@ -572,8 +591,10 @@ def wake(force_think=False):
     state["wakes"] = state.get("wakes", 0) + 1
     state["last_wake"] = now.isoformat(timespec="seconds")
 
-    # Out of thinking money, or low and not this wake's turn: Hoops just sleeps (free).
-    if not force_think and (left <= 0 or (low_money and state["wakes"] % 3 != 0)):
+    # Out of thinking money: Hoops just sleeps (free) and checks again in 8 hours.
+    # (When money is only low, Hoops still thinks but can't wake more than every 2 hours.)
+    if not force_think and left <= 0:
+        state["next_wake"] = (now + life.timedelta(minutes=480)).isoformat(timespec="seconds")
         state["doing"], state["thought"] = "sleep", "zzz..."
         state["needs"]["energy"] = clamp(state["needs"]["energy"] + 30)
         save("state.json", state)
@@ -598,7 +619,8 @@ def wake(force_think=False):
     can_browse = browse_is_due(web, settings, now, low_money)
     context = build_context(state, world, diary, discoveries, notes, wishes, reading, article, web, can_browse)
 
-    d, cost = ask_claude(settings, context, note_ids, article, can_choose, can_browse)
+    context += "\n" + life.projects_context(projects)
+    d, cost = ask_claude(settings, context, note_ids, article, can_choose, can_browse, projects)
 
     outcome = apply_decision(d, state, note_ids, can_browse)
     stamp = now.isoformat(timespec="seconds")
@@ -641,6 +663,10 @@ def wake(force_think=False):
             "needs": dict(state["needs"]),
         })
         print(f"Read '{article['title']}' and felt {feeling}." + (f" Reading grew a new {grown[:-1]}!" if grown else ""))
+    project_line = life.apply_project(d, projects, stamp)
+    if project_line:
+        entry["project"] = project_line
+    slept = life.set_next_wake(state, d, now, low_money)
     diary.append(entry)
 
     kind = d.get("discovery_kind")
@@ -681,8 +707,9 @@ def wake(force_think=False):
     save("notes.json", notes_log[-200:])
     save("reading.json", reading)
     save("browsing.json", web)
+    save("projects.json", projects)
     print(f"{state['name']} chose to {d['action']} at {d['place']}: {entry['diary']}")
-    print(f"This thought cost about ${cost:.5f}.")
+    print(f"This thought cost about ${cost:.5f}. Next wake in {slept} minutes." + (f" ({project_line})" if project_line else ""))
 
 
 if __name__ == "__main__":
