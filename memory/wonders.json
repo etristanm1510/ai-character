@@ -1,1 +1,10 @@
-{"open": [], "explored": []}
+{
+  "open": [
+    {
+      "id": "w1",
+      "q": "what makes a song feel finished?",
+      "time": "2026-12-14T22:39:05+00:00"
+    }
+  ],
+  "explored": []
+}
