@@ -1,6 +1,6 @@
 {
   "model": "claude-haiku-5-5",
-  "monthly_budget_usd": 3.0,
+  "monthly_budget_usd": 4.75,
   "timezone": "America/Costa_Rica",
   "price_per_million_input_usd": 0.1,
   "price_per_million_output_usd": 0.5,
@@ -9,10 +9,11 @@
   "read_every_hours": 2,
   "reading_max_chars": 1200,
   "max_owner_note_length": 4000,
-  "browse_every_hours": 4,
-  "browse_max_searches": 2,
-  "browse_max_pages": 3,
+  "browse_every_hours": 0,
+  "browse_max_searches": 5,
+  "browse_max_pages": 8,
   "browse_page_max_tokens": 4000,
-  "max_web_searches_per_month": 100,
-  "price_per_web_search_usd": 0.01
+  "max_web_searches_per_month": 300,
+  "price_per_web_search_usd": 0.01,
+  "browsing_on": true
 }

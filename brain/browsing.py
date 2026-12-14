@@ -121,7 +121,7 @@ def browse(settings, sheet, context_lines, wanted):
 
     cost, searches, queries, pages, finish = 0.0, 0, [], [], None
     nudged = False
-    for _ in range(6):   # a few steps per trip, never more
+    for _ in range(10):   # a handful of steps per trip, never more
         try:
             response = client.messages.create(
                 model=settings.get("model", "claude-haiku-5-5"),
