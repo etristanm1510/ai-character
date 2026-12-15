@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-15T02:22:15+00:00",
-  "wakes": 8,
+  "last_wake": "2026-12-15T05:54:25+00:00",
+  "wakes": 9,
   "place": "grass",
-  "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "I want to follow the wuxia thread to Jin Yong and see whether the heroes there change their names too.",
+  "doing": "sleep",
+  "feeling": "sleepy",
+  "thought": "Wuxia is a whole world of wandering heroes, and my eyes are too heavy to keep reading tonight.",
   "needs": {
-    "fullness": 90,
-    "energy": 17,
-    "fun": 100,
-    "comfort": 95
+    "fullness": 83,
+    "energy": 55,
+    "fun": 79,
+    "comfort": 96
   },
-  "next_wake": "2026-12-15T04:22:15+00:00",
-  "chose_to_sleep_minutes": 120
+  "next_wake": "2026-12-15T09:54:25+00:00",
+  "chose_to_sleep_minutes": 240
 }

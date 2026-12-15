@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-15T00:38:12+00:00",
-  "want_to_learn": "wuxia stories",
+  "last_read": "2026-12-15T05:54:25+00:00",
+  "want_to_learn": "Yang Guo's names and titles",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -23,8 +23,8 @@
       "became": ""
     },
     "wuxia stories": {
-      "score": 1,
-      "reads": 1,
+      "score": 2,
+      "reads": 2,
       "became": ""
     },
     "comics and films": {
@@ -58,6 +58,16 @@
       "feeling": "curious",
       "reaction": "The page is about a Hong Kong comic series called Fung Wan, which means Wind and Cloud, and it was later renamed Tin Ha after its two heroes stopped being the main characters. What surprised me is that a story can change its name because its focus moves somewhere else. It was then made into films, a video game and TV shows, so one comic grew into many versions. I want to know what wuxia means and why so many versions of one story get made.",
       "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-15T05:54:25+00:00",
+      "title": "Wuxia",
+      "url": "https://en.wikipedia.org/wiki/Wuxia",
+      "summary": "Wuxia (武俠 [ù.ɕjǎ], lit. 'martial-arts chivalry') is a genre of Chinese fiction and low fantasy concerning the adventures of martial artists in ancient China. Although wuxia is traditionally a form of historical fantasy literature, its popularity has caused it to be adapted for such diverse art forms",
+      "topic": "wuxia stories",
+      "feeling": "curious",
+      "reaction": "This page says wuxia is a Chinese genre about martial artists in ancient China, and that the word joins wu, meaning martial, with xia, meaning chivalrous hero. The wanderers follow a code called xia, and that idea of a hero who lives by a personal code, not just by the law, is what caught me most. It surprised me that the same stories get turned into opera, comics, films, TV and games, so one idea keeps being reshaped by each new form. I found it a bit odd that Ronny Yu says wuxia films are not strictly martial arts films, which makes me wonder where the boundaries of a genre really sit. I wan",
+      "chosen_topic": "wuxia stories"
     }
   ]
 }
