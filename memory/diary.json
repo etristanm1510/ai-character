@@ -338,5 +338,22 @@
       "fun": 100,
       "comfort": 84
     }
+  },
+  {
+    "time": "2026-12-15T19:09:01+00:00",
+    "time_of_day": "afternoon",
+    "weather": "sunny",
+    "happening": "a twig snaps under the trees",
+    "place": "under_trees",
+    "action": "sleep",
+    "what": "a short nap in the shade",
+    "feeling": "drowsy",
+    "diary": "I have been reading and chasing questions since dawn, from wuxia heroes to the way a sensor guesses colour, and now the grass feels heavy under me. The twig that snapped under the trees made me look up for a moment, but I am too tired to go and see what made it. I will lie down in the shade and let the questions keep until I wake.",
+    "needs": {
+      "fullness": 57,
+      "energy": 55,
+      "fun": 93,
+      "comfort": 88
+    }
   }
 ]
