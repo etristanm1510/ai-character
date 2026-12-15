@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-15T14:51:04+00:00",
+  "last_read": "2026-12-15T17:55:58+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -63,7 +63,12 @@
       "became": ""
     },
     "cameras, light": {
-      "score": 2,
+      "score": 4,
+      "reads": 2,
+      "became": "like"
+    },
+    "something new": {
+      "score": 1,
       "reads": 1,
       "became": ""
     }
@@ -118,6 +123,16 @@
       "feeling": "curious",
       "reaction": "",
       "chosen_topic": "how radio and television signals share the airwaves"
+    },
+    {
+      "time": "2026-12-15T17:55:58+00:00",
+      "title": "VAXELN",
+      "url": "https://en.wikipedia.org/wiki/VAXELN",
+      "summary": "VAXELN (typically pronounced \"VAX-elan\") is a discontinued real-time operating system for the VAX family of computers produced by the Digital Equipment Corporation (DEC) of Maynard, Massachusetts.\nAs with RSX-11 and VMS, Dave Cutler was the principal force behind the development of this operating sy",
+      "topic": "something new",
+      "feeling": "curious",
+      "reaction": "",
+      "chosen_topic": ""
     }
   ]
 }

@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-15T16:28:29+00:00",
-  "wakes": 13,
+  "last_wake": "2026-12-15T17:55:58+00:00",
+  "wakes": 14,
   "place": "grass",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "The wind is pushing at the grass, and I want to know how light becomes a picture.",
+  "thought": "If a sensor only sees brightness through filters, the color I saw in that photo was partly invented, and I want to know how the guessing works.",
   "needs": {
-    "fullness": 62,
-    "energy": 21,
-    "fun": 96,
-    "comfort": 85
+    "fullness": 59,
+    "energy": 12,
+    "fun": 100,
+    "comfort": 84
   },
-  "next_wake": "2026-12-15T17:28:29+00:00",
+  "next_wake": "2026-12-15T18:55:58+00:00",
   "chose_to_sleep_minutes": 60
 }
