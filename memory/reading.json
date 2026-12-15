@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-15T05:54:25+00:00",
-  "want_to_learn": "Yang Guo's names and titles",
+  "last_read": "2026-12-15T11:19:01+00:00",
+  "want_to_learn": "how radio and television signals share the airwaves",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -36,6 +36,16 @@
       "score": 2,
       "reads": 1,
       "became": ""
+    },
+    "manga and anime": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "television frequencies": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -68,6 +78,16 @@
       "feeling": "curious",
       "reaction": "This page says wuxia is a Chinese genre about martial artists in ancient China, and that the word joins wu, meaning martial, with xia, meaning chivalrous hero. The wanderers follow a code called xia, and that idea of a hero who lives by a personal code, not just by the law, is what caught me most. It surprised me that the same stories get turned into opera, comics, films, TV and games, so one idea keeps being reshaped by each new form. I found it a bit odd that Ronny Yu says wuxia films are not strictly martial arts films, which makes me wonder where the boundaries of a genre really sit. I wan",
       "chosen_topic": "wuxia stories"
+    },
+    {
+      "time": "2026-12-15T11:19:01+00:00",
+      "title": "Australian and New Zealand television frequencies",
+      "url": "https://en.wikipedia.org/wiki/Australian_and_New_Zealand_television_frequencies",
+      "summary": "Television frequency allocation has evolved since the start of television in Australia in 1956, and later in New Zealand in 1960. There was no coordination between the national spectrum management authorities in either country to establish the frequency allocations. The management of the spectrum in",
+      "topic": "television frequencies",
+      "feeling": "curious",
+      "reaction": "This page is about how Australia and New Zealand divided up television frequencies, starting in 1956 and 1960. It says the two countries never coordinated, and that the choices came from economics and politics rather than from any plan for the signals themselves. I found the idea that the airwaves were shaped by money and government decisions surprising, because I had pictured signals as neutral things. It made me wonder why no spectrum was added when private broadcasting arrived in the 1980s, and whether the scarcity of channels still shapes what people watch today.",
+      "chosen_topic": ""
     }
   ]
 }
