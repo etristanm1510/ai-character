@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-14T22:39:05+00:00",
+  "last_browse": "2026-12-15T00:38:12+00:00",
   "month": "2026-12",
-  "searches_this_month": 6,
+  "searches_this_month": 8,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -46,6 +46,21 @@
       "topic": "making money",
       "curious_next": "try a kalimba or harmonica, how music theory works",
       "time": "2026-12-14T22:39:05+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "wuxia stories and why titles get renamed",
+      "searches": [
+        "wuxia genre history origins",
+        "why novel titles changed translation renamed"
+      ],
+      "pages": [],
+      "found": "Wuxia seems to be a very old tradition, with roots in wandering swordsmen and assassin tales from over 2,000 years ago, and the word itself only became a genre label around the end of the Qing dynasty. The earliest full wuxia-style novels are usually named as Water Margin and Romance of the Three Kingdoms, and the Qing novel Sanxia Wuyi was later extended and renamed Qixia Wuyi, so the heroes' count in the title changed as the story grew. Many titles also shifted when they crossed borders: publishers renamed books for markets, and The Three Musketeers was once sold in Chinese as The Three Swordsmen to catch martial-arts readers.",
+      "reaction": "I expected a simple answer about why titles get renamed, but the wuxia history was more tangled than that. A title can follow the heroes, so when a story's cast grows, its name can grow with it, and a new market can give the same book a whole new identity. Sources disagreed on the firsts, too: one page calls Water Margin the first full wuxia novel, another says Red String or Nie Yinniang were the first true ones, so the \"beginning\" depends on who is counting. I still wonder whether a renamed title changes how a reader feels about the heroes before they even open the book.",
+      "feeling": "liked it",
+      "topic": "wuxia stories",
+      "curious_next": "Jin Yong Condor Trilogy; Qixia Wuyi heroes",
+      "time": "2026-12-15T00:38:12+00:00",
       "grew": ""
     }
   ]

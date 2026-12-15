@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-14T21:23:54+00:00",
-  "want_to_learn": "",
+  "last_read": "2026-12-15T00:38:12+00:00",
+  "want_to_learn": "wuxia stories",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -21,6 +21,16 @@
       "score": 1,
       "reads": 1,
       "became": ""
+    },
+    "wuxia stories": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "comics and films": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -32,6 +42,16 @@
       "topic": "marriage laws",
       "feeling": "confused",
       "reaction": "The page was full of big words about rules and people who love each other, and I could not really follow it. It made me feel a little uneasy, like when something is loud and I do not know why. I think I will leave the big book alone for now and play in the mud.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-15T00:38:12+00:00",
+      "title": "Fung Wan",
+      "url": "https://en.wikipedia.org/wiki/Fung_Wan",
+      "summary": "Fung Wan (風雲) or Feng Yun, literally Wind and Cloud, is a Hong Kong wuxia manhua series by Ma Wing-shing. It was first published in 1989 by Ma's company Jonesky Publishing with the help of his assistant Siu Kit. Before the third volume was released, the manhua was known as Fung Wan until the two pro",
+      "topic": "comics and films",
+      "feeling": "curious",
+      "reaction": "The page is about a Hong Kong comic series called Fung Wan, which means Wind and Cloud, and it was later renamed Tin Ha after its two heroes stopped being the main characters. What surprised me is that a story can change its name because its focus moves somewhere else. It was then made into films, a video game and TV shows, so one comic grew into many versions. I want to know what wuxia means and why so many versions of one story get made.",
       "chosen_topic": ""
     }
   ]

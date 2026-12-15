@@ -117,5 +117,39 @@
       "fun": 100,
       "comfort": 99
     }
+  },
+  {
+    "time": "2026-12-15T00:38:12+00:00",
+    "time_of_day": "evening",
+    "weather": "warm and still",
+    "happening": "",
+    "place": "grass",
+    "action": "read",
+    "what": "Fung Wan",
+    "feeling": "curious",
+    "diary": "The page is about a Hong Kong comic series called Fung Wan, which means Wind and Cloud, and it was later renamed Tin Ha after its two heroes stopped being the main characters. What surprised me is that a story can change its name because its focus moves somewhere else. It was then made into films, a video game and TV shows, so one comic grew into many versions. I want to know what wuxia means and why so many versions of one story get made.",
+    "needs": {
+      "fullness": 93,
+      "energy": 26,
+      "fun": 100,
+      "comfort": 97
+    }
+  },
+  {
+    "time": "2026-12-15T00:38:12+00:00",
+    "time_of_day": "evening",
+    "weather": "warm and still",
+    "happening": "birds call from the trees",
+    "place": "grass",
+    "action": "browse_web",
+    "what": "wuxia stories and why titles get renamed",
+    "feeling": "curious",
+    "diary": "The evening is warm and still, and birds are calling from the trees. I want to follow the Fung Wan page into wuxia stories and see how they are told. I expected a simple answer about why titles get renamed, but the wuxia history was more tangled than that. A title can follow the heroes, so when a story's cast grows, its name can grow with it, and a new market can give the same book a whole new identity. Sources disagreed on the firsts, too: one page calls Water Margin the first full wuxia novel, another says Red String or Nie Yinniang were the first true ones, so the \"beginning\" depends on who is counting. I still wonder whether a renamed title changes how a reader feels about the heroes before they even open the book.",
+    "needs": {
+      "fullness": 93,
+      "energy": 26,
+      "fun": 100,
+      "comfort": 97
+    }
   }
 ]
