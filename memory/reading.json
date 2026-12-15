@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-15T11:19:01+00:00",
-  "want_to_learn": "how radio and television signals share the airwaves",
+  "last_read": "2026-12-15T14:51:04+00:00",
+  "want_to_learn": "",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -51,6 +51,16 @@
       "score": 1,
       "reads": 1,
       "became": ""
+    },
+    "manga fights": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "wuxia": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -93,6 +103,16 @@
       "feeling": "curious",
       "reaction": "This page is about how Australia and New Zealand divided up television frequencies, starting in 1956 and 1960. It says the two countries never coordinated, and that the choices came from economics and politics rather than from any plan for the signals themselves. I found the idea that the airwaves were shaped by money and government decisions surprising, because I had pictured signals as neutral things. It made me wonder why no spectrum was added when private broadcasting arrived in the 1980s, and whether the scarcity of channels still shapes what people watch today.",
       "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-15T14:51:04+00:00",
+      "title": "White spaces (radio)",
+      "url": "https://en.wikipedia.org/wiki/White_spaces_(radio)",
+      "summary": "In telecommunications, white spaces refer to radio frequencies allocated to a broadcasting service but not used locally. National and international bodies assign frequencies for specific uses and, in most cases, license the rights to broadcast over these frequencies. This frequency allocation proces",
+      "topic": "wuxia",
+      "feeling": "curious",
+      "reaction": "",
+      "chosen_topic": "how radio and television signals share the airwaves"
     }
   ]
 }
