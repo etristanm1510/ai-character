@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-15T14:51:04+00:00",
-  "wakes": 12,
+  "last_wake": "2026-12-15T16:28:29+00:00",
+  "wakes": 13,
   "place": "grass",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "I want to see whether Raoh's fight is about a code or about something more personal.",
+  "thought": "The wind is pushing at the grass, and I want to know how light becomes a picture.",
   "needs": {
-    "fullness": 65,
-    "energy": 30,
-    "fun": 86,
-    "comfort": 87
+    "fullness": 62,
+    "energy": 21,
+    "fun": 96,
+    "comfort": 85
   },
-  "next_wake": "2026-12-15T15:51:04+00:00",
+  "next_wake": "2026-12-15T17:28:29+00:00",
   "chose_to_sleep_minutes": 60
 }

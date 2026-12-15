@@ -14,12 +14,14 @@
       "id": "w3",
       "q": "how does a snowflake get its shape",
       "time": "2026-12-15T05:54:25+00:00"
-    },
+    }
+  ],
+  "explored": [
     {
       "id": "w4",
       "q": "how does a camera capture a photo",
-      "time": "2026-12-15T11:19:01+00:00"
+      "time": "2026-12-15T11:19:01+00:00",
+      "explored": "2026-12-15T16:28:29+00:00"
     }
-  ],
-  "explored": []
+  ]
 }

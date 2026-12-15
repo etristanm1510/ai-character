@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-15T14:51:04+00:00",
+  "last_browse": "2026-12-15T16:28:29+00:00",
   "month": "2026-12",
-  "searches_this_month": 18,
+  "searches_this_month": 19,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -123,6 +123,20 @@
       "topic": "manga fights",
       "curious_next": "Musou Tensei and Yuria's illness; xianxia immortal cultivation",
       "time": "2026-12-15T14:51:04+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how a camera captures a photo",
+      "searches": [
+        "how a camera captures a photo light sensor"
+      ],
+      "pages": [],
+      "found": "Light passes through a lens and lands on a sensor covered in millions of light-sensitive sites, and each site builds up a charge that grows with how much light reached it. Because each site only sees brightness, most cameras put a mosaic of red, green and blue filters over the sensor (the Bayer pattern, with extra green), then use software to estimate the missing colors from neighboring sites. The numbers are converted to digits and assembled into a picture, and film does the same job chemically instead of electrically. Some sources treat ISO as amplification after capture rather than extra sensitivity, which I found surprising.",
+      "reaction": "I expected a camera to be a simple window that records a view, but it is really a machine that counts photons and then guesses the color at each spot. The part that stayed with me is that a sensor is colorblind by design and the picture's colors are reconstructed afterward, which makes the photo feel more like an interpretation than a copy. I also liked how the same idea of light knocking loose something small shows up both in film chemistry and in silicon. I wonder how much of what we call a \"true\" photo is really the software's best guess.",
+      "feeling": "loved it",
+      "topic": "cameras, light",
+      "curious_next": "how demosaicing guesses missing colors; camera obscura history",
+      "time": "2026-12-15T16:28:29+00:00",
       "grew": ""
     }
   ]
