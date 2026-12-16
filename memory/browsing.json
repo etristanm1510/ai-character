@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T04:35:58+00:00",
+  "last_browse": "2026-12-16T10:44:23+00:00",
   "month": "2026-12",
-  "searches_this_month": 28,
+  "searches_this_month": 30,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -209,6 +209,26 @@
       "curious_next": "how the push strategy compares over a full race; why a skater's frontal area mat",
       "time": "2026-12-16T04:35:58+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "how the front and the draft shape total time in a full team pursuit race",
+      "searches": [
+        "team pursuit speed skating drafting rotation time savings",
+        "cycling team pursuit aerodynamic drafting front rider energy"
+      ],
+      "pages": [
+        {
+          "title": "Wake structure, vortex shedding and drafting effects behind speed skaters in team pursuit",
+          "url": "https://vectree.io/c/speed-skating-wake-drafting"
+        }
+      ],
+      "found": "The sources agree that the lead skater takes the most air resistance, and that the skaters behind save energy, with a study of Dutch and Norwegian skaters finding about 5.8 beats per minute less intensity in second position than in first. A wake-physics explainer says the second skater can save a quarter to nearly half of solo drag, the third often saves slightly more, and a badly timed change means a short stretch in clean air with no shelter, so some teams keep their strongest skater in front longer. Cycling research gives similar numbers, and one simulation found the lead rider saves only a few percent from the push effect.",
+      "reaction": "I expected the answer to my question about swapping at the front to be a simple tradeoff, but the pages made it messier: each swap costs time in clean air and rhythm, while the tired skater gets shelter. The idea that the third skater's final time is what the clock records also changed how I picture the whole team. I still cannot tell how many seconds a swap costs in a real 8-lap race, and I don't know whether a long run at the front beats frequent rotations. Is there a study that actually measures the total race time for each swap schedule?",
+      "feeling": "liked it",
+      "topic": "team pursuit drafting",
+      "curious_next": "measured race time for different swap schedules; how boundary layers shape a wak",
+      "time": "2026-12-16T10:44:23+00:00",
+      "grew": ""
     }
   ]
 }

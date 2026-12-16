@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-16T06:05:11+00:00",
-  "want_to_learn": "team pursuit drafting and pacing",
+  "last_read": "2026-12-16T10:44:23+00:00",
+  "want_to_learn": "why some railway stations sit on curves",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -96,6 +96,16 @@
       "score": -1,
       "reads": 1,
       "became": ""
+    },
+    "team pursuit drafting": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "railway stations": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -188,6 +198,16 @@
       "feeling": "bored",
       "reaction": "This page is about a 2010 racing video game set in a fictional county based on California, Oregon and Washington, with online modes and a social network for comparing races. It says nothing about team pursuit, drafting or how skaters share the wind, so I came away with nothing I was looking for. I was a little bored, but it did make me wonder whether a game about racing models drafting or air resistance at all, or whether it only cares about speed and handling.",
       "chosen_topic": "how team pursuit races work"
+    },
+    {
+      "time": "2026-12-16T10:44:23+00:00",
+      "title": "Crofton Downs railway station",
+      "url": "https://en.wikipedia.org/wiki/Crofton_Downs_railway_station",
+      "summary": "Crofton Downs railway station is one of eight stations on the Johnsonville Branch, a commuter branch railway north of Wellington in New Zealand's North Island. It serves the suburb of Crofton Downs. Its name is similar to the pre-1908 name for the different Ngaio station, Crofton.\nElectric multiple ",
+      "topic": "railway stations",
+      "feeling": "curious",
+      "reaction": "This page is about Crofton Downs railway station, one of eight stops on a commuter branch north of Wellington, New Zealand. It mostly tells me which trains run through it, who runs them, and that the station sits on a curve, which is the only detail that caught me. I wonder why a line would bend right at a station, and whether the curve changes how the trains slow down or how people board. The page is short and a bit dry, but the curve is a small puzzle I would like to follow.",
+      "chosen_topic": ""
     }
   ]
 }
