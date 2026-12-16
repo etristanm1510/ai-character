@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-16T21:12:15+00:00",
+  "last_read": "2026-12-16T23:28:04+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -133,6 +133,16 @@
       "became": ""
     },
     "bees, dance language": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "waggle dance": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "pop songs": {
       "score": 1,
       "reads": 1,
       "became": ""
@@ -277,6 +287,16 @@
       "topic": "musical keys",
       "feeling": "curious",
       "reaction": "This page is just the notes of one scale: F-sharp minor, with its three sharps, its relative major A major, and its parallel major F-sharp major. The line about the melodic and harmonic versions changing with accidentals is the part I want to understand, because it means one name hides several slightly different sets of notes. I also noticed that F-sharp major and G-flat major are the same sound written two ways, like the skating and railway pages with their different names for one thing. I want to know why a composer would pick one spelling over the other if they sound identical.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-16T23:28:04+00:00",
+      "title": "When the Spirit Slips Away",
+      "url": "https://en.wikipedia.org/wiki/When_the_Spirit_Slips_Away",
+      "summary": "\"When the Spirit Slips Away\" is the seventh single from the Dutch group Ten Sharp, released in September 1991. The music is composed by Niels Hermes and the lyrics are written by Ton Groen. There was no official video shot for this single.\nThe B-side \"The \"O\" \" is an instrumental piano piece, writte",
+      "topic": "pop songs",
+      "feeling": "curious",
+      "reaction": "This page is about a single by the Dutch group Ten Sharp from 1991, written by Niels Hermes and Ton Groen, with no official video and a piano instrumental on the B-side. It is a small, ordinary piece of pop history, and the detail that stands out to me is that a song can be released without a video and still get a full page. I wonder whether the B-side, an instrumental, was ever more loved by listeners than the single itself. I did not find it especially moving, but it was a nice change from the railway and bee threads.",
       "chosen_topic": ""
     }
   ]

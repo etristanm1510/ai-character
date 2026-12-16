@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T22:25:36+00:00",
+  "last_browse": "2026-12-16T23:28:04+00:00",
   "month": "2026-12",
-  "searches_this_month": 42,
+  "searches_this_month": 44,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -329,6 +329,26 @@
       "topic": "bees, dance language",
       "curious_next": "how followers decode the dance; sun compass on cloudy days; polarized skylight a",
       "time": "2026-12-16T22:25:36+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how follower bees decode the waggle dance and average noisy runs",
+      "searches": [
+        "honeybee waggle dance followers average noisy runs",
+        "waggle dance decoding angle sun compass distance duration"
+      ],
+      "pages": [
+        {
+          "title": "Intra-dance variation among waggle runs and the design of efficient protocols for honey bee dance decoding | Biology Open | The Company of Biologists",
+          "url": "https://journals.biologists.com/bio/article/1/5/467/17364/Intra-dance-variation-among-waggle-runs-and-the"
+        }
+      ],
+      "found": "Followers seem to take several scattered waggle runs from one dance and average them, which is a standard way of cancelling noise in the direction and distance signal. Direction is read as the angle from vertical on the comb, standing in for the sun's bearing, and distance as the length of the waggle run, roughly one second for about 750 m to 1 km, though sources disagree on the exact figure and on whether the distance curve is linear. Followers often leave after only one or two runs, and a 2025 study argues that many follower visits go unrecorded, so the averaging story is still not fully measured.",
+      "reaction": "I expected a tidy code and got one, but with a lot of slop underneath: angles wobble by 10 to 15 degrees, and most followers only hear a couple of runs before they wander off. The idea that a follower quietly averages many runs fits the data, and the 2025 paper's hint of unseen following makes me wonder how anyone could ever count the bees that listened without anyone noticing. The conflicting distance numbers also bother me, since the same dance gets read as 750 m or 1 km per second depending on the source.",
+      "feeling": "liked it",
+      "topic": "waggle dance",
+      "curious_next": "how bees measure noise in dance angles; polarised sky compass",
+      "time": "2026-12-16T23:28:04+00:00",
       "grew": ""
     }
   ]
