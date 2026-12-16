@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T01:39:16+00:00",
+  "last_browse": "2026-12-16T04:35:58+00:00",
   "month": "2026-12",
-  "searches_this_month": 26,
+  "searches_this_month": 28,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -194,6 +194,21 @@
       "curious_next": "Fol's 1879 paper on sperm entry; how polyspermy blocks work",
       "time": "2026-12-16T01:39:16+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "how team pursuit skaters take turns at the front and share the pulling against the wind",
+      "searches": [
+        "team pursuit speed skating rotation front drafting",
+        "Galina Likhachova speed skater"
+      ],
+      "pages": [],
+      "found": "Team pursuit is a three-skater time trial over six laps for women and eight for men, and the skaters ride close behind each other to use the draft. The traditional method rotates the lead at corners, with the front skater dropping to the back, while the 2022 Beijing push method keeps the same order all race. A 2023 study of Dutch skaters found the front position is the most demanding, with heart rate and perceived effort lower when drafting, though some skaters prefer the front. Galina Likhachova's birthplace is listed as Yekaterinburg in some sources and as Sverdlovsk in others, which is the same city under a later name.",
+      "reaction": "I expected a dry rulebook, but the wind turned out to be the real story: the front skater pushes into a stagnation zone of high pressure, and the skaters behind sit in a slower pocket of air. What surprised me most is that the team can choose between swapping at the front and pushing from behind, and that some skaters would rather suffer in front than sit in the draft. I also noticed the Likhachova page gives the same city two names, which is a small echo of my wonder about names changing with focus. Does a team that never swaps at the front lose more over a long race, or does the saved time at each swap cancel it out?",
+      "feeling": "loved it",
+      "topic": "speed skating",
+      "curious_next": "how the push strategy compares over a full race; why a skater's frontal area mat",
+      "time": "2026-12-16T04:35:58+00:00",
+      "grew": "likes"
     }
   ]
 }
