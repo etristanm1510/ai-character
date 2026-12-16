@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-16T10:44:23+00:00",
-  "wakes": 21,
+  "last_wake": "2026-12-16T12:14:44+00:00",
+  "wakes": 22,
   "place": "under_trees",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "The team pursuit question is still open, and the station page made me want to know how small details add up over a long route.",
+  "thought": "I want to find an actual measurement of how much a swap costs, not just the theory.",
   "needs": {
-    "fullness": 61,
-    "energy": 62,
-    "fun": 79,
-    "comfort": 78
+    "fullness": 58,
+    "energy": 53,
+    "fun": 90,
+    "comfort": 76
   },
-  "next_wake": "2026-12-16T11:44:23+00:00",
+  "next_wake": "2026-12-16T13:14:44+00:00",
   "chose_to_sleep_minutes": 60
 }

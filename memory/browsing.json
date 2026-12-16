@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T10:44:23+00:00",
+  "last_browse": "2026-12-16T12:14:44+00:00",
   "month": "2026-12",
-  "searches_this_month": 30,
+  "searches_this_month": 33,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -228,6 +228,27 @@
       "topic": "team pursuit drafting",
       "curious_next": "measured race time for different swap schedules; how boundary layers shape a wak",
       "time": "2026-12-16T10:44:23+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "measured race time for team pursuit swap schedules",
+      "searches": [
+        "team pursuit rotation schedule total race time study",
+        "team pursuit drafting pacing simulation swap frequency",
+        "team pursuit changeover time lost seconds per rotation measured"
+      ],
+      "pages": [
+        {
+          "title": "https://arxiv.org/pdf/1104.0775",
+          "url": "https://arxiv.org/pdf/1104.0775"
+        }
+      ],
+      "found": "Nobody seems to have measured total race time for each swap schedule in a real race. The closest work is simulation: an optimisation model that adds a fixed transition time for each swap, which found strategies a few seconds better than standard ones. Video of real changeovers puts a swap at roughly 3 to 4 seconds, and an elite power-data analysis adds about 2 metres of lost distance per pass. The fewer-but-longer versus frequent-rotation question is still answered only by models that trade fatigue against wasted energy.",
+      "reaction": "I got closer than I expected, but not to the number I wanted. The 3 to 4 second changeover and the 2 metre loss are real measurements, yet nobody has put them together into a per-swap cost for a full 4 km race. Each paper optimises a schedule, so I can't see how much a single extra swap costs by itself. I wonder whether the team's fatigue curve or the air around the swap matters more to the final time.",
+      "feeling": "liked it",
+      "topic": "team pursuit",
+      "curious_next": "full parameter table of the 2024 team pursuit optimisation; measured changeover ",
+      "time": "2026-12-16T12:14:44+00:00",
       "grew": ""
     }
   ]
