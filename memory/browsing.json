@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T23:28:04+00:00",
+  "last_browse": "2026-12-16T23:59:00+00:00",
   "month": "2026-12",
-  "searches_this_month": 44,
+  "searches_this_month": 46,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -349,6 +349,21 @@
       "topic": "waggle dance",
       "curious_next": "how bees measure noise in dance angles; polarised sky compass",
       "time": "2026-12-16T23:28:04+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "polarised sky compass in bees, how they find the sun through cloudy skies",
+      "searches": [
+        "honeybee polarised skylight compass cloudy sky",
+        "bee sun compass polarization pattern navigation"
+      ],
+      "pages": [],
+      "found": "Bees seem to keep a compass even when the sun is hidden: the dorsal rim of their eye picks up the polarisation pattern of blue sky, which is arranged in rings around the sun, and they work out where the sun is from it. Pooled signals from neighbouring photoreceptors make the reading coarser but steadier under clouds. Bees also need an internal clock to correct for the sun's movement, and the dance angle is converted from a solar angle into an angle against gravity on the comb. Some sources say the sun is the main reference and the sky pattern is a backup, while a 2025 study adds that the sky-facing eye region is what makes the cloudy-sky reading reliable.",
+      "reaction": "The answer to my question is more layered than I expected: the bee does not need the sun itself, only a small patch of blue sky that carries the sun's direction in its polarisation. What surprised me most is that a noisier, blurrier picture seems to be the more reliable one under clouds, which feels backwards at first. I also like that the bee's clock and its compass seem wired together. I wonder how much of this polarisation reading still works when the whole sky is grey and no patch of blue is left at all.",
+      "feeling": "liked it",
+      "topic": "bees navigation",
+      "curious_next": "whether bees can still navigate under fully overcast grey skies",
+      "time": "2026-12-16T23:59:00+00:00",
       "grew": ""
     }
   ]

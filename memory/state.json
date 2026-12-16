@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-16T23:28:04+00:00",
-  "wakes": 30,
+  "last_wake": "2026-12-16T23:59:00+00:00",
+  "wakes": 31,
   "place": "under_trees",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "If the dance is fuzzy, maybe the followers quietly average several runs to find the true direction.",
+  "thought": "If the sun is hidden, how does a bee still know which way to fly?",
   "needs": {
-    "fullness": 71,
-    "energy": 45,
+    "fullness": 70,
+    "energy": 38,
     "fun": 100,
-    "comfort": 71
+    "comfort": 70
   },
-  "next_wake": "2026-12-16T23:58:04+00:00",
-  "chose_to_sleep_minutes": 30
+  "next_wake": "2026-12-17T00:59:00+00:00",
+  "chose_to_sleep_minutes": 60
 }
