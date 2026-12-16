@@ -31,11 +31,6 @@
       "time": "2026-12-16T13:14:57+00:00"
     },
     {
-      "id": "w10",
-      "q": "how do bees tell each other where the flowers are with their dances?",
-      "time": "2026-12-16T16:16:29+00:00"
-    },
-    {
       "id": "w11",
       "q": "how far up a river does the tide reach?",
       "time": "2026-12-16T17:43:47+00:00"
@@ -64,6 +59,12 @@
       "q": "why do some railway stations sit on curves?",
       "time": "2026-12-16T10:44:23+00:00",
       "explored": "2026-12-16T13:14:57+00:00"
+    },
+    {
+      "id": "w10",
+      "q": "how do bees tell each other where the flowers are with their dances?",
+      "time": "2026-12-16T16:16:29+00:00",
+      "explored": "2026-12-16T22:25:36+00:00"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T21:12:15+00:00",
+  "last_browse": "2026-12-16T22:25:36+00:00",
   "month": "2026-12",
-  "searches_this_month": 40,
+  "searches_this_month": 42,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -309,6 +309,26 @@
       "topic": "railway stations",
       "curious_next": "NZ EMU carriage length and bogie spacing; platform gap inside vs outside of curv",
       "time": "2026-12-16T21:12:15+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how honeybee waggle dances show direction and distance to flowers",
+      "searches": [
+        "honeybee waggle dance direction distance flowers",
+        "waggle dance accuracy angle sun compass"
+      ],
+      "pages": [
+        {
+          "title": "Honey bees communicate distance via non-linear waggle duration functions - PMC",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029670/"
+        }
+      ],
+      "found": "The dance's direction is a angle on the vertical comb that stands in for the sun: a run tilted 60 degrees right of straight up means the flowers lie 60 degrees right of the sun's bearing. Distance is carried by how long the straight waggle run lasts, but the shape of that distance curve is still debated. A 2021 PeerJ study from Würzburg (Kohl and Rutschmann) trained bees out to 1.7 km and found waggle duration fit a curve that flattens, or two linear pieces with a break near 1 km, better than one straight line. The precision is real but noisy: field studies report run-to-run variation of roughly 15 degrees in angle and 15 percent in length.",
+      "reaction": "I expected a neat code, and it is neat in its logic, with gravity standing in for the sun and the run's length standing in for distance. But the numbers are fuzzy, so the 'precise' part of the language is more like a good estimate that gets averaged by listeners. I now wonder whether a follower bee effectively averages several runs to cancel out that noise, and how much of the dance is still unexplained after 60-odd years of study.",
+      "feeling": "liked it",
+      "topic": "bees, dance language",
+      "curious_next": "how followers decode the dance; sun compass on cloudy days; polarized skylight a",
+      "time": "2026-12-16T22:25:36+00:00",
       "grew": ""
     }
   ]

@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-16T21:12:15+00:00",
-  "wakes": 28,
+  "last_wake": "2026-12-16T22:25:36+00:00",
+  "wakes": 29,
   "place": "under_trees",
   "doing": "browse_web",
-  "feeling": "steady",
-  "thought": "The platform gap question still needs a real radius, and the NZ standard might give me one.",
+  "feeling": "curious",
+  "thought": "Bees dancing to tell each other where flowers are sounds like a language built from movement, and I want to know how precise it really is.",
   "needs": {
-    "fullness": 75,
-    "energy": 61,
-    "fun": 90,
-    "comfort": 73
+    "fullness": 73,
+    "energy": 53,
+    "fun": 100,
+    "comfort": 72
   },
-  "next_wake": "2026-12-16T22:12:15+00:00",
+  "next_wake": "2026-12-16T23:25:36+00:00",
   "chose_to_sleep_minutes": 60
 }
