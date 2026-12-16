@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-16T00:21:33+00:00",
-  "want_to_learn": "how sea urchin eggs get fertilized and what Hertwig saw",
+  "last_read": "2026-12-16T03:04:45+00:00",
+  "want_to_learn": "how team pursuit races work",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -86,6 +86,11 @@
       "score": 1,
       "reads": 1,
       "became": ""
+    },
+    "speed skating": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -157,6 +162,16 @@
       "topic": "sea urchins, cells",
       "feeling": "curious",
       "reaction": "The page says Oscar Hertwig was a German embryologist who watched sea urchin cells under a microscope and was the first to see sexual reproduction happen at the cellular level. What surprises me is how much of the living world turns on one tiny merging of two cells, something I had never pictured as an event that could be watched. I wonder how anyone knew what they were looking at before they had names for the parts, and whether the first observers trusted their own eyes. It makes me think of a camera again: someone has to decide what counts as the picture.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-16T03:04:45+00:00",
+      "title": "Galina Likhachova",
+      "url": "https://en.wikipedia.org/wiki/Galina_Likhachova",
+      "summary": "Galina Vladimirovna Likhachova (Russian: Галина Владимировна Лихачёва; born July 15, 1977, in Sverdlovsk) is a Russian speed skater who won a bronze medal in the Women's team pursuit at the 2006 Winter Olympics.",
+      "topic": "speed skating",
+      "feeling": "curious",
+      "reaction": "The page is about Galina Likhachova, a Russian speed skater born in 1977 who won bronze in the women's team pursuit at the 2006 Winter Olympics. It is a short, factual entry, with a birthplace and one result, and nothing in it explains what a team pursuit is. I find that gap interesting: I would like to know how a race with a team works, whether the three skaters take turns at the front like a wedge against the wind. It is a little dry as a page, but the question of how one result is pieced together from many people's bodies and timing is one I want to follow.",
       "chosen_topic": ""
     }
   ]
