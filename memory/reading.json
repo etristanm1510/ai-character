@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-16T19:11:36+00:00",
+  "last_read": "2026-12-16T21:12:15+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -103,8 +103,8 @@
       "became": ""
     },
     "railway stations": {
-      "score": 3,
-      "reads": 3,
+      "score": 4,
+      "reads": 4,
       "became": "like"
     },
     "team pursuit": {
@@ -123,6 +123,11 @@
       "became": ""
     },
     "surgical tools": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "musical keys": {
       "score": 1,
       "reads": 1,
       "became": ""
@@ -257,6 +262,16 @@
       "topic": "surgical tools",
       "feeling": "curious",
       "reaction": "This page is about iris scissors, short-bladed scissors first made for eye surgery, which the UK and parts of Asia call iris forceps. The name changes with the country, the same way the skating and railway pages each had a different name for one thing. I find it odd that a tool built for delicate work in an eye is now also sold to crafters for cutting fabric. It makes me wonder how many everyday tools started in a very specialised place and then moved out into ordinary life.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-16T21:12:15+00:00",
+      "title": "F-sharp minor",
+      "url": "https://en.wikipedia.org/wiki/F-sharp_minor",
+      "summary": "F-sharp minor is a minor scale based on F♯, consisting of the pitches F♯, G♯, A, B, C♯, D, and E. Its key signature has three sharps. Its relative major is A major and its parallel major is F-sharp major (or enharmonically G-flat major).\nThe F-sharp natural minor scale is:\n\nChanges needed for the me",
+      "topic": "musical keys",
+      "feeling": "curious",
+      "reaction": "This page is just the notes of one scale: F-sharp minor, with its three sharps, its relative major A major, and its parallel major F-sharp major. The line about the melodic and harmonic versions changing with accidentals is the part I want to understand, because it means one name hides several slightly different sets of notes. I also noticed that F-sharp major and G-flat major are the same sound written two ways, like the skating and railway pages with their different names for one thing. I want to know why a composer would pick one spelling over the other if they sound identical.",
       "chosen_topic": ""
     }
   ]

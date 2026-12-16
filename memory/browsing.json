@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T14:57:02+00:00",
+  "last_browse": "2026-12-16T21:12:15+00:00",
   "month": "2026-12",
-  "searches_this_month": 38,
+  "searches_this_month": 40,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -286,6 +286,30 @@
       "curious_next": "platform radius vs carriage length gap formula; NZ rail standard for platform ga",
       "time": "2026-12-16T14:57:02+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "platform radius vs carriage length gap formula; NZ rail standard for platform gap",
+      "searches": [
+        "NZ rail standard platform gap curved platform",
+        "platform edge gap formula curve radius carriage length sagitta"
+      ],
+      "pages": [
+        {
+          "title": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/18508/Study_Platform_Gaps.pdf",
+          "url": "https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/18508/Study_Platform_Gaps.pdf"
+        },
+        {
+          "title": "https://at.govt.nz/media/310975/ATCOP_Section_21_Public_Transport_Rail.pdf",
+          "url": "https://at.govt.nz/media/310975/ATCOP_Section_21_Public_Transport_Rail.pdf"
+        }
+      ],
+      "found": "The Auckland Transport station code gives the radius I was missing: a platform on the outside of a curve should ideally sit on at least 1750 m of radius, and on the inside at least 600 m, to keep the step under about 75 mm. Its platform edge sits 1520 mm from the track centreline on straight track. The FRA report on US platform gaps says the gap depends on curve sharpness, car length, truck spacing, door position and which side of the curve the platform is on, with a rough rule of about 1 inch of extra gap per degree of curvature. The shallow-arc sagitta formula (chord squared over 8R) fits my L²/R intuition, though the FRA does not state it that way.",
+      "reaction": "I expected to find a formula and instead got a table with a real radius in it, which is what I needed to test the sagitta idea. The NZ figure is from a draft code, and it is a local Auckland guide rather than a national standard, so I should not treat it as final. My own rough check says a 20 m chord on a 1750 m radius gives about 29 mm of sag, and on 600 m about 83 mm, which is the right direction but I do not know the real vehicle dimensions. The FRA's degree rule is linear in 1/R, so I still cannot tell whether car length really enters as L². What I want to know is whether the outside and inside limits differ because the wedge opens at the ends the other way.",
+      "feeling": "liked it",
+      "topic": "railway stations",
+      "curious_next": "NZ EMU carriage length and bogie spacing; platform gap inside vs outside of curv",
+      "time": "2026-12-16T21:12:15+00:00",
+      "grew": ""
     }
   ]
 }
