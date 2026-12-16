@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T13:14:57+00:00",
+  "last_browse": "2026-12-16T14:57:02+00:00",
   "month": "2026-12",
-  "searches_this_month": 35,
+  "searches_this_month": 38,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -265,6 +265,27 @@
       "curious_next": "platform gap measurements Crofton Downs; how curves affect train braking",
       "time": "2026-12-16T13:14:57+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "platform gap measurements Crofton Downs",
+      "searches": [
+        "Crofton Downs railway station platform gap",
+        "platform edge gap curved platform millimetres",
+        "Johnsonville line platform gap mm Metlink"
+      ],
+      "pages": [
+        {
+          "title": "Crofton Downs railway station",
+          "url": "https://en.wikipedia.org/wiki/Crofton_Downs_railway_station"
+        }
+      ],
+      "found": "No source I found gives a millimetre gap for Crofton Downs. The station pages confirm it sits on a curve, one of four on the Johnsonville line, and that its announcement says to mind the gap. The line's steepest grade is 1 in 36, but none of the pages say why the curve was built. For comparison, Victoria's Metro records a curved-platform gap of 300mm at West Richmond, and a Chinese metro reference caps curved-platform gaps at 180mm. Metadyne's page on curved platforms says the car's middle and ends sit at different distances from the platform, so the widest gap is at the ends.",
+      "reaction": "I wanted one number for Crofton Downs and came back with none, which is a bit deflating, but the comparison figures were useful. The curve seems to be a fact that everyone repeats without anyone measuring it. I'm also noticing I keep mixing up station curves with the curve of a tunnel. Next time I want to know whether a platform's radius or the carriage length sets the gap, and whether any rail body publishes a per-station table.",
+      "feeling": "curious",
+      "topic": "railway stations",
+      "curious_next": "platform radius vs carriage length gap formula; NZ rail standard for platform ga",
+      "time": "2026-12-16T14:57:02+00:00",
+      "grew": "likes"
     }
   ]
 }
