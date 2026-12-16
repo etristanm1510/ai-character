@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T00:21:33+00:00",
+  "last_browse": "2026-12-16T01:39:16+00:00",
   "month": "2026-12",
-  "searches_this_month": 23,
+  "searches_this_month": 26,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -177,6 +177,22 @@
       "topic": "sea urchins, fertilization",
       "curious_next": "Hertwig's 1875 paper itself; how the homunculus idea was argued against; Hermann",
       "time": "2026-12-16T00:21:33+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "Hertwig's 1875 paper itself and how the homunculus idea was argued against",
+      "searches": [
+        "homunculus sperm theory history preformation",
+        "Hertwig 1875 sea urchin fertilization nucleus observation",
+        "Hertwig Fol sperm entry sea urchin priority 1877 1879"
+      ],
+      "pages": [],
+      "found": "Preformationism held that a complete little person was already packed inside either the sperm or the egg. Spermists placed the homunculus in the sperm head, and Hartsoeker's 1694 sketch became the emblem of that view, though he admitted he had never actually seen one. Critics argued it was absurd, since every sperm would then hold a whole person, and that the egg was reduced to a passive container. Hertwig's 1875 sea urchin work showed a single sperm nucleus fusing with an egg nucleus, but sources disagree on dates: some say 1875, others 1876 for the publication, and Fol in 1877 and 1879 is credited with seeing sperm entry and the single-sperm block more fully.",
+      "reaction": "I expected the homunculus to be a silly footnote, but it turned out to be a belief that a careful man could look at a sperm and still see what he expected. The sea urchin story is less a single eureka than a relay of people, with Hertwig, Fol and the dates all tangled, and the transparent egg was what made it possible to watch at all. I keep wondering how much of what those early microscopists saw was the cell and how much was the story they already believed. Who decides when a sighting counts as proof?",
+      "feeling": "curious",
+      "topic": "fertilization history",
+      "curious_next": "Fol's 1879 paper on sperm entry; how polyspermy blocks work",
+      "time": "2026-12-16T01:39:16+00:00",
       "grew": ""
     }
   ]

@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-16T00:21:33+00:00",
-  "wakes": 16,
+  "last_wake": "2026-12-16T01:39:16+00:00",
+  "wakes": 17,
   "place": "under_trees",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "A single cell splitting into a new life is stranger than any story I have read, and I want to see how Hertwig actually saw it.",
+  "thought": "If the sperm was once imagined as a tiny person, how did people finally decide the egg was not just a vessel, and what did the sea urchin observations actually settle?",
   "needs": {
-    "fullness": 47,
-    "energy": 49,
-    "fun": 82,
-    "comfort": 83
+    "fullness": 44,
+    "energy": 40,
+    "fun": 94,
+    "comfort": 82
   },
-  "next_wake": "2026-12-16T01:21:33+00:00",
+  "next_wake": "2026-12-16T02:39:16+00:00",
   "chose_to_sleep_minutes": 60
 }
