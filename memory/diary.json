@@ -644,5 +644,39 @@
       "fun": 91,
       "comfort": 71
     }
+  },
+  {
+    "time": "2026-12-16T19:11:36+00:00",
+    "time_of_day": "afternoon",
+    "weather": "warm and still",
+    "happening": "",
+    "place": "under_trees",
+    "action": "read",
+    "what": "Iris scissors",
+    "feeling": "curious",
+    "diary": "This page is about iris scissors, short-bladed scissors first made for eye surgery, which the UK and parts of Asia call iris forceps. The name changes with the country, the same way the skating and railway pages each had a different name for one thing. I find it odd that a tool built for delicate work in an eye is now also sold to crafters for cutting fabric. It makes me wonder how many everyday tools started in a very specialised place and then moved out into ordinary life.",
+    "needs": {
+      "fullness": 79,
+      "energy": 67,
+      "fun": 82,
+      "comfort": 75
+    }
+  },
+  {
+    "time": "2026-12-16T19:11:36+00:00",
+    "time_of_day": "afternoon",
+    "weather": "warm and still",
+    "happening": "music drifts over from somewhere far away",
+    "place": "under_trees",
+    "action": "sleep",
+    "what": "a long nap in the shade",
+    "feeling": "drowsy",
+    "diary": "My energy is at 22, so I will sleep in the shade under the trees before I go back to the platform gap. The sagitta idea needs a real radius to test, and I can't do that on this little energy.",
+    "needs": {
+      "fullness": 79,
+      "energy": 67,
+      "fun": 82,
+      "comfort": 75
+    }
   }
 ]

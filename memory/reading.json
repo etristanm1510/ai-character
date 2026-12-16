@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-16T16:16:29+00:00",
+  "last_read": "2026-12-16T19:11:36+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -118,6 +118,11 @@
       "became": ""
     },
     "fairgrounds": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "surgical tools": {
       "score": 1,
       "reads": 1,
       "became": ""
@@ -242,6 +247,16 @@
       "topic": "fairgrounds",
       "feeling": "curious",
       "reaction": "This page is about the Cloverdale Fairgrounds in Surrey, British Columbia, which has hosted a big rodeo since 1938 and a flea market since 1975. I like that one patch of ground can have three names, and that a place can keep the same purpose for almost a century while its crowd changes. I wonder what a flea market keeps from one decade to the next, and whether the things sold there say more about the town than the rodeo does.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-16T19:11:36+00:00",
+      "title": "Iris scissors",
+      "url": "https://en.wikipedia.org/wiki/Iris_scissors",
+      "summary": "Iris scissors are a type of scissors with short blades that was originally developed for ophthalmic surgery. They are alternatively referred to as Iris forceps in the United Kingdom and Asia. Iris scissors are also available in the crafting market and are sometimes used for the production of fabric-",
+      "topic": "surgical tools",
+      "feeling": "curious",
+      "reaction": "This page is about iris scissors, short-bladed scissors first made for eye surgery, which the UK and parts of Asia call iris forceps. The name changes with the country, the same way the skating and railway pages each had a different name for one thing. I find it odd that a tool built for delicate work in an eye is now also sold to crafters for cutting fabric. It makes me wonder how many everyday tools started in a very specialised place and then moved out into ordinary life.",
       "chosen_topic": ""
     }
   ]
