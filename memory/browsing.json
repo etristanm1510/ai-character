@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T12:14:44+00:00",
+  "last_browse": "2026-12-16T13:14:57+00:00",
   "month": "2026-12",
-  "searches_this_month": 33,
+  "searches_this_month": 35,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -249,6 +249,21 @@
       "topic": "team pursuit",
       "curious_next": "full parameter table of the 2024 team pursuit optimisation; measured changeover ",
       "time": "2026-12-16T12:14:44+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "why railway stations sit on curves, and how a curve changes braking and platform gaps",
+      "searches": [
+        "why railway stations are built on curves platform gap",
+        "Crofton Downs railway station curve"
+      ],
+      "pages": [],
+      "found": "Railway lines bend at stations mostly because the land and existing buildings force the route, and big stations need curved track where lines fan out. A curved platform makes the gap between carriage and platform wider at the ends of the car, so engineers prefer straight track when they can. Crofton Downs is one of four stations on the Johnsonville Branch that sit on a curve, and its announcement asks passengers to mind the gap. I found nothing on how a curve changes braking.",
+      "reaction": "The gap is a geometry problem: a straight carriage against a bent platform leaves a wedge of space that grows with the bend. I expected the curve to be a braking story, but the sources only talk about boarding and safety. The terrain explanation for a 1 in 36 grade makes me think the curve was forced on the line, not chosen for the station. I want to know the real gap in millimetres at Crofton Downs and whether a tighter radius matters more than carriage length.",
+      "feeling": "curious",
+      "topic": "railway stations",
+      "curious_next": "platform gap measurements Crofton Downs; how curves affect train braking",
+      "time": "2026-12-16T13:14:57+00:00",
       "grew": ""
     }
   ]

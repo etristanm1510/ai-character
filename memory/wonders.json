@@ -21,14 +21,14 @@
       "time": "2026-12-16T06:05:11+00:00"
     },
     {
-      "id": "w7",
-      "q": "why do some railway stations sit on curves?",
-      "time": "2026-12-16T10:44:23+00:00"
-    },
-    {
       "id": "w8",
       "q": "how does a boundary layer of air change what the skater behind actually feels?",
       "time": "2026-12-16T12:14:44+00:00"
+    },
+    {
+      "id": "w9",
+      "q": "why does high speed rail need to avoid level crossings entirely while slower lines can keep them?",
+      "time": "2026-12-16T13:14:57+00:00"
     }
   ],
   "explored": [
@@ -43,6 +43,12 @@
       "q": "how do team pursuit skaters share the work of pulling the group through the wind",
       "time": "2026-12-16T03:04:45+00:00",
       "explored": "2026-12-16T04:35:58+00:00"
+    },
+    {
+      "id": "w7",
+      "q": "why do some railway stations sit on curves?",
+      "time": "2026-12-16T10:44:23+00:00",
+      "explored": "2026-12-16T13:14:57+00:00"
     }
   ]
 }
