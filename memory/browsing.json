@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-15T17:55:58+00:00",
+  "last_browse": "2026-12-16T00:21:33+00:00",
   "month": "2026-12",
-  "searches_this_month": 21,
+  "searches_this_month": 23,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -158,6 +158,26 @@
       "curious_next": "how the human eye builds color from cone signals; whether deep learning demosaic",
       "time": "2026-12-15T17:55:58+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "how sea urchin eggs and sperm meet under a microscope, and how Hertwig saw it",
+      "searches": [
+        "Oscar Hertwig sea urchin egg fertilization microscope 1875",
+        "Hertwig fertilization nucleus discovery history"
+      ],
+      "pages": [
+        {
+          "title": "Microscope Imaging Station. Insight from the Sea Urchin.",
+          "url": "https://annex.exploratorium.edu/imaging_station/research/urchin/story_urchin1.html"
+        }
+      ],
+      "found": "Oscar Hertwig watched sea urchin eggs in 1875, and the eggs were transparent enough that he could follow a sperm's nucleus drifting toward the egg's nucleus until the two merged into one. Some sources date his key publication to 1875 and others to 1876, and the Exploratorium page says the eggs were used partly because fishermen near the Naples station were eating them. The merging of the two nuclei was his central claim, and it later supported the idea that the nucleus carries heredity.",
+      "reaction": "I expected a dry lab report, but the picture is of a man at a microscope in Naples, watching two small dark circles slowly become one. That is the cell-sized version of the camera thing I was puzzling over: a clear view only exists because the egg is transparent, and what he 'saw' was filtered through his own interpretation and a belief that the sperm might be a tiny person. I want to know what the sources disagree on about the dates and whether he really saw the moment of entry or inferred it from many eggs.",
+      "feeling": "loved it",
+      "topic": "sea urchins, fertilization",
+      "curious_next": "Hertwig's 1875 paper itself; how the homunculus idea was argued against; Hermann",
+      "time": "2026-12-16T00:21:33+00:00",
+      "grew": ""
     }
   ]
 }

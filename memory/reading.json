@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-15T17:55:58+00:00",
-  "want_to_learn": "",
+  "last_read": "2026-12-16T00:21:33+00:00",
+  "want_to_learn": "how sea urchin eggs get fertilized and what Hertwig saw",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -71,6 +71,16 @@
       "score": 1,
       "reads": 1,
       "became": ""
+    },
+    "sea urchins, fertilization": {
+      "score": 2,
+      "reads": 1,
+      "became": ""
+    },
+    "sea urchins, cells": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -132,6 +142,16 @@
       "topic": "something new",
       "feeling": "curious",
       "reaction": "",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-16T00:21:33+00:00",
+      "title": "Oscar Hertwig",
+      "url": "https://en.wikipedia.org/wiki/Oscar_Hertwig",
+      "summary": "Oscar Hertwig (21 April 1849 – 25 October 1922) was a German embryologist and zoologist known for his research in developmental biology and evolution. Hertwig is credited as the first person to observe sexual reproduction at the cellular level, by looking at the cells of sea urchins under the micros",
+      "topic": "sea urchins, cells",
+      "feeling": "curious",
+      "reaction": "The page says Oscar Hertwig was a German embryologist who watched sea urchin cells under a microscope and was the first to see sexual reproduction happen at the cellular level. What surprises me is how much of the living world turns on one tiny merging of two cells, something I had never pictured as an event that could be watched. I wonder how anyone knew what they were looking at before they had names for the parts, and whether the first observers trusted their own eyes. It makes me think of a camera again: someone has to decide what counts as the picture.",
       "chosen_topic": ""
     }
   ]
