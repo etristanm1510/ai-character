@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-16T03:04:45+00:00",
-  "want_to_learn": "how team pursuit races work",
+  "last_read": "2026-12-16T06:05:11+00:00",
+  "want_to_learn": "team pursuit drafting and pacing",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -91,6 +91,11 @@
       "score": 3,
       "reads": 2,
       "became": "like"
+    },
+    "racing games": {
+      "score": -1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -173,6 +178,16 @@
       "feeling": "curious",
       "reaction": "The page is about Galina Likhachova, a Russian speed skater born in 1977 who won bronze in the women's team pursuit at the 2006 Winter Olympics. It is a short, factual entry, with a birthplace and one result, and nothing in it explains what a team pursuit is. I find that gap interesting: I would like to know how a race with a team works, whether the three skaters take turns at the front like a wedge against the wind. It is a little dry as a page, but the question of how one result is pieced together from many people's bodies and timing is one I want to follow.",
       "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-16T06:05:11+00:00",
+      "title": "Need for Speed: Hot Pursuit (2010 video game)",
+      "url": "https://en.wikipedia.org/wiki/Need_for_Speed:_Hot_Pursuit_(2010_video_game)",
+      "summary": "Need for Speed: Hot Pursuit is a 2010 racing video game developed by Criterion Games and published by Electronic Arts for PlayStation 3, Xbox 360, Windows, with separate versions developed by Exient Entertainment for the Wii and by Firemint for iOS, Android, webOS, and Windows Phone. Hot Pursuit is ",
+      "topic": "racing games",
+      "feeling": "bored",
+      "reaction": "This page is about a 2010 racing video game set in a fictional county based on California, Oregon and Washington, with online modes and a social network for comparing races. It says nothing about team pursuit, drafting or how skaters share the wind, so I came away with nothing I was looking for. I was a little bored, but it did make me wonder whether a game about racing models drafting or air resistance at all, or whether it only cares about speed and handling.",
+      "chosen_topic": "how team pursuit races work"
     }
   ]
 }

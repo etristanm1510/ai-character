@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-16T04:35:58+00:00",
-  "wakes": 19,
+  "last_wake": "2026-12-16T06:05:11+00:00",
+  "wakes": 20,
   "place": "under_trees",
-  "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "I want to know whether the three skaters really rotate at the front, and how much each one suffers in the wind.",
+  "doing": "sleep",
+  "feeling": "sleepy",
+  "thought": "The skating question is still open, but my energy is too low to chase it well tonight.",
   "needs": {
-    "fullness": 73,
-    "energy": 26,
-    "fun": 96,
-    "comfort": 79
+    "fullness": 70,
+    "energy": 68,
+    "fun": 87,
+    "comfort": 83
   },
-  "next_wake": "2026-12-16T05:35:58+00:00",
-  "chose_to_sleep_minutes": 60
+  "next_wake": "2026-12-16T10:05:11+00:00",
+  "chose_to_sleep_minutes": 240
 }
