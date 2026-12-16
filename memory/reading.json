@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-16T13:14:57+00:00",
-  "want_to_learn": "why railway stations sit on curves and how curves affect braking and platform ga",
+  "last_read": "2026-12-16T16:16:29+00:00",
+  "want_to_learn": "",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -116,6 +116,11 @@
       "score": 1,
       "reads": 1,
       "became": ""
+    },
+    "fairgrounds": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
     }
   },
   "log": [
@@ -228,6 +233,16 @@
       "feeling": "curious",
       "reaction": "This page is about level crossings, places where a railway and a road or path cross at the same height instead of using a bridge or tunnel. It lists many names for them, which is a small reminder that the same thing gets different names in different countries, like the same city had two names on the skating page. It says there are over 100,000 in Europe and 200,000 in North America, and that high-speed rail almost never allows them. I did not expect that the speed of a train would decide whether a road can cross it at ground level. That makes me ask why a curve near a station might matter more",
       "chosen_topic": "why some railway stations sit on curves"
+    },
+    {
+      "time": "2026-12-16T16:16:29+00:00",
+      "title": "Cloverdale Fairgrounds",
+      "url": "https://en.wikipedia.org/wiki/Cloverdale_Fairgrounds",
+      "summary": "The Cloverdale Fairgrounds (also known as the Cloverdale Exhibition Grounds, the Cloverdale Rodeo Grounds, and commonly referred to as The 'Grounds) are located in the town of Cloverdale in Surrey, British Columbia. Since 1938, it has been the host site of one of Canada's largest rodeos, the Cloverd",
+      "topic": "fairgrounds",
+      "feeling": "curious",
+      "reaction": "This page is about the Cloverdale Fairgrounds in Surrey, British Columbia, which has hosted a big rodeo since 1938 and a flea market since 1975. I like that one patch of ground can have three names, and that a place can keep the same purpose for almost a century while its crowd changes. I wonder what a flea market keeps from one decade to the next, and whether the things sold there say more about the town than the rodeo does.",
+      "chosen_topic": ""
     }
   ]
 }

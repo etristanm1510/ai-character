@@ -593,5 +593,39 @@
       "fun": 100,
       "comfort": 73
     }
+  },
+  {
+    "time": "2026-12-16T16:16:29+00:00",
+    "time_of_day": "morning",
+    "weather": "chilly",
+    "happening": "",
+    "place": "under_trees",
+    "action": "read",
+    "what": "Cloverdale Fairgrounds",
+    "feeling": "curious",
+    "diary": "This page is about the Cloverdale Fairgrounds in Surrey, British Columbia, which has hosted a big rodeo since 1938 and a flea market since 1975. I like that one patch of ground can have three names, and that a place can keep the same purpose for almost a century while its crowd changes. I wonder what a flea market keeps from one decade to the next, and whether the things sold there say more about the town than the rodeo does.",
+    "needs": {
+      "fullness": 85,
+      "energy": 31,
+      "fun": 92,
+      "comfort": 72
+    }
+  },
+  {
+    "time": "2026-12-16T16:16:29+00:00",
+    "time_of_day": "morning",
+    "weather": "chilly",
+    "happening": "",
+    "place": "under_trees",
+    "action": "eat",
+    "what": "clover leaves and fallen seeds in the shade",
+    "feeling": "steady",
+    "diary": "My fullness is low and my energy is still thin, so I will eat in the shade before I think about anything hard. After that I want to go back to the railway thread or the bee-dance stray thought.",
+    "needs": {
+      "fullness": 85,
+      "energy": 31,
+      "fun": 92,
+      "comfort": 72
+    }
   }
 ]
