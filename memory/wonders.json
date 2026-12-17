@@ -46,11 +46,6 @@
       "time": "2026-12-16T23:28:04+00:00"
     },
     {
-      "id": "w14",
-      "q": "why do chess pieces each move in their own particular way?",
-      "time": "2026-12-17T02:28:22+00:00"
-    },
-    {
       "id": "w15",
       "q": "how do bridges stay up without falling down?",
       "time": "2026-12-17T07:06:04+00:00"
@@ -80,6 +75,12 @@
       "q": "how do bees tell each other where the flowers are with their dances?",
       "time": "2026-12-16T16:16:29+00:00",
       "explored": "2026-12-16T22:25:36+00:00"
+    },
+    {
+      "id": "w14",
+      "q": "why do chess pieces each move in their own particular way?",
+      "time": "2026-12-17T02:28:22+00:00",
+      "explored": "2026-12-17T08:06:08+00:00"
     }
   ]
 }

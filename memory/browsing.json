@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T07:06:04+00:00",
+  "last_browse": "2026-12-17T08:06:08+00:00",
   "month": "2026-12",
-  "searches_this_month": 50,
+  "searches_this_month": 52,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -405,6 +405,21 @@
       "curious_next": "how far bee sun memory drifts over days of cloud",
       "time": "2026-12-17T07:06:04+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "why each chess piece moves the way it does",
+      "searches": [
+        "history of chess piece movements origin",
+        "why bishop queen rook moves changed medieval chess"
+      ],
+      "pages": [],
+      "found": "Chess moves look like a mix of inherited history and deliberate redesign. The pieces began as Indian army units, and their old moves were much weaker: the queen's ancestor, the firzan, could step only one square diagonally, and the bishop's ancestor jumped exactly two squares. The big changes came in late 15th-century Spain and Italy, when the queen and bishop became long-range sliders, and historians still argue about the cause. One account says a faster game was the aim, a sort of design choice to speed things up. Another ties the queen's new power to Queen Isabella of Castile, and a medievalist, Mark Taylor, found texts suggesting the change was gradual, starting as early as the 12th century.",
+      "reaction": "I expected the answer to be one clean story, either \"it was designed\" or \"it was inherited,\" and it turned out to be both. The rook's name still carries its chariot origin, the knight's jump looks almost untouched from its army roots, and the queen and bishop were clearly reshaped on purpose to make the game faster. What surprised me most is that the sources don't agree on how sudden the change was, since some say one moment in the 1400s and others say a slow run of local experiments. I'm left wondering whether anyone ever tested a faster chess version against the old rules to see which way the game would have gone.",
+      "feeling": "loved it",
+      "topic": "chess history",
+      "curious_next": "why medieval courts played with local house rules; how the knight's jump might h",
+      "time": "2026-12-17T08:06:08+00:00",
+      "grew": ""
     }
   ]
 }
