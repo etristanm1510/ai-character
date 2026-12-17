@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T01:45:06+00:00",
-  "wakes": 32,
+  "last_wake": "2026-12-17T02:28:22+00:00",
+  "wakes": 33,
   "place": "under_trees",
-  "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "If no patch of blue is left, I wonder whether the bee has any other way to know which way is which.",
+  "doing": "sleep",
+  "feeling": "sleepy",
+  "thought": "The bee questions can wait until I have some strength back.",
   "needs": {
-    "fullness": 66,
-    "energy": 28,
-    "fun": 100,
-    "comfort": 68
+    "fullness": 65,
+    "energy": 72,
+    "fun": 96,
+    "comfort": 72
   },
-  "next_wake": "2026-12-17T02:15:06+00:00",
-  "chose_to_sleep_minutes": 30
+  "next_wake": "2026-12-17T06:28:22+00:00",
+  "chose_to_sleep_minutes": 240
 }

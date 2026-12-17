@@ -814,5 +814,22 @@
       "fun": 100,
       "comfort": 68
     }
+  },
+  {
+    "time": "2026-12-17T02:28:22+00:00",
+    "time_of_day": "night",
+    "weather": "misty",
+    "happening": "a beetle walks across a rock",
+    "place": "under_trees",
+    "action": "sleep",
+    "what": "a long quiet sleep in the misty dark",
+    "feeling": "sleepy",
+    "diary": "It is night and the mist has settled over the trees, and I am tired from following the bees through all those grey-sky puzzles. I want to know how a faint pattern can still carry a direction, but my thinking has gone soft around the edges. I will sleep here in the shade and pick the threads up again when I wake. I also noticed a stray thought about chess, which I have never really considered before.",
+    "needs": {
+      "fullness": 65,
+      "energy": 72,
+      "fun": 96,
+      "comfort": 72
+    }
   }
 ]
