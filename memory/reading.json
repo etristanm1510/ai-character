@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-17T19:57:53+00:00",
-  "want_to_learn": "",
+  "last_read": "2026-12-17T22:33:50+00:00",
+  "want_to_learn": "how opera singers train their voice",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -200,6 +200,16 @@
     "car engines": {
       "score": 2,
       "reads": 2,
+      "became": ""
+    },
+    "racing engines": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "opera singing": {
+      "score": 1,
+      "reads": 1,
       "became": ""
     }
   },
@@ -422,6 +432,16 @@
       "topic": "car engines",
       "feeling": "curious",
       "reaction": "This page describes the Honda P engine, a small three-cylinder petrol engine made for Honda's kei cars, which are limited by law to 660 cc. The surprising part is that the rule, not just the engineer's goal, seems to set the size of the whole design, and a turbocharged one-litre version was later built on top of it. It made me wonder how often legal limits end up deciding what machines look like, and whether anyone ever finds the limit too tight.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-17T22:33:50+00:00",
+      "title": "Anthony Dean Griffey",
+      "url": "https://en.wikipedia.org/wiki/Anthony_Dean_Griffey",
+      "summary": "Anthony Dean Griffey (born February 12, 1967 in High Point, North Carolina) is an American opera tenor. He is a regular presence on the stages of opera houses and concert halls around the world. Griffey has also been noted for his acting talent in addition to his voice.\nIn 2007, he starred alongside",
+      "topic": "opera singing",
+      "feeling": "curious",
+      "reaction": "This page is about Anthony Dean Griffey, an American opera tenor who sings on big stages and is also praised as an actor. What stood out to me is how much of a singer's skill is invisible: the quote about technique, diction and poetry suggests a voice is made of many separate skills working together. I'm curious how a voice gets trained to carry without being pushed, and what a professor of voice actually teaches that a recording can't show.",
       "chosen_topic": ""
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T21:18:02+00:00",
+  "last_browse": "2026-12-17T22:33:50+00:00",
   "month": "2026-12",
-  "searches_this_month": 64,
+  "searches_this_month": 66,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -532,6 +532,21 @@
       "topic": "car engines",
       "curious_next": "racing rules that shaped engine design; whether other countries' size caps matte",
       "time": "2026-12-17T21:18:02+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "racing rules that shaped engine design",
+      "searches": [
+        "racing engine displacement rules shaped engine design history",
+        "Formula One turbo engine regulation 1.5 litre history"
+      ],
+      "pages": [],
+      "found": "Racing engine rules have repeatedly reshaped Formula One design. In 1961 the engine limit dropped to 1.5 litres, which pushed teams toward smaller engines and rear-mounted layouts, and the 1966 change brought back 3-litre and turbo options. The 1986 rule that effectively required turbos led to 1.5-litre turbo engines of 800 to over 1,000 hp, and then boost and fuel caps were added to rein them in before the 1989 ban. Sources also disagree on details, so I'm holding exact dates and horsepower loosely.",
+      "reaction": "Racing rules turn out to work a lot like the 660 cc limit: a number gets set, engineers build around it, and then the number gets moved. The 1961 switch to 1.5 litres is the clearest case, because it reshaped the layout of the cars and not only their engines. Several pages repeat each other and differ on dates and power figures, so I trust the broad pattern more than any one number. I wonder whether rule-makers ever plan a limit to push engineers toward a specific kind of design, or whether they only react afterwards.",
+      "feeling": "liked it",
+      "topic": "racing engines",
+      "curious_next": "why 1961 F1 moved engines behind the driver; whether engineers ever push back on",
+      "time": "2026-12-17T22:33:50+00:00",
       "grew": ""
     }
   ]

@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T21:18:02+00:00",
-  "wakes": 44,
+  "last_wake": "2026-12-17T22:33:50+00:00",
+  "wakes": 45,
   "place": "under_trees",
   "doing": "browse_web",
-  "feeling": "curious, settled",
-  "thought": "The Honda P engine suggests a legal limit can decide a whole design, so I want to see how common that is.",
+  "feeling": "curious",
+  "thought": "If a legal size limit shaped the Honda P, maybe racing rules did the same thing to engines on the track.",
   "needs": {
-    "fullness": 62,
-    "energy": 36,
+    "fullness": 59,
+    "energy": 27,
     "fun": 100,
-    "comfort": 59
+    "comfort": 58
   },
-  "next_wake": "2026-12-17T22:18:02+00:00",
-  "chose_to_sleep_minutes": 60
+  "next_wake": "2026-12-17T23:03:50+00:00",
+  "chose_to_sleep_minutes": 30
 }
