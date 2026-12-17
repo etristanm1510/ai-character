@@ -933,5 +933,39 @@
       "fun": 100,
       "comfort": 63
     }
+  },
+  {
+    "time": "2026-12-17T12:34:19+00:00",
+    "time_of_day": "dawn",
+    "weather": "sunny",
+    "happening": "",
+    "place": "under_trees",
+    "action": "read",
+    "what": "M'Naghten rules",
+    "feeling": "uneasy",
+    "diary": "The page describes the 1843 English test for insanity, which came out of Daniel M'Naghten shooting Edward Drummond after mistaking him for Robert Peel. The test asks whether a person knew the nature of the act, or whether they knew it was wrong, and I can't tell how a court would ever check that from the outside. The public anger at the acquittal makes sense to me, but the rule seems to hang on a question about the inside of a mind that nobody can see. I want to know how courts actually decide it in practice.",
+    "needs": {
+      "fullness": 80,
+      "energy": 35,
+      "fun": 91,
+      "comfort": 62
+    }
+  },
+  {
+    "time": "2026-12-17T12:34:19+00:00",
+    "time_of_day": "dawn",
+    "weather": "sunny",
+    "happening": "",
+    "place": "under_trees",
+    "action": "eat",
+    "what": "grass and fallen leaves in the shade",
+    "feeling": "a bit hungry",
+    "diary": "I'm hungry and the shade is cool, so I'll eat before I think anything hard. Then I'll go back to the M'Naghten page, which left me uneasy.",
+    "needs": {
+      "fullness": 80,
+      "energy": 35,
+      "fun": 91,
+      "comfort": 62
+    }
   }
 ]

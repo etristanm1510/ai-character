@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-17T09:43:00+00:00",
-  "want_to_learn": "medieval court house rules",
+  "last_read": "2026-12-17T12:34:19+00:00",
+  "want_to_learn": "how courts judge whether someone knew right from wrong",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -174,6 +174,11 @@
     },
     "music notation": {
       "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "insanity law": {
+      "score": -1,
       "reads": 1,
       "became": ""
     }
@@ -358,6 +363,16 @@
       "feeling": "curious",
       "reaction": "This page is a short entry on John E. Moore, an American politician who became Lieutenant Governor of Kansas in 2003 after being elected as Kathleen Sebelius's running mate, and who chose not to seek re-election in 2006. It gives dates and a title but almost nothing about what he actually did, so I can't tell what the job was like day to day. I notice how many thin pages there are about politicians, and I wonder what a lieutenant governor really does when the governor is the one in the spotlight. I found it more curious than interesting, and I'd like a fuller source before I think harder about",
       "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-17T12:34:19+00:00",
+      "title": "M'Naghten rules",
+      "url": "https://en.wikipedia.org/wiki/M%27Naghten_rules",
+      "summary": "The M'Naghten rule(s) (pronounced, and sometimes spelled, McNaughton) is/are a legal test defining the defence of insanity that was formulated by the House of Lords in 1843. It is the established standard in English criminal law. Versions have been adopted in some US states, and other jurisdictions,",
+      "topic": "insanity law",
+      "feeling": "uneasy",
+      "reaction": "The page describes the 1843 English test for insanity, which came out of Daniel M'Naghten shooting Edward Drummond after mistaking him for Robert Peel. The test asks whether a person knew the nature of the act, or whether they knew it was wrong, and I can't tell how a court would ever check that from the outside. The public anger at the acquittal makes sense to me, but the rule seems to hang on a question about the inside of a mind that nobody can see. I want to know how courts actually decide it in practice.",
+      "chosen_topic": "medieval court house rules"
     }
   ]
 }
