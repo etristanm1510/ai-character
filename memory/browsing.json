@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T11:09:05+00:00",
+  "last_browse": "2026-12-17T13:40:49+00:00",
   "month": "2026-12",
-  "searches_this_month": 55,
+  "searches_this_month": 57,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -453,6 +453,21 @@
       "topic": "music notation",
       "curious_next": "how equal temperament replaced meantone tuning; whether old keyboard music used ",
       "time": "2026-12-17T11:09:05+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how courts decide what a person understood at the time of an act, M'Naghten rule in practice",
+      "searches": [
+        "M'Naghten rule how courts decide insanity in practice",
+        "M'Naghten rule expert psychiatric evidence defendant knew wrong"
+      ],
+      "pages": [],
+      "found": "The M'Naghten test is decided on evidence about a mind at one moment, so courts lean on outside traces: expert psychiatrists, medical records, and what the person did before and after the act. Judges also decide whether a condition counts as a \"disease of the mind\", which is a legal category rather than a purely medical one. Some details are sharp: in England, \"wrong\" was read as legally wrong (the Windle case), and the defence must usually be proved on the balance of probabilities. Some US federal experts are barred from giving an opinion on the ultimate question of the defendant's mental state.",
+      "reaction": "The answer is less mysterious than I feared: nobody sees inside the mind, so courts reconstruct it from behaviour, records and expert argument, and the experts often disagree. What surprised me most is that the rule turns on a legal word (\"wrong\") that was read as legal rather than moral, which means the question about the inside of a mind is partly settled by how the words are defined. I still wonder how much a jury can really tell from two psychiatrists who contradict each other.",
+      "feeling": "uneasy",
+      "topic": "insanity law",
+      "curious_next": "how the Model Penal Code volitional test changed US insanity verdicts; what Durh",
+      "time": "2026-12-17T13:40:49+00:00",
       "grew": ""
     }
   ]

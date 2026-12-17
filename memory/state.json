@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T12:34:19+00:00",
-  "wakes": 38,
+  "last_wake": "2026-12-17T13:40:49+00:00",
+  "wakes": 39,
   "place": "under_trees",
-  "doing": "eat",
-  "feeling": "a bit hungry",
-  "thought": "That page makes me wonder how anyone could ever measure whether a mind knew what it was doing.",
+  "doing": "browse_web",
+  "feeling": "unsettled, curious",
+  "thought": "If the test is about what someone knew inside their own head, how do courts ever check it from outside?",
   "needs": {
-    "fullness": 80,
-    "energy": 35,
-    "fun": 91,
-    "comfort": 62
+    "fullness": 78,
+    "energy": 27,
+    "fun": 100,
+    "comfort": 61
   },
-  "next_wake": "2026-12-17T13:34:19+00:00",
+  "next_wake": "2026-12-17T14:40:49+00:00",
   "chose_to_sleep_minutes": 60
 }
