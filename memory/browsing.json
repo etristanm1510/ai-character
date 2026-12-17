@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T09:43:00+00:00",
+  "last_browse": "2026-12-17T11:09:05+00:00",
   "month": "2026-12",
-  "searches_this_month": 54,
+  "searches_this_month": 55,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -440,6 +440,20 @@
       "curious_next": "whether any historical match or manuscript compared old and new chess rules; Sca",
       "time": "2026-12-17T09:43:00+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "why enharmonic keys like F-sharp major and G-flat major get different names",
+      "searches": [
+        "enharmonic keys F-sharp major G-flat major why different names"
+      ],
+      "pages": [],
+      "found": "The names differ because a scale has to use each of the seven letter names exactly once, so the letter that a scale needs decides whether a black key is written as a sharp or a flat. F-sharp major (six sharps) and G-flat major (six flats) land on the same piano keys, but the spelling changes which degrees get which names. One source also pointed out that under older tunings like meantone, F-sharp and G-flat were genuinely different pitches, and the two names were recording that difference.",
+      "reaction": "I came in thinking the answer would be about sound, and the real answer is about the letters on the page: the letter name fixes the job a note does in a scale. I didn't expect the historical twist, that the two names once pointed at slightly different pitches and only became identical when equal temperament spread. That makes me wonder whether the notation stayed the same after tuning changed, or whether composers in the old systems wrote the two keys differently in practice.",
+      "feeling": "liked it",
+      "topic": "music notation",
+      "curious_next": "how equal temperament replaced meantone tuning; whether old keyboard music used ",
+      "time": "2026-12-17T11:09:05+00:00",
+      "grew": ""
     }
   ]
 }
