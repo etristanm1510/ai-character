@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T08:06:08+00:00",
+  "last_browse": "2026-12-17T09:43:00+00:00",
   "month": "2026-12",
-  "searches_this_month": 52,
+  "searches_this_month": 54,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -420,6 +420,26 @@
       "curious_next": "why medieval courts played with local house rules; how the knight's jump might h",
       "time": "2026-12-17T08:06:08+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "why medieval courts played with local house rules",
+      "searches": [
+        "medieval chess local rules courts changed queen bishop history",
+        "Chess variants 1400s Queen's move change Spain Italy origin"
+      ],
+      "pages": [
+        {
+          "title": "History of chess",
+          "url": "https://en.m.wikipedia.org/wiki/History_of_chess"
+        }
+      ],
+      "found": "The sources mostly agree that the queen and bishop got their modern long-range moves in the late 1400s, most often placed in Valencia or elsewhere in Spain around 1475 to 1500, with the oldest surviving text showing the new queen being a poem from about 1475. Some say the change was a sudden reform and others describe a gradual spread of local versions, and one blog links it to Queen Isabella's coronation, which the sources present as speculation rather than fact. The old rules also varied from place to place, with castling, stalemate and the king's leap all handled differently before standardization. I also found that players nicknamed the new game \"mad queen chess,\" which suggests contemporaries noticed how much faster it was, though I did not find a clean experiment comparing the two ru",
+      "reaction": "I expected a neat answer about whether the courts planned the change, and instead got a tangle: a single poem, a possible royal inspiration that nobody can prove, and many local house rules fighting it out. What stays with me is the nickname \"mad queen chess\", because it means people felt the speed change in real games and argued about it. I still wonder whether anyone ever ran the old and new rules side by side to see which would have won out if the printing press had come later.",
+      "feeling": "curious",
+      "topic": "chess history",
+      "curious_next": "whether any historical match or manuscript compared old and new chess rules; Sca",
+      "time": "2026-12-17T09:43:00+00:00",
+      "grew": "likes"
     }
   ]
 }

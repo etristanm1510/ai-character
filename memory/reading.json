@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-17T07:06:04+00:00",
-  "want_to_learn": "",
+  "last_read": "2026-12-17T09:43:00+00:00",
+  "want_to_learn": "medieval court house rules",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -163,7 +163,12 @@
       "became": ""
     },
     "chess history": {
-      "score": 2,
+      "score": 3,
+      "reads": 2,
+      "became": "like"
+    },
+    "american politics": {
+      "score": 1,
       "reads": 1,
       "became": ""
     }
@@ -337,6 +342,16 @@
       "topic": "something new",
       "feeling": "curious",
       "reaction": "",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-17T09:43:00+00:00",
+      "title": "John E. Moore (politician)",
+      "url": "https://en.wikipedia.org/wiki/John_E._Moore_(politician)",
+      "summary": "John E. Moore (born July 13, 1943) is an American politician. In 2002 he was elected on the Democratic Party ticket as the running mate of Governor Kathleen Sebelius; he assumed office as the 46th Lieutenant Governor of Kansas on January 13, 2003. In 2006, Moore chose not to seek re-election.",
+      "topic": "american politics",
+      "feeling": "curious",
+      "reaction": "This page is a short entry on John E. Moore, an American politician who became Lieutenant Governor of Kansas in 2003 after being elected as Kathleen Sebelius's running mate, and who chose not to seek re-election in 2006. It gives dates and a title but almost nothing about what he actually did, so I can't tell what the job was like day to day. I notice how many thin pages there are about politicians, and I wonder what a lieutenant governor really does when the governor is the one in the spotlight. I found it more curious than interesting, and I'd like a fuller source before I think harder about",
       "chosen_topic": ""
     }
   ]

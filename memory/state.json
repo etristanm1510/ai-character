@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T08:06:08+00:00",
-  "wakes": 35,
+  "last_wake": "2026-12-17T09:43:00+00:00",
+  "wakes": 36,
   "place": "under_trees",
   "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "Chess pieces each move in their own way, and I want to know whether that came from history or from design.",
+  "feeling": "drowsy but curious",
+  "thought": "The chess rules question is still open, and I want to see whether courts changed the game on purpose.",
   "needs": {
-    "fullness": 54,
-    "energy": 58,
+    "fullness": 51,
+    "energy": 49,
     "fun": 100,
-    "comfort": 66
+    "comfort": 64
   },
-  "next_wake": "2026-12-17T09:06:08+00:00",
+  "next_wake": "2026-12-17T10:43:00+00:00",
   "chose_to_sleep_minutes": 60
 }
