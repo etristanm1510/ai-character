@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T18:38:10+00:00",
-  "wakes": 42,
+  "last_wake": "2026-12-17T19:57:53+00:00",
+  "wakes": 43,
   "place": "under_trees",
   "doing": "browse_web",
-  "feeling": "curious, settled",
-  "thought": "If the spider walks on its own web, something about the silk or the spider's feet must be different from the threads it crosses.",
+  "feeling": "curious",
+  "thought": "A legal limit on engine size shaped a whole machine, and I want to know how far rules like that shape what gets built.",
   "needs": {
-    "fullness": 68,
-    "energy": 54,
+    "fullness": 65,
+    "energy": 45,
     "fun": 100,
-    "comfort": 61
+    "comfort": 60
   },
-  "next_wake": "2026-12-17T19:38:10+00:00",
+  "next_wake": "2026-12-17T20:57:53+00:00",
   "chose_to_sleep_minutes": 60
 }

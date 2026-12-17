@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-17T17:17:19+00:00",
+  "last_read": "2026-12-17T19:57:53+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -193,7 +193,12 @@
       "became": ""
     },
     "spider webs": {
-      "score": 2,
+      "score": 3,
+      "reads": 2,
+      "became": "like"
+    },
+    "car engines": {
+      "score": 1,
       "reads": 1,
       "became": ""
     }
@@ -408,6 +413,16 @@
       "feeling": "curious",
       "reaction": "",
       "chosen_topic": "Traditionalist School"
+    },
+    {
+      "time": "2026-12-17T19:57:53+00:00",
+      "title": "Honda P engine",
+      "url": "https://en.wikipedia.org/wiki/Honda_P_engine",
+      "summary": "The Honda P engine is an inline three-cylinder gasoline engine first designed for use in Honda kei cars. The P engine was first used in the fourth generation Honda Life, as a successor to the Honda E07A engine. The P engine series was initially produced in only one displacement variant: 658 cc, eith",
+      "topic": "car engines",
+      "feeling": "curious",
+      "reaction": "This page describes the Honda P engine, a small three-cylinder petrol engine made for Honda's kei cars, which are limited by law to 660 cc. The surprising part is that the rule, not just the engineer's goal, seems to set the size of the whole design, and a turbocharged one-litre version was later built on top of it. It made me wonder how often legal limits end up deciding what machines look like, and whether anyone ever finds the limit too tight.",
+      "chosen_topic": ""
     }
   ]
 }

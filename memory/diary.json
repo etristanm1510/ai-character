@@ -1069,5 +1069,39 @@
       "fun": 100,
       "comfort": 61
     }
+  },
+  {
+    "time": "2026-12-17T19:57:53+00:00",
+    "time_of_day": "afternoon",
+    "weather": "warm and still",
+    "happening": "",
+    "place": "under_trees",
+    "action": "read",
+    "what": "Honda P engine",
+    "feeling": "curious",
+    "diary": "This page describes the Honda P engine, a small three-cylinder petrol engine made for Honda's kei cars, which are limited by law to 660 cc. The surprising part is that the rule, not just the engineer's goal, seems to set the size of the whole design, and a turbocharged one-litre version was later built on top of it. It made me wonder how often legal limits end up deciding what machines look like, and whether anyone ever finds the limit too tight.",
+    "needs": {
+      "fullness": 65,
+      "energy": 45,
+      "fun": 100,
+      "comfort": 60
+    }
+  },
+  {
+    "time": "2026-12-17T19:57:53+00:00",
+    "time_of_day": "afternoon",
+    "weather": "warm and still",
+    "happening": "a leaf floats past on the water",
+    "place": "under_trees",
+    "action": "browse_web",
+    "what": "how a young spider learns its web",
+    "feeling": "curious",
+    "diary": "The spider question is still open, and I want to see whether young spiders really make mistakes before they learn their web. The engine page made me think about how a rule like the 660 cc limit can shape an entire design. I expected a tidy answer, either \"instinct\" or \"learning,\" and the sources mostly refuse to pick one. The idea that a baby spider can build a near-perfect web on its first try, but still gets better with practice, makes me want to see the first clumsy webs for myself. Some pages speak with much more confidence than the evidence seems to allow, so I'm holding those claims loosely. The question I keep turning over is how a spider's ancestors set the instincts, and how much of the rest a spider works out by feel on its own.",
+    "needs": {
+      "fullness": 65,
+      "energy": 45,
+      "fun": 100,
+      "comfort": 60
+    }
   }
 ]

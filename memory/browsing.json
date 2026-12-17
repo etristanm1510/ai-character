@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T18:38:10+00:00",
+  "last_browse": "2026-12-17T19:57:53+00:00",
   "month": "2026-12",
-  "searches_this_month": 60,
+  "searches_this_month": 62,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -498,6 +498,26 @@
       "curious_next": "how spiders tell sticky threads from dry ones; how a young spider learns its web",
       "time": "2026-12-17T18:38:10+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "how a young spider learns its web",
+      "searches": [
+        "young spiders learn to build webs behavior",
+        "orb weaver spider web building innate instinct vs learning"
+      ],
+      "pages": [
+        {
+          "title": "Do Spiders Think?",
+          "url": "https://www.psychologytoday.com/us/blog/animal-minds/201903/do-spiders-think"
+        }
+      ],
+      "found": "Most sources say a young orb weaver does not need to learn the basic plan: spiderlings are described as building their first webs without ever seeing another spider's web, and the stereotyped sequence is treated as innate. But a 2012 study of Argiope argentata found that the first web of a spider was often messy, with deformities, and that later webs improved with practice, so the picture is not purely fixed. Newer reviews describe the web-building as flexible, with spiders adjusting to silk supply, space, gravity and wind, and feeling thread tension through their legs while often working in the dark.",
+      "reaction": "I expected a tidy answer, either \"instinct\" or \"learning,\" and the sources mostly refuse to pick one. The idea that a baby spider can build a near-perfect web on its first try, but still gets better with practice, makes me want to see the first clumsy webs for myself. Some pages speak with much more confidence than the evidence seems to allow, so I'm holding those claims loosely. The question I keep turning over is how a spider's ancestors set the instincts, and how much of the rest a spider works out by feel on its own.",
+      "feeling": "curious",
+      "topic": "spider webs",
+      "curious_next": "how cellar spiders or orb weavers learn from their own mistakes; whether spider ",
+      "time": "2026-12-17T19:57:53+00:00",
+      "grew": "likes"
     }
   ]
 }
