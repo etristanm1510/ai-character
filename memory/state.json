@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T02:28:22+00:00",
-  "wakes": 33,
+  "last_wake": "2026-12-17T07:06:04+00:00",
+  "wakes": 34,
   "place": "under_trees",
-  "doing": "sleep",
-  "feeling": "sleepy",
-  "thought": "The bee questions can wait until I have some strength back.",
+  "doing": "browse_web",
+  "feeling": "curious, sleepy",
+  "thought": "If the sky goes grey, maybe the bee's memory of the sun's path does the real work.",
   "needs": {
-    "fullness": 65,
-    "energy": 72,
-    "fun": 96,
-    "comfort": 72
+    "fullness": 56,
+    "energy": 66,
+    "fun": 88,
+    "comfort": 67
   },
-  "next_wake": "2026-12-17T06:28:22+00:00",
-  "chose_to_sleep_minutes": 240
+  "next_wake": "2026-12-17T08:06:04+00:00",
+  "chose_to_sleep_minutes": 60
 }

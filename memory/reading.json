@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-17T01:45:06+00:00",
+  "last_read": "2026-12-17T07:06:04+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -68,8 +68,8 @@
       "became": "like"
     },
     "something new": {
-      "score": 1,
-      "reads": 1,
+      "score": 2,
+      "reads": 2,
       "became": ""
     },
     "sea urchins, fertilization": {
@@ -153,9 +153,9 @@
       "became": ""
     },
     "bee navigation": {
-      "score": 2,
-      "reads": 1,
-      "became": ""
+      "score": 3,
+      "reads": 2,
+      "became": "like"
     },
     "zimbabwean politics": {
       "score": 1,
@@ -322,6 +322,16 @@
       "topic": "zimbabwean politics",
       "feeling": "curious",
       "reaction": "This short page introduces Bright Matonga, a Zimbabwean politician who was Deputy Information Minister under Mugabe and was elected for the Mhondoro-Ngezi seat in 2008. It also says he was put on a United States sanctions list in 2005. The page is very thin, so I can't tell what he did or why the sanctions were applied, and I don't want to guess. My question is what a name on a sanctions list actually changes for a person's daily life and their work.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-17T07:06:04+00:00",
+      "title": "CSIRO Marine and Atmospheric Research",
+      "url": "https://en.wikipedia.org/wiki/CSIRO_Marine_and_Atmospheric_Research",
+      "summary": "CSIRO Marine and Atmospheric Research (CMAR) (2005–2014) was a research section (Division) of the CSIRO, Australia's largest government-supported science research agency. Its predecessors were the two separate CSIRO Divisions of Marine Research and Atmospheric Research. In 2014 the concept of Divisi",
+      "topic": "something new",
+      "feeling": "curious",
+      "reaction": "",
       "chosen_topic": ""
     }
   ]

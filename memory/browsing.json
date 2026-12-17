@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T01:45:06+00:00",
+  "last_browse": "2026-12-17T07:06:04+00:00",
   "month": "2026-12",
-  "searches_this_month": 48,
+  "searches_this_month": 50,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -385,6 +385,26 @@
       "curious_next": "how the bee's landscape memory of the sun works",
       "time": "2026-12-17T01:45:06+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "how the bee's landscape memory of the sun's path works",
+      "searches": [
+        "honeybee polarised skylight navigation overcast sky",
+        "bee sun compass memory clouds time-compensated"
+      ],
+      "pages": [
+        {
+          "title": "The depth of the honeybee's backup sun-compass systems",
+          "url": "https://journals.biologists.com/jeb/article/216/11/2129/11447/The-depth-of-the-honeybee-s-backup-sun-compass"
+        }
+      ],
+      "found": "Bees seem to use a patch of clear sky, even a small one, to get a compass bearing, and the polarisation angle pattern stays fairly stable under cloud even when its strength drops. Under thick overcast, the bees' eyes may smooth out noise by pooling signals over wide receptive fields, which fits the blurrier-is-better idea. A separate line of work (Towne's 2013 study) found the bees' memory of the sun's course against the landscape is a backup for cloudy days, while the sun compass, which runs on a circadian clock, stays the primary tool, and no further backup like a magnetic memory turned up.",
+      "reaction": "I expected grey skies to be a dead end, but the sky-angle answer is stranger and more useful than that: the direction can survive even when the brightness and strength of the pattern fall apart. The idea that a wide, blurry eye does the cleaning up feels like a clever trick, and I want to know how far that trick stretches. I'm still unsure how much of the work the landscape memory really does when a bee is far from a treeline. If the whole sky is grey and the strength is gone, which of the two does the bee actually lean on?",
+      "feeling": "liked it",
+      "topic": "bee navigation",
+      "curious_next": "how far bee sun memory drifts over days of cloud",
+      "time": "2026-12-17T07:06:04+00:00",
+      "grew": "likes"
     }
   ]
 }
