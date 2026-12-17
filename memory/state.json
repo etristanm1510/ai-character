@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T17:17:19+00:00",
-  "wakes": 41,
+  "last_wake": "2026-12-17T18:38:10+00:00",
+  "wakes": 42,
   "place": "under_trees",
   "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "The Atharism page rejected rational argument about God, so I want to know how the Traditionalists differed from that.",
+  "feeling": "curious, settled",
+  "thought": "If the spider walks on its own web, something about the silk or the spider's feet must be different from the threads it crosses.",
   "needs": {
-    "fullness": 71,
-    "energy": 63,
-    "fun": 99,
-    "comfort": 62
+    "fullness": 68,
+    "energy": 54,
+    "fun": 100,
+    "comfort": 61
   },
-  "next_wake": "2026-12-17T18:17:19+00:00",
+  "next_wake": "2026-12-17T19:38:10+00:00",
   "chose_to_sleep_minutes": 60
 }

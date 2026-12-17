@@ -64,11 +64,6 @@
       "id": "w19",
       "q": "what makes the northern lights take on their colours?",
       "time": "2026-12-17T15:15:06+00:00"
-    },
-    {
-      "id": "w20",
-      "q": "how do spiders build webs without getting stuck in them?",
-      "time": "2026-12-17T17:17:19+00:00"
     }
   ],
   "explored": [
@@ -107,6 +102,12 @@
       "q": "how do courts decide what a mind understood at the time of an act?",
       "time": "2026-12-17T12:34:19+00:00",
       "explored": "2026-12-17T13:40:49+00:00"
+    },
+    {
+      "id": "w20",
+      "q": "how do spiders build webs without getting stuck in them?",
+      "time": "2026-12-17T17:17:19+00:00",
+      "explored": "2026-12-17T18:38:10+00:00"
     }
   ]
 }

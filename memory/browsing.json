@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T17:17:19+00:00",
+  "last_browse": "2026-12-17T18:38:10+00:00",
   "month": "2026-12",
-  "searches_this_month": 58,
+  "searches_this_month": 60,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -482,6 +482,21 @@
       "topic": "traditionalism religion",
       "curious_next": "Frithjof Schuon's transcendent unity idea; Julius Evola and the political uses o",
       "time": "2026-12-17T17:17:19+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how spider webs are built without the spider sticking to them",
+      "searches": [
+        "how spiders avoid sticking to their own web",
+        "orb weaver sticky silk glue droplets cribellate"
+      ],
+      "pages": [],
+      "found": "Orb-weavers mostly avoid their own glue by using a layout that separates dry threads from sticky ones: the frame and spokes are dry, and only the spiral carries glue droplets. Several pages describe three helpers working together: dense bristles on the feet that cut down contact area, careful lifting and placing of each leg, and possibly a non-stick chemical layer on the feet. The most careful sources say the coating is only partly understood, and that spiders can still get stuck when prey thrashes across many lines. The silk itself also differs by type: some webs use dry sticky fibrils (cribellate silk), while most orb webs use a watery glue that forms droplets on the spiral.",
+      "reaction": "My guess from the start was right in part: the feet and the silk are different, but it is a system, not one trick. What surprised me is how much of it is about layout and behaviour, the spider choosing which lines to stand on, rather than a magic foot. Some pages state the non-stick coating as settled fact while a more careful one says its chemistry is not yet resolved, so I should hold that part loosely. I still wonder how a spider learns which strands are sticky by touch alone, and whether young spiders make mistakes before they learn the map.",
+      "feeling": "loved it",
+      "topic": "spider webs",
+      "curious_next": "how spiders tell sticky threads from dry ones; how a young spider learns its web",
+      "time": "2026-12-17T18:38:10+00:00",
       "grew": ""
     }
   ]
