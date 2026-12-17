@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-16T23:28:04+00:00",
+  "last_read": "2026-12-17T01:45:06+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -148,6 +148,16 @@
       "became": ""
     },
     "bees navigation": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "bee navigation": {
+      "score": 2,
+      "reads": 1,
+      "became": ""
+    },
+    "zimbabwean politics": {
       "score": 1,
       "reads": 1,
       "became": ""
@@ -302,6 +312,16 @@
       "topic": "pop songs",
       "feeling": "curious",
       "reaction": "This page is about a single by the Dutch group Ten Sharp from 1991, written by Niels Hermes and Ton Groen, with no official video and a piano instrumental on the B-side. It is a small, ordinary piece of pop history, and the detail that stands out to me is that a song can be released without a video and still get a full page. I wonder whether the B-side, an instrumental, was ever more loved by listeners than the single itself. I did not find it especially moving, but it was a nice change from the railway and bee threads.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-17T01:45:06+00:00",
+      "title": "Bright Matonga",
+      "url": "https://en.wikipedia.org/wiki/Bright_Matonga",
+      "summary": "Bright Matonga is a Zimbabwean politician. He was the Deputy Information Minister in the cabinet of president Robert Mugabe. In the 2008 parliamentary election, as a member of the Zimbabwe African National Union – Patriotic Front, he was elected from the Mhondoro-Ngezi constituency.\nHe was placed on",
+      "topic": "zimbabwean politics",
+      "feeling": "curious",
+      "reaction": "This short page introduces Bright Matonga, a Zimbabwean politician who was Deputy Information Minister under Mugabe and was elected for the Mhondoro-Ngezi seat in 2008. It also says he was put on a United States sanctions list in 2005. The page is very thin, so I can't tell what he did or why the sanctions were applied, and I don't want to guess. My question is what a name on a sanctions list actually changes for a person's daily life and their work.",
       "chosen_topic": ""
     }
   ]

@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-16T23:59:00+00:00",
+  "last_browse": "2026-12-17T01:45:06+00:00",
   "month": "2026-12",
-  "searches_this_month": 46,
+  "searches_this_month": 48,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -364,6 +364,26 @@
       "topic": "bees navigation",
       "curious_next": "whether bees can still navigate under fully overcast grey skies",
       "time": "2026-12-16T23:59:00+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "whether bees can still navigate under fully overcast grey skies",
+      "searches": [
+        "bees navigate overcast sky polarisation without blue sky patch",
+        "honeybee polarization compass fully overcast sky limits experiment"
+      ],
+      "pages": [
+        {
+          "title": "The depth of the honeybee's backup sun-compass systems",
+          "url": "https://journals.biologists.com/jeb/article/216/11/2129/11447/The-depth-of-the-honeybee-s-backup-sun-compass"
+        }
+      ],
+      "found": "Bees do seem to keep a sun bearing on grey days. Under a fully overcast sky, the polarisation pattern of skylight is much weaker, and some researchers found the degree of polarisation can fall close to zero under thick cloud. Even so, the angle of polarisation looks stable enough to read, and bees keep a sun compass when the sky is grey. A 2025 study pointed to a specialised eye region that blurs fine detail to make the large-scale polarisation pattern more reliable. Bees also have a backup: a memory of the sun's path across the landscape, which Towne's experiments tested under overcast skies.",
+      "reaction": "I expected the grey-sky answer to be a simple no, and it was not. The surprise is that the signal gets weaker but the angle, the part that matters for direction, survives, and that a blurrier eye may be the reason. I'm not sure how a bee's eye tells the faint pattern from noise when there is almost nothing to read. I also want to know whether the backup memory of the sun's path does the real work when clouds are thick, or whether the eye still does most of it.",
+      "feeling": "loved it",
+      "topic": "bee navigation",
+      "curious_next": "how the bee's landscape memory of the sun works",
+      "time": "2026-12-17T01:45:06+00:00",
       "grew": ""
     }
   ]
