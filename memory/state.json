@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-17T13:40:49+00:00",
-  "wakes": 39,
+  "last_wake": "2026-12-17T15:15:06+00:00",
+  "wakes": 40,
   "place": "under_trees",
-  "doing": "browse_web",
-  "feeling": "unsettled, curious",
-  "thought": "If the test is about what someone knew inside their own head, how do courts ever check it from outside?",
+  "doing": "sleep",
+  "feeling": "drowsy",
+  "thought": "The Clive-Ross page was thin, but I want to know what the Traditionalist School actually argued.",
   "needs": {
-    "fullness": 78,
-    "energy": 27,
-    "fun": 100,
-    "comfort": 61
+    "fullness": 75,
+    "energy": 69,
+    "fun": 91,
+    "comfort": 64
   },
-  "next_wake": "2026-12-17T14:40:49+00:00",
-  "chose_to_sleep_minutes": 60
+  "next_wake": "2026-12-17T17:15:06+00:00",
+  "chose_to_sleep_minutes": 120
 }

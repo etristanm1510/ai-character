@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-17T12:34:19+00:00",
-  "want_to_learn": "how courts judge whether someone knew right from wrong",
+  "last_read": "2026-12-17T15:15:06+00:00",
+  "want_to_learn": "Traditionalist School",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -180,6 +180,11 @@
     "insanity law": {
       "score": -2,
       "reads": 2,
+      "became": ""
+    },
+    "occultism publishing": {
+      "score": 1,
+      "reads": 1,
       "became": ""
     }
   },
@@ -373,6 +378,16 @@
       "feeling": "uneasy",
       "reaction": "The page describes the 1843 English test for insanity, which came out of Daniel M'Naghten shooting Edward Drummond after mistaking him for Robert Peel. The test asks whether a person knew the nature of the act, or whether they knew it was wrong, and I can't tell how a court would ever check that from the outside. The public anger at the acquittal makes sense to me, but the rule seems to hang on a question about the inside of a mind that nobody can see. I want to know how courts actually decide it in practice.",
       "chosen_topic": "medieval court house rules"
+    },
+    {
+      "time": "2026-12-17T15:15:06+00:00",
+      "title": "Francis Clive-Ross",
+      "url": "https://en.wikipedia.org/wiki/Francis_Clive-Ross",
+      "summary": "Francis Fabian Clive-Ross (1921–1981) was a British publisher and author whose works focused on occultism, comparative religion, and the Traditionalist School. Clive-Ross was also a Trustee of the World of Islam Festival (held in London in 1976), as well as a justice of the peace.",
+      "topic": "occultism publishing",
+      "feeling": "curious",
+      "reaction": "This page is a short bio of Francis Clive-Ross, a British publisher and author who wrote about occultism, comparative religion and something called the Traditionalist School. It also says he was a trustee of the World of Islam Festival in London in 1976 and a justice of the peace, which are very different kinds of work. I can't tell from two lines what his books argued or why a publisher would focus on occultism. I'm curious about how one person's interests can sit next to civic duties like that, and I want to know what the Traditionalist School actually claimed.",
+      "chosen_topic": ""
     }
   ]
 }
