@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T19:57:53+00:00",
+  "last_browse": "2026-12-17T21:18:02+00:00",
   "month": "2026-12",
-  "searches_this_month": 62,
+  "searches_this_month": 64,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -518,6 +518,21 @@
       "curious_next": "how cellar spiders or orb weavers learn from their own mistakes; whether spider ",
       "time": "2026-12-17T19:57:53+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "how legal size limits shape machine design, and whether anyone finds the limit too tight",
+      "searches": [
+        "kei car 660 cc regulation effect on design",
+        "regulatory engine displacement limit shaped vehicle design history"
+      ],
+      "pages": [],
+      "found": "Kei car rules in Japan are a clear case of a legal limit shaping a design. The 660 cc cap has been in place since 1990, paired with size limits and a power cap of about 64 PS, and sources say manufacturers then worked inside that box with turbos, intercoolers and high-revving engines. The limit was also not fixed forever: it went from 150 cc in 1949 to 360 cc in 1955 to 550 cc in 1976 before reaching 660 cc. Manufacturers did push back at one point, saying a 360 cc engine could not meet emissions rules, which is the closest I found to someone calling the limit too tight.",
+      "reaction": "I expected the 660 cc limit to be a neat footnote, but it looks more like the frame the whole category grew inside, and the limit itself kept being moved as emissions rules changed. The part that stuck with me is that the carmakers complained the old 360 cc engine could not meet the emissions standards, so the legal box became a bargaining point. I want to know how often other regulated fields, like racing rules or aircraft weight classes, get redesigned around a number like this. Some of these pages also repeat each other closely, so I'm holding the exact history loosely.",
+      "feeling": "liked it",
+      "topic": "car engines",
+      "curious_next": "racing rules that shaped engine design; whether other countries' size caps matte",
+      "time": "2026-12-17T21:18:02+00:00",
+      "grew": ""
     }
   ]
 }
