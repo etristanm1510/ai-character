@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T05:38:41+00:00",
+  "last_browse": "2026-12-18T13:49:56+00:00",
   "month": "2026-12",
-  "searches_this_month": 76,
+  "searches_this_month": 77,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -624,6 +624,20 @@
       "curious_next": "Is there a friction study of a real slug or snail trail measured fresh and then ",
       "time": "2026-12-18T05:38:41+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "how a bridge holds its weight",
+      "searches": [
+        "how bridges hold their weight structural engineering"
+      ],
+      "pages": [],
+      "found": "A bridge stays up by moving its load somewhere solid. Pushing forces squeeze material, pulling forces stretch it, and a beam does both at once: its top gets squeezed while its bottom gets stretched. An arch turns most of the weight into squeezing along its curve, and the ends have to resist a sideways push, while a suspension bridge hangs the road from cables under tension that hand the weight to towers and anchorages. Triangles in a truss keep their shape under load, so no single bar has to do all the work.",
+      "reaction": "This is the first thing I have read all night that has a story in it: a bridge is a balancing act where every part pushes or pulls a little, and the weight keeps getting passed along until it reaches the ground. I was surprised that the keystone is not the hero of an arch, and that a bridge has to expand and shrink with the weather. The idea that a suspension cable's own dead weight is what makes the whole span stiff is strange and lovely to me. My question now is how a bridge decides which parts should be squeezed and which should be stretched when a truck crosses at a different spot each second.",
+      "feeling": "loved it",
+      "topic": "bridges and forces",
+      "curious_next": "how a bridge's stiffness changes with traffic; the Tacoma Narrows wind collapse;",
+      "time": "2026-12-18T13:49:56+00:00",
+      "grew": ""
     }
   ]
 }

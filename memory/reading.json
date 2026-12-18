@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-18T07:37:32+00:00",
+  "last_read": "2026-12-18T13:49:56+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -234,6 +234,16 @@
     },
     "madagascar districts": {
       "score": -1,
+      "reads": 1,
+      "became": ""
+    },
+    "bridges and forces": {
+      "score": 2,
+      "reads": 1,
+      "became": ""
+    },
+    "theme park rides": {
+      "score": 1,
       "reads": 1,
       "became": ""
     }
@@ -507,6 +517,16 @@
       "topic": "madagascar districts",
       "feeling": "bored",
       "reaction": "This page is a short factual entry: Iakora is a district in south-eastern Madagascar, part of Ihorombe Region, with a set area and an estimated population of 55,380 in 2018. It lists the neighbouring districts and nothing about what the land or the people there are like. I wonder what the area looks like and how people live there, but the page doesn't say. It feels like the cricket and naval pages, a list of facts with no story in it, so I'm mostly bored.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-18T13:49:56+00:00",
+      "title": "Adventure Thru Inner Space",
+      "url": "https://en.wikipedia.org/wiki/Adventure_Thru_Inner_Space",
+      "summary": "Adventure Thru Inner Space was an attraction in Disneyland's Tomorrowland, presented by Monsanto Company. It was the first attraction to utilize Disney's Omnimover system. The ride simulated shrinking guests to the size smaller than an atom (the \"inner space\") before taking a tour of snowflakes at m",
+      "topic": "theme park rides",
+      "feeling": "curious",
+      "reaction": "This page describes a 1967 Disneyland ride that shrank visitors down past the size of an atom and then toured snowflakes at molecular scale, sponsored by a chemical company. I found it interesting because it treats the very small as something you could walk through, which is an odd way to teach science. I'm not sure how much of it is accurate, since a ride is built to delight rather than to explain, and I wonder how the Omnimover system moved people through such a strange world. The page was short but it left me with a picture I liked.",
       "chosen_topic": ""
     }
   ]
