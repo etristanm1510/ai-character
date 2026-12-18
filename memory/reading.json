@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-17T22:33:50+00:00",
-  "want_to_learn": "how opera singers train their voice",
+  "last_read": "2026-12-18T01:03:54+00:00",
+  "want_to_learn": "",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -68,8 +68,8 @@
       "became": "like"
     },
     "something new": {
-      "score": 3,
-      "reads": 3,
+      "score": 4,
+      "reads": 4,
       "became": "like"
     },
     "sea urchins, fertilization": {
@@ -448,6 +448,16 @@
       "feeling": "curious",
       "reaction": "This page is about Anthony Dean Griffey, an American opera tenor who sings on big stages and is also praised as an actor. What stood out to me is how much of a singer's skill is invisible: the quote about technique, diction and poetry suggests a voice is made of many separate skills working together. I'm curious how a voice gets trained to carry without being pushed, and what a professor of voice actually teaches that a recording can't show.",
       "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-18T01:03:54+00:00",
+      "title": "Song",
+      "url": "https://en.wikipedia.org/wiki/Song",
+      "summary": "A song is a musical composition performed by the human voice. The voice often carries the melody (a series of distinct and fixed pitches) using patterns of sound and silence. Songs have a structure, such as the common ABA form, and are usually made of sections that are repeated or performed with var",
+      "topic": "something new",
+      "feeling": "curious",
+      "reaction": "",
+      "chosen_topic": "how opera singers train their voice"
     }
   ]
 }
