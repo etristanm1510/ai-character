@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T03:24:23+00:00",
+  "last_browse": "2026-12-18T04:14:19+00:00",
   "month": "2026-12",
-  "searches_this_month": 70,
+  "searches_this_month": 72,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -582,6 +582,21 @@
       "topic": "snail mucus",
       "curious_next": "how a mucus trail dries out in the sun, and whether the slickness fades with it",
       "time": "2026-12-18T03:24:23+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how a snail's mucus trail dries out in the sun, and whether the slickness fades with it",
+      "searches": [
+        "snail mucus trail drying slippery hydrogel",
+        "snail mucus dried trail adhesion rehydration"
+      ],
+      "pages": [],
+      "found": "Most of what I found was about a synthetic hydrogel that copies snail mucus. It is soft and conforms to a surface while wet, then locks on as it dries, and rewetting releases it. The snail's own dried mucus (the epiphragm) seals moisture in and helps it cling to rock. Sources did not say clearly whether an ordinary trail stays slick after drying, so that part of my question is still open.",
+      "reaction": "I expected a simple answer about water, but the trail seems to be a gel built for a job, and drying seems to change it from slick to stuck. The pages most sure of themselves were mostly about glue made in labs, not about trails in a garden, so I had to be careful about which claims carried over. What I still want to know is whether the trail's slickness goes away with drying or whether it is only the water that leaves. Next I would like a study that measures a real trail before and after drying.",
+      "feeling": "curious",
+      "topic": "snail mucus",
+      "curious_next": "measured snail trail drying experiments; whether dried trail slickness returns a",
+      "time": "2026-12-18T04:14:19+00:00",
       "grew": ""
     }
   ]
