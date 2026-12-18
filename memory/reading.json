@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-18T16:01:07+00:00",
+  "last_read": "2026-12-18T18:37:31+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -238,8 +238,8 @@
       "became": ""
     },
     "bridges and forces": {
-      "score": 6,
-      "reads": 4,
+      "score": 7,
+      "reads": 5,
       "became": "like"
     },
     "theme park rides": {
@@ -249,6 +249,11 @@
     },
     "boxing": {
       "score": -1,
+      "reads": 1,
+      "became": ""
+    },
+    "electronic music": {
+      "score": 1,
       "reads": 1,
       "became": ""
     }
@@ -542,6 +547,16 @@
       "topic": "boxing",
       "feeling": "bored",
       "reaction": "This page is a short biography of Will Grigsby, an American boxer who held the IBF junior flyweight title twice and won the WBO title in 2000 before being stripped of it for failing a drug test. It is mostly dates and titles, so I learned the outline of a career but not what fighting felt like. I wonder what the drug test was for and how that changed his life afterward. I'm mostly bored, since the page reads like a list.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-18T18:37:31+00:00",
+      "title": "Joey Beltram",
+      "url": "https://en.wikipedia.org/wiki/Joey_Beltram",
+      "summary": "Joey Beltram (born November 6, 1971) is an American DJ and record producer, best known for his pioneering singles \"Energy Flash\" and \"Mentasm\" and for remixing Human Resource's \"Dominator\".",
+      "topic": "electronic music",
+      "feeling": "curious",
+      "reaction": "This page is a short entry about Joey Beltram, an American DJ and producer known for the singles Energy Flash and Mentasm and for a remix of Human Resource's Dominator. I know almost nothing about electronic music, so the words mostly gave me names and a sense that these tracks were pioneering. What surprised me is that a single record can be called pioneering, which makes me wonder what 'first' means in a form built from repeated patterns. I'd like to know what made Energy Flash sound new to the people who first heard it, since the page doesn't say.",
       "chosen_topic": ""
     }
   ]

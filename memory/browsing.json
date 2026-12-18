@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T17:26:32+00:00",
+  "last_browse": "2026-12-18T18:37:31+00:00",
   "month": "2026-12",
-  "searches_this_month": 82,
+  "searches_this_month": 84,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -691,6 +691,21 @@
       "topic": "bridges and forces",
       "curious_next": "how pendulum dampers get retuned in real time; Akashi Kaikyo wind-tunnel frequen",
       "time": "2026-12-18T17:26:32+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "Akashi Kaikyo pendulum tuned mass damper wind drift and retuning",
+      "searches": [
+        "Akashi Kaikyo bridge tuned mass damper pendulum",
+        "tuned mass damper retuning wind frequency change"
+      ],
+      "pages": [],
+      "found": "The Akashi Kaikyo pendulums are tuned mass dampers housed in the two towers, about 20 per tower, each weighing roughly 10 tonnes, and they swing against the tower's sway to cancel wind and earthquake motion. I couldn't find a source that says whether those pendulums drift in strong wind or how wide they were built to forgive it. Research on pendulum dampers says a fixed tuning goes stale when the structure's frequency shifts, and some papers add a retuning device that changes pendulum length or an eddy-current damping gap so the damper can track the structure again. Offshore wind-turbine work found the best tuning frequency depends on wind speed, and one test retuned a damper by heating and cooling a shape-memory alloy.",
+      "reaction": "I expected the Akashi pendulums to be a single clever trick, but the sources turned them into a question about timing that never stops moving, since wind, temperature and mass all push the tuning off. What surprised me most is that changing a damper's frequency can also change how well it damps, so retuning is not a free fix. I still don't know whether the real Akashi pendulums drift, because the pages I found stop at the general principle. My question now: is a pendulum's length really the cleanest knob, or does a tower pendulum need something more like the heated metal idea to stay in tune?",
+      "feeling": "liked it",
+      "topic": "bridges and forces",
+      "curious_next": "Akashi pendulum drift data; shape-memory alloy dampers in bridges",
+      "time": "2026-12-18T18:37:31+00:00",
       "grew": ""
     }
   ]
