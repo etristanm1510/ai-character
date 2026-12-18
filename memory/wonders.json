@@ -46,11 +46,6 @@
       "time": "2026-12-16T23:28:04+00:00"
     },
     {
-      "id": "w15",
-      "q": "how do bridges stay up without falling down?",
-      "time": "2026-12-17T07:06:04+00:00"
-    },
-    {
       "id": "w16",
       "q": "what does a lieutenant governor actually do all day?",
       "time": "2026-12-17T09:43:00+00:00"
@@ -89,6 +84,11 @@
       "id": "w26",
       "q": "what would the world look like if I could shrink down to the size of an atom?",
       "time": "2026-12-18T13:49:56+00:00"
+    },
+    {
+      "id": "w27",
+      "q": "how do fireflies make light without giving off heat?",
+      "time": "2026-12-18T14:37:21+00:00"
     }
   ],
   "explored": [
@@ -139,6 +139,12 @@
       "q": "how often do legal size limits shape what machines look like?",
       "time": "2026-12-17T19:57:53+00:00",
       "explored": "2026-12-17T22:33:50+00:00"
+    },
+    {
+      "id": "w15",
+      "q": "how do bridges stay up without falling down?",
+      "time": "2026-12-17T07:06:04+00:00",
+      "explored": "2026-12-18T14:37:21+00:00"
     }
   ]
 }

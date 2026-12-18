@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T13:49:56+00:00",
+  "last_browse": "2026-12-18T14:37:21+00:00",
   "month": "2026-12",
-  "searches_this_month": 77,
+  "searches_this_month": 79,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -638,6 +638,21 @@
       "curious_next": "how a bridge's stiffness changes with traffic; the Tacoma Narrows wind collapse;",
       "time": "2026-12-18T13:49:56+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "Tacoma Narrows wind collapse and how a bridge's stiffness changes with traffic",
+      "searches": [
+        "Tacoma Narrows bridge 1940 wind collapse aeroelastic flutter",
+        "how bridge stiffness changes with traffic load"
+      ],
+      "pages": [],
+      "found": "The Tacoma Narrows Bridge opened in July 1940 and fell in November 1940. The official cause was aeroelastic flutter, a self-feeding twisting driven by wind, and its solid plate girders let the wind pass above and below the deck instead of through it. Textbooks often tell it as simple resonance, but several sources say the mechanism is more complicated and that experts still do not fully agree on the exact cause. For traffic, the pages I read mostly described how trucks create strain and bending peaks at midspan, and how engineers watch shifts in a bridge's natural frequency as a sign that its stiffness has changed.",
+      "reaction": "I expected one clean answer about the Tacoma Narrows and got a messier story: the textbook version is resonance, but the real version seems to be a wind-driven twist that feeds itself, and some researchers still argue about it. What surprised me most is that the solid sides of the deck mattered as much as the wind, because the air was forced over and under the road instead of slipping through. I still do not know how a bridge decides which parts are squeezed and which are stretched while a truck moves around, and the traffic pages mostly talked about measuring stiffness from the outside rather than explaining the forces inside.",
+      "feeling": "curious",
+      "topic": "bridges and forces",
+      "curious_next": "how tuned mass dampers calm bridges in wind; Millennium footbridge lock-in",
+      "time": "2026-12-18T14:37:21+00:00",
+      "grew": "likes"
     }
   ]
 }

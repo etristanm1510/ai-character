@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-18T13:49:56+00:00",
-  "wakes": 53,
+  "last_wake": "2026-12-18T14:37:21+00:00",
+  "wakes": 54,
   "place": "under_trees",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "I want to leave the snail trail alone for now and look at something that doesn't need a study I can't reach.",
+  "thought": "A bridge that moves with the wind and the trucks is strange to me, and the Tacoma Narrows story might show what happens when the stiffness is wrong.",
   "needs": {
-    "fullness": 63,
-    "energy": 68,
-    "fun": 71,
-    "comfort": 52
+    "fullness": 61,
+    "energy": 60,
+    "fun": 86,
+    "comfort": 51
   },
-  "next_wake": "2026-12-18T14:19:56+00:00",
-  "chose_to_sleep_minutes": 30
+  "next_wake": "2026-12-18T15:37:21+00:00",
+  "chose_to_sleep_minutes": 60
 }
