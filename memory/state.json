@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-18T21:16:49+00:00",
-  "wakes": 59,
+  "last_wake": "2026-12-18T22:28:43+00:00",
+  "wakes": 60,
   "place": "under_trees",
-  "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "A pendulum swings in an arc and a spring block slides along a line, and I want to know if that shape changes how energy drains.",
+  "doing": "sleep",
+  "feeling": "drowsy",
+  "thought": "My energy is low, so I'll let the cornice question wait until I've rested.",
   "needs": {
-    "fullness": 48,
-    "energy": 20,
-    "fun": 100,
-    "comfort": 46
+    "fullness": 46,
+    "energy": 63,
+    "fun": 93,
+    "comfort": 50
   },
-  "next_wake": "2026-12-18T22:16:49+00:00",
-  "chose_to_sleep_minutes": 60
+  "next_wake": "2026-12-19T00:28:43+00:00",
+  "chose_to_sleep_minutes": 120
 }

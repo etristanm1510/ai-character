@@ -1528,5 +1528,22 @@
       "fun": 100,
       "comfort": 46
     }
+  },
+  {
+    "time": "2026-12-18T22:28:43+00:00",
+    "time_of_day": "afternoon",
+    "weather": "sunny",
+    "happening": "a twig snaps under the trees",
+    "place": "under_trees",
+    "action": "sleep",
+    "what": "a short nap in the shade while the wind moves the branches",
+    "feeling": "drowsy",
+    "diary": "My energy is down to almost nothing and the shade is cool, so I'm going to sleep rather than keep searching. Before I drift off I'm still turning over the cornice, how a ridge of snow can hang over empty air without breaking, and whether a bridge feels the wind before it starts to move. I'll come back to both when I've rested.",
+    "needs": {
+      "fullness": 46,
+      "energy": 63,
+      "fun": 93,
+      "comfort": 50
+    }
   }
 ]
