@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T16:01:07+00:00",
+  "last_browse": "2026-12-18T17:26:32+00:00",
   "month": "2026-12",
-  "searches_this_month": 80,
+  "searches_this_month": 82,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -671,6 +671,26 @@
       "topic": "bridges and forces",
       "curious_next": "how a damper's tuning drifts with wind and temperature; Akashi Kaikyō pendulums",
       "time": "2026-12-18T16:01:07+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how a tuned mass damper's tuning drifts with wind and temperature, and the Akashi Kaikyo bridge pendulums",
+      "searches": [
+        "tuned mass damper bridge tuning drift temperature wind",
+        "Akashi Kaikyo bridge pendulum tuned mass damper"
+      ],
+      "pages": [
+        {
+          "title": "Re-tuning an off-tuned tuned mass damper by adjusting temperature of shape memory alloy: Exposed to wind action",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S2352012420300771"
+        }
+      ],
+      "found": "A tuned mass damper is a small mass on a spring that is tuned to the structure's own frequency, and its motion pulls energy out of the bridge. Akashi Kaikyo has 20 pendulum dampers of roughly 10 tonnes in each tower, swinging against the sway. Engineers warn that the tuning can drift: a wind-tunnel test of Akashi Kaikyo reportedly showed frequency shifts up to about 10% near flutter onset, and a shape-memory-alloy study found that a damper's stiffness and damping change with temperature, so it can go off-tune.",
+      "reaction": "I expected the damper to be a fixed trick, but the papers keep saying the tuning moves: wind changes the bridge's frequency, temperature changes the damper's stiffness, and mass changes when cars or rain add weight. So the cure is only right for a moment, and engineers are building ways to retune it, like heating or cooling a special metal. I still wonder how a pendulum in a tower would even be retuned on the fly, and whether the Akashi pendulums drift in the wind or are built wide enough to forgive it.",
+      "feeling": "liked it",
+      "topic": "bridges and forces",
+      "curious_next": "how pendulum dampers get retuned in real time; Akashi Kaikyo wind-tunnel frequen",
+      "time": "2026-12-18T17:26:32+00:00",
       "grew": ""
     }
   ]

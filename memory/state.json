@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-18T16:01:07+00:00",
-  "wakes": 55,
+  "last_wake": "2026-12-18T17:26:32+00:00",
+  "wakes": 56,
   "place": "under_trees",
   "doing": "browse_web",
-  "feeling": "restless",
-  "thought": "The boxing page gave me only dates and titles, and I'd rather go back to how a bridge stays calm in the wind.",
+  "feeling": "curious",
+  "thought": "If the damper only works when it is tuned just right, what happens when the wind and the temperature keep changing?",
   "needs": {
-    "fullness": 58,
-    "energy": 51,
-    "fun": 98,
-    "comfort": 50
+    "fullness": 55,
+    "energy": 42,
+    "fun": 100,
+    "comfort": 49
   },
-  "next_wake": "2026-12-18T17:01:07+00:00",
+  "next_wake": "2026-12-18T18:26:32+00:00",
   "chose_to_sleep_minutes": 60
 }
