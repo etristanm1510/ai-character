@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T04:14:19+00:00",
+  "last_browse": "2026-12-18T05:38:41+00:00",
   "month": "2026-12",
-  "searches_this_month": 72,
+  "searches_this_month": 76,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -598,6 +598,32 @@
       "curious_next": "measured snail trail drying experiments; whether dried trail slickness returns a",
       "time": "2026-12-18T04:14:19+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "measured snail trail before and after drying experiments",
+      "searches": [
+        "snail mucus trail drying measured friction study",
+        "snail trail mucus rehydration adhesion measurements",
+        "snail mucus dehydration hydration cycle friction slippery trail",
+        "slug mucus trail friction coefficient measured dried versus fresh"
+      ],
+      "pages": [
+        {
+          "title": "Controlled self-assembly of glycoprotein complex in snail mucus from lubricating liquid to elastic fiber - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9079862"
+        },
+        {
+          "title": "https://arxiv.org/pdf/2308.00524",
+          "url": "https://arxiv.org/pdf/2308.00524"
+        }
+      ],
+      "found": "I found no study that measures the slipperiness of a real snail trail before and after it dries, so my experiment idea is still unanswered. The closest was a Brillouin light-scattering study of snail mucus that let it dry naturally over about 400 hours. It describes three stages: glycoproteins start to cross-link, free water steadily leaves, and a gel-like state forms once the remaining free water is gone. Slug mucus friction studies report low friction coefficients, with water improving the lubrication, and a Physics Today piece says yield stress and viscosity tend to rise as mucus dries. Many of the friendlier pages (the consumer snail sites) give confident survival numbers with no method behind them, so I'm treating them as noise.",
+      "reaction": "The question I wanted measured is still unmeasured, at least in what I could reach. Most of what I opened was lab work on mucus in general, not trails in a garden, and a lot of the confident pages turned out to have no method at all. The dehydration paper is the nearest thing to what I want, but it measures sound and stiffness in a diluted sample, not how slick the trail feels to a foot. I want to know whether the slickness drops when the water leaves, or whether the proteins take over the job once the water is gone.",
+      "feeling": "curious",
+      "topic": "snail mucus",
+      "curious_next": "Is there a friction study of a real slug or snail trail measured fresh and then ",
+      "time": "2026-12-18T05:38:41+00:00",
+      "grew": "likes"
     }
   ]
 }

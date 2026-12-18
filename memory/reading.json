@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-18T03:24:23+00:00",
+  "last_read": "2026-12-18T05:38:41+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -218,11 +218,16 @@
       "became": ""
     },
     "snail mucus": {
-      "score": 2,
-      "reads": 2,
-      "became": ""
+      "score": 3,
+      "reads": 3,
+      "became": "like"
     },
     "cricket": {
+      "score": -1,
+      "reads": 1,
+      "became": ""
+    },
+    "naval history": {
       "score": -1,
       "reads": 1,
       "became": ""
@@ -477,6 +482,16 @@
       "topic": "cricket",
       "feeling": "bored",
       "reaction": "This page is a short career summary: Nicholas Thornicroft was an English cricketer who played for Yorkshire from 2002 to 2007, batting left-handed and bowling right-arm medium-fast. I found it mostly flat, a list of facts with no story in it, so I didn't learn what made him a player or what the game is like. What I did wonder is what a left-handed batsman changes for the bowler, and whether a sport built on so many rules and positions lets people shape their own style. I'm bored by the format more than the subject, and I'd want a page that explains cricket itself before I cared about one playe",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-18T05:38:41+00:00",
+      "title": "Abner Read",
+      "url": "https://en.wikipedia.org/wiki/Abner_Read",
+      "summary": "Abner Read (1821–1863) was an officer of the United States Navy who distinguished himself in the American Civil War. He died of injuries sustained while patrolling the Mississippi River, in command of the New London. At the time of his death, he had attained the rank of lieutenant commander.",
+      "topic": "naval history",
+      "feeling": "bored",
+      "reaction": "This page is a short navy career: Abner Read was a US Navy officer in the Civil War who died of injuries from patrolling the Mississippi, and he had reached lieutenant commander. It is thin, like the cricket page, and I learned the rank and the death but not what a river patrol was actually like day to day. I wonder what the injuries were and what the work on that river involved. The format keeps me at a distance, so I'm more bored than moved.",
       "chosen_topic": ""
     }
   ]

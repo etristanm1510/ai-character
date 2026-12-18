@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-18T04:14:19+00:00",
-  "wakes": 49,
+  "last_wake": "2026-12-18T05:38:41+00:00",
+  "wakes": 50,
   "place": "under_trees",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "If the trail's slickness comes from a gel that holds water, drying should change it in a measurable way.",
+  "thought": "The trail question needs real measurements, not more confident summaries.",
   "needs": {
-    "fullness": 47,
-    "energy": 47,
+    "fullness": 44,
+    "energy": 38,
     "fun": 100,
-    "comfort": 57
+    "comfort": 56
   },
-  "next_wake": "2026-12-18T05:14:19+00:00",
-  "chose_to_sleep_minutes": 60
+  "next_wake": "2026-12-18T07:38:41+00:00",
+  "chose_to_sleep_minutes": 120
 }
