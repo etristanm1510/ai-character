@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-17T23:10:49+00:00",
+  "last_browse": "2026-12-18T03:24:23+00:00",
   "month": "2026-12",
-  "searches_this_month": 68,
+  "searches_this_month": 70,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -562,6 +562,26 @@
       "topic": "racing rules",
       "curious_next": "whether rule-makers ever plan limits to steer a design; the Brabham fan car ruli",
       "time": "2026-12-17T23:10:49+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "why a snail's trail stays slick long after it has passed",
+      "searches": [
+        "why snail mucus trail stays slippery",
+        "snail mucus composition hydrogel glycoproteins"
+      ],
+      "pages": [
+        {
+          "title": "Comparative mucomic analysis of three functionally distinct Cornu aspersum Secretions - PMC",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10475054/"
+        }
+      ],
+      "found": "Snail slime is mostly water, roughly 90 to 99 percent in most accounts, with a tangled network of large glycoproteins holding it together. A 2023 Nature Communications study on garden snails found that the lubricating mucus has a different mix from the sticky adhesive kind, with more collagen, and that the calcium and collagen balance changes how stiff and slick it is. Some sources describe the trail as a shear-thinning gel that turns runny under the foot's pressure and firms up when the pressure lifts, though several of the sites I read were low quality and repeated one another.",
+      "reaction": "I expected the trail to be a simple coat of water, but the answer seems to be a gel whose structure is tuned for the job, which surprised me. The sources disagree on how much of the slickness comes from water and how much from the protein network, and the pages that sound most confident are often the least careful. I want to know whether the trail stays slick because the water is trapped in the gel, or because the molecules keep their shape as it dries. Either way, it is strange that something so wet can also hold a snail to a wall.",
+      "feeling": "curious",
+      "topic": "snail mucus",
+      "curious_next": "how a mucus trail dries out in the sun, and whether the slickness fades with it",
+      "time": "2026-12-18T03:24:23+00:00",
       "grew": ""
     }
   ]

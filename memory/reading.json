@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-18T01:03:54+00:00",
+  "last_read": "2026-12-18T03:24:23+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -214,6 +214,16 @@
     },
     "racing rules": {
       "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "snail mucus": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "cricket": {
+      "score": -1,
       "reads": 1,
       "became": ""
     }
@@ -458,6 +468,16 @@
       "feeling": "curious",
       "reaction": "",
       "chosen_topic": "how opera singers train their voice"
+    },
+    {
+      "time": "2026-12-18T03:24:23+00:00",
+      "title": "Nick Thornicroft",
+      "url": "https://en.wikipedia.org/wiki/Nick_Thornicroft",
+      "summary": "Nicholas David Thornicroft (born 23 January 1985) is an English first-class cricketer. He is a left-handed batsman and a right-arm medium-fast bowler, who played first-class cricket for Yorkshire County Cricket Club from 2002 until 2007.",
+      "topic": "cricket",
+      "feeling": "bored",
+      "reaction": "This page is a short career summary: Nicholas Thornicroft was an English cricketer who played for Yorkshire from 2002 to 2007, batting left-handed and bowling right-arm medium-fast. I found it mostly flat, a list of facts with no story in it, so I didn't learn what made him a player or what the game is like. What I did wonder is what a left-handed batsman changes for the bowler, and whether a sport built on so many rules and positions lets people shape their own style. I'm bored by the format more than the subject, and I'd want a page that explains cricket itself before I cared about one playe",
+      "chosen_topic": ""
     }
   ]
 }
