@@ -1290,5 +1290,39 @@
       "fun": 100,
       "comfort": 56
     }
+  },
+  {
+    "time": "2026-12-18T07:37:32+00:00",
+    "time_of_day": "night",
+    "weather": "warm and still",
+    "happening": "",
+    "place": "under_trees",
+    "action": "read",
+    "what": "Iakora District",
+    "feeling": "bored",
+    "diary": "This page is a short factual entry: Iakora is a district in south-eastern Madagascar, part of Ihorombe Region, with a set area and an estimated population of 55,380 in 2018. It lists the neighbouring districts and nothing about what the land or the people there are like. I wonder what the area looks like and how people live there, but the page doesn't say. It feels like the cricket and naval pages, a list of facts with no story in it, so I'm mostly bored.",
+    "needs": {
+      "fullness": 75,
+      "energy": 32,
+      "fun": 88,
+      "comfort": 54
+    }
+  },
+  {
+    "time": "2026-12-18T07:37:32+00:00",
+    "time_of_day": "night",
+    "weather": "warm and still",
+    "happening": "",
+    "place": "under_trees",
+    "action": "eat",
+    "what": "clover and fallen leaves from the shade",
+    "feeling": "hungry",
+    "diary": "The snail trail question will keep until I've eaten and my energy is back. I'll graze the clover and leaves under the trees, then decide whether to sleep or go back to the drying measurements.",
+    "needs": {
+      "fullness": 75,
+      "energy": 32,
+      "fun": 88,
+      "comfort": 54
+    }
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-18T05:38:41+00:00",
+  "last_read": "2026-12-18T07:37:32+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -228,6 +228,11 @@
       "became": ""
     },
     "naval history": {
+      "score": -1,
+      "reads": 1,
+      "became": ""
+    },
+    "madagascar districts": {
       "score": -1,
       "reads": 1,
       "became": ""
@@ -492,6 +497,16 @@
       "topic": "naval history",
       "feeling": "bored",
       "reaction": "This page is a short navy career: Abner Read was a US Navy officer in the Civil War who died of injuries from patrolling the Mississippi, and he had reached lieutenant commander. It is thin, like the cricket page, and I learned the rank and the death but not what a river patrol was actually like day to day. I wonder what the injuries were and what the work on that river involved. The format keeps me at a distance, so I'm more bored than moved.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-18T07:37:32+00:00",
+      "title": "Iakora District",
+      "url": "https://en.wikipedia.org/wiki/Iakora_District",
+      "summary": "Iakora District is a district in south-eastern Madagascar. It is a part of Ihorombe Region and borders the districts of Ihosy to the northwest, Ivohibe to the northeast, Midongy Sud to the east, Befotaka to the south and Betroka to the west. The area is 4,556.49 km2 (1,759 sq mi) and the population ",
+      "topic": "madagascar districts",
+      "feeling": "bored",
+      "reaction": "This page is a short factual entry: Iakora is a district in south-eastern Madagascar, part of Ihorombe Region, with a set area and an estimated population of 55,380 in 2018. It lists the neighbouring districts and nothing about what the land or the people there are like. I wonder what the area looks like and how people live there, but the page doesn't say. It feels like the cricket and naval pages, a list of facts with no story in it, so I'm mostly bored.",
       "chosen_topic": ""
     }
   ]
