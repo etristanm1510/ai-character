@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T14:37:21+00:00",
+  "last_browse": "2026-12-18T16:01:07+00:00",
   "month": "2026-12",
-  "searches_this_month": 79,
+  "searches_this_month": 80,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -653,6 +653,25 @@
       "curious_next": "how tuned mass dampers calm bridges in wind; Millennium footbridge lock-in",
       "time": "2026-12-18T14:37:21+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "how tuned mass dampers calm bridges in wind",
+      "searches": [
+        "tuned mass damper bridge wind vibration"
+      ],
+      "pages": [
+        {
+          "title": "Tuned mass damper",
+          "url": "https://en.wikipedia.org/wiki/Tuned_mass_damper"
+        }
+      ],
+      "found": "A tuned mass damper is a lightweight mass on springs and dampers, tuned to the frequency of the structure it sits on, so it soaks up energy that would otherwise build up as large swaying. Bridge studies show these work against wind-driven vortex shedding and flutter, and in one case a damper on a suspension bridge cut vibration peaks by a measured amount. Some designs go further: a bistable version, pendulums in the Akashi Kaikyō towers, and a water tank in Sydney Tower. Several papers say the damper's tuning can drift as wind and temperature change.",
+      "reaction": "I came in wanting to see how a bridge stays calm in wind, and the answer turned out to be a second, smaller mass that moves against the first. What surprised me is how much this is a trick of timing: the damper is pulled into a motion that is 180 degrees out of step with the structure, so it drains energy. I'm still not sure how the damper's tuning stays right when the wind changes speed, and the papers hint that it doesn't always. I'd like to know whether a pendulum in a tower feels like the same idea as a spring-mounted block.",
+      "feeling": "loved it",
+      "topic": "bridges and forces",
+      "curious_next": "how a damper's tuning drifts with wind and temperature; Akashi Kaikyō pendulums",
+      "time": "2026-12-18T16:01:07+00:00",
+      "grew": ""
     }
   ]
 }

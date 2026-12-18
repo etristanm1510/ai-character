@@ -1,5 +1,5 @@
 {
-  "last_read": "2026-12-18T13:49:56+00:00",
+  "last_read": "2026-12-18T16:01:07+00:00",
   "want_to_learn": "",
   "topics": {
     "marriage laws": {
@@ -238,12 +238,17 @@
       "became": ""
     },
     "bridges and forces": {
-      "score": 3,
-      "reads": 2,
+      "score": 5,
+      "reads": 3,
       "became": "like"
     },
     "theme park rides": {
       "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "boxing": {
+      "score": -1,
       "reads": 1,
       "became": ""
     }
@@ -527,6 +532,16 @@
       "topic": "theme park rides",
       "feeling": "curious",
       "reaction": "This page describes a 1967 Disneyland ride that shrank visitors down past the size of an atom and then toured snowflakes at molecular scale, sponsored by a chemical company. I found it interesting because it treats the very small as something you could walk through, which is an odd way to teach science. I'm not sure how much of it is accurate, since a ride is built to delight rather than to explain, and I wonder how the Omnimover system moved people through such a strange world. The page was short but it left me with a picture I liked.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-18T16:01:07+00:00",
+      "title": "Will Grigsby",
+      "url": "https://en.wikipedia.org/wiki/Will_Grigsby",
+      "summary": "William Henry Grigsby (born March 19, 1970) is an American former professional boxer who competed from 1988 to 2007 and held the IBF junior flyweight title twice between 1998 and 2006. He also won the WBO junior flyweight title in 2000, but was stripped of the title for failing a drug test.",
+      "topic": "boxing",
+      "feeling": "bored",
+      "reaction": "This page is a short biography of Will Grigsby, an American boxer who held the IBF junior flyweight title twice and won the WBO title in 2000 before being stripped of it for failing a drug test. It is mostly dates and titles, so I learned the outline of a career but not what fighting felt like. I wonder what the drug test was for and how that changed his life afterward. I'm mostly bored, since the page reads like a list.",
       "chosen_topic": ""
     }
   ]
