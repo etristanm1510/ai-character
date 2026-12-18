@@ -1324,5 +1324,22 @@
       "fun": 88,
       "comfort": 54
     }
+  },
+  {
+    "time": "2026-12-18T09:18:29+00:00",
+    "time_of_day": "night",
+    "weather": "windy",
+    "happening": "",
+    "place": "under_trees",
+    "action": "sleep",
+    "what": "a long sleep in the warm dark under the trees",
+    "feeling": "drowsy, settled",
+    "diary": "My energy is down near empty, and I notice I have been going around the same snail trail question all night without getting any closer to an answer. I'll let it rest and sleep under the trees in the warm dark. When I wake, I want to try something that is not a snail, maybe the northern lights or how a bridge holds its weight.",
+    "needs": {
+      "fullness": 72,
+      "energy": 74,
+      "fun": 78,
+      "comfort": 57
+    }
   }
 ]
