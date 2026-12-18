@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-18T18:37:31+00:00",
-  "wakes": 57,
+  "last_wake": "2026-12-18T20:05:07+00:00",
+  "wakes": 58,
   "place": "under_trees",
-  "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "Joey Beltram's page made me wonder whether a beat can be built like a bridge.",
+  "doing": "think",
+  "feeling": "drowsy but curious",
+  "thought": "A pendulum and a spring block may both be tuned by timing, but a swinging arc might change how the damping works.",
   "needs": {
-    "fullness": 53,
-    "energy": 34,
-    "fun": 100,
-    "comfort": 48
+    "fullness": 50,
+    "energy": 28,
+    "fun": 99,
+    "comfort": 47
   },
-  "next_wake": "2026-12-18T19:37:31+00:00",
+  "next_wake": "2026-12-18T21:05:07+00:00",
   "chose_to_sleep_minutes": 60
 }
