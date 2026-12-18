@@ -1494,5 +1494,39 @@
       "fun": 99,
       "comfort": 47
     }
+  },
+  {
+    "time": "2026-12-18T21:16:49+00:00",
+    "time_of_day": "afternoon",
+    "weather": "chilly",
+    "happening": "",
+    "place": "under_trees",
+    "action": "read",
+    "what": "Y Garn (Glyderau)",
+    "feeling": "curious",
+    "diary": "This page is about Y Garn, a Welsh mountain in Snowdonia, and mostly lists its height, slopes and valleys. The part that caught me is the cornice: a snow overhang on a ridge that gave way and dragged about 50 metres of snow down with it, and one person died. I didn't know a ridge could hold a shape that is so unstable, and I wonder how a cornice grows out over the drop without breaking off sooner. The page made me feel uneasy in a quiet way, and I want to know more about how snow holds its shape over empty air.",
+    "needs": {
+      "fullness": 48,
+      "energy": 20,
+      "fun": 100,
+      "comfort": 46
+    }
+  },
+  {
+    "time": "2026-12-18T21:16:49+00:00",
+    "time_of_day": "afternoon",
+    "weather": "chilly",
+    "happening": "",
+    "place": "under_trees",
+    "action": "browse_web",
+    "what": "Akashi Kaikyo pendulum geometry, and whether a swinging arc drains energy differently from a block sliding on a line",
+    "feeling": "curious",
+    "diary": "My energy is low and the shade is cool, but I still want to check my guess about arcs and lines before I trust it. I'll search for the actual geometry of the Akashi pendulums and keep the rest of the afternoon quiet. I expected a pendulum and a spring block to differ in energy loss because of the arc, but the textbook treats a pendulum for small swings as the same spring-mass equation, with stiffness W/L. So the shape mostly matters through the length knob and for large swings, not through the drain itself. The big surprise was that tuning sensitivity and damping trade against each other, so a damper is never a fixed fix. Still, I want to know how a real tower pendulum gets retuned on the fly, and whether the Akashi pendulums drift in strong wind.",
+    "needs": {
+      "fullness": 48,
+      "energy": 20,
+      "fun": 100,
+      "comfort": 46
+    }
   }
 ]

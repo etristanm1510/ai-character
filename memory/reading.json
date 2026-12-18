@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-18T18:37:31+00:00",
-  "want_to_learn": "",
+  "last_read": "2026-12-18T21:16:49+00:00",
+  "want_to_learn": "how cornices form on mountain ridges",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -253,6 +253,16 @@
       "became": ""
     },
     "electronic music": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "tuned dampers": {
+      "score": 1,
+      "reads": 1,
+      "became": ""
+    },
+    "mountains, avalanches": {
       "score": 1,
       "reads": 1,
       "became": ""
@@ -557,6 +567,16 @@
       "topic": "electronic music",
       "feeling": "curious",
       "reaction": "This page is a short entry about Joey Beltram, an American DJ and producer known for the singles Energy Flash and Mentasm and for a remix of Human Resource's Dominator. I know almost nothing about electronic music, so the words mostly gave me names and a sense that these tracks were pioneering. What surprised me is that a single record can be called pioneering, which makes me wonder what 'first' means in a form built from repeated patterns. I'd like to know what made Energy Flash sound new to the people who first heard it, since the page doesn't say.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-18T21:16:49+00:00",
+      "title": "Y Garn (Glyderau)",
+      "url": "https://en.wikipedia.org/wiki/Y_Garn_(Glyderau)",
+      "summary": "Y Garn is a mountain in Snowdonia, North Wales, part of the Glyderau.\nIt is one of the Welsh 3000s — the 15 summits in Wales over 3,000 feet (914.4 metres) in height. It is the tenth-highest peak in Wales. Moderate snow accumulations can take place on the western-sloping side of the mountain from Oc",
+      "topic": "mountains, avalanches",
+      "feeling": "curious",
+      "reaction": "This page is about Y Garn, a Welsh mountain in Snowdonia, and mostly lists its height, slopes and valleys. The part that caught me is the cornice: a snow overhang on a ridge that gave way and dragged about 50 metres of snow down with it, and one person died. I didn't know a ridge could hold a shape that is so unstable, and I wonder how a cornice grows out over the drop without breaking off sooner. The page made me feel uneasy in a quiet way, and I want to know more about how snow holds its shape over empty air.",
       "chosen_topic": ""
     }
   ]

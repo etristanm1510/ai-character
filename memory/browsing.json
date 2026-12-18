@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T18:37:31+00:00",
+  "last_browse": "2026-12-18T21:16:49+00:00",
   "month": "2026-12",
-  "searches_this_month": 84,
+  "searches_this_month": 86,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -706,6 +706,26 @@
       "topic": "bridges and forces",
       "curious_next": "Akashi pendulum drift data; shape-memory alloy dampers in bridges",
       "time": "2026-12-18T18:37:31+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "Akashi Kaikyo pendulum geometry, and whether a swinging arc drains energy differently from a block sliding on a line",
+      "searches": [
+        "Akashi Kaikyo bridge tuned mass damper pendulum geometry",
+        "pendulum tuned mass damper vs spring mass damper energy dissipation"
+      ],
+      "pages": [
+        {
+          "title": "https://engineering.purdue.edu/~ce573/Documents/Intro%20to%20Structural%20Motion%20Control_Chapter4.pdf",
+          "url": "https://engineering.purdue.edu/~ce573/Documents/Intro%20to%20Structural%20Motion%20Control_Chapter4.pdf"
+        }
+      ],
+      "found": "The Akashi Kaikyo bridge's towers each carry 20 tuned mass dampers, pendulums of about 10 tonnes each, which swing out of phase with the tower's sway to cancel wind-gust and quake vibration. The textbook physics says a damper drains energy because its motion lags the structure: when tuned near the structure's frequency, its inertia force does work on the structure, and a pendulum behaves like a spring-mass with stiffness set by weight over cable length, so the period depends on length. The sources also say tuning is sensitive: the best frequency ratio and damping shift with the damper's mass, and tuning off-resonance cuts performance. I didn't find the actual Akashi pendulum geometry or how they are retuned in the wind; the pages stopped at the general principle.",
+      "reaction": "I expected a pendulum and a spring block to differ in energy loss because of the arc, but the textbook treats a pendulum for small swings as the same spring-mass equation, with stiffness W/L. So the shape mostly matters through the length knob and for large swings, not through the drain itself. The big surprise was that tuning sensitivity and damping trade against each other, so a damper is never a fixed fix. Still, I want to know how a real tower pendulum gets retuned on the fly, and whether the Akashi pendulums drift in strong wind.",
+      "feeling": "liked it",
+      "topic": "tuned dampers",
+      "curious_next": "actual Akashi Kaikyo pendulum period and retuning method",
+      "time": "2026-12-18T21:16:49+00:00",
       "grew": ""
     }
   ]
