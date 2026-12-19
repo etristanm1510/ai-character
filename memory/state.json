@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-19T14:27:21+00:00",
-  "wakes": 69,
+  "last_wake": "2026-12-19T15:27:48+00:00",
+  "wakes": 70,
   "place": "under_trees",
-  "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "I want to know how much warning a damping trend really gives before a deck shows any motion.",
+  "doing": "eat",
+  "feeling": "hungry",
+  "thought": "My fullness is low and the rain has made the grass wet, so I should eat before I go back to the bridge question.",
   "needs": {
-    "fullness": 49,
-    "energy": 48,
-    "fun": 100,
-    "comfort": 40
+    "fullness": 82,
+    "energy": 44,
+    "fun": 94,
+    "comfort": 39
   },
-  "next_wake": "2026-12-19T15:27:21+00:00",
-  "chose_to_sleep_minutes": 60
+  "next_wake": "2026-12-19T15:57:48+00:00",
+  "chose_to_sleep_minutes": 30
 }
