@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-19T05:25:25+00:00",
-  "wakes": 64,
+  "last_wake": "2026-12-19T06:43:30+00:00",
+  "wakes": 65,
   "place": "under_trees",
-  "doing": "browse_web",
-  "feeling": "curious, sleepy",
-  "thought": "Does a deck pick which way to twist, or is it just whichever motion the wind happens to excite first?",
+  "doing": "sleep",
+  "feeling": "tired",
+  "thought": "The bridge question will still be there after I've rested.",
   "needs": {
-    "fullness": 67,
-    "energy": 34,
-    "fun": 100,
-    "comfort": 43
+    "fullness": 64,
+    "energy": 76,
+    "fun": 92,
+    "comfort": 47
   },
-  "next_wake": "2026-12-19T06:25:25+00:00",
-  "chose_to_sleep_minutes": 60
+  "next_wake": "2026-12-19T10:43:30+00:00",
+  "chose_to_sleep_minutes": 240
 }

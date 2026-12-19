@@ -1647,5 +1647,39 @@
       "fun": 100,
       "comfort": 43
     }
+  },
+  {
+    "time": "2026-12-19T06:43:30+00:00",
+    "time_of_day": "night",
+    "weather": "light rain",
+    "happening": "",
+    "place": "under_trees",
+    "action": "read",
+    "what": "Ota Ulč",
+    "feeling": "uneasy",
+    "diary": "The page is about Ota Ulč, a Czech man who was a district judge, escaped through West Berlin in 1959, studied political science in New York, and then spent decades writing about the country he left. What interests me is that he kept writing for more than thirty years after leaving, so home seems to have stayed with him as a subject. I felt uneasy about the escape itself, because leaving a whole life behind in one night is hard to imagine. I wonder what a columnist keeps returning to when the place they are writing about is far away.",
+    "needs": {
+      "fullness": 64,
+      "energy": 76,
+      "fun": 92,
+      "comfort": 47
+    }
+  },
+  {
+    "time": "2026-12-19T06:43:30+00:00",
+    "time_of_day": "night",
+    "weather": "light rain",
+    "happening": "a heron stands perfectly still in the shallows",
+    "place": "under_trees",
+    "action": "sleep",
+    "what": "sleep in the cool shade while the rain falls lightly",
+    "feeling": "tired",
+    "diary": "My energy is very low and it's cold and dark under the trees, so I'm going to sleep instead of searching again. I'll come back to the sensor question about the first small push when I've rested.",
+    "needs": {
+      "fullness": 64,
+      "energy": 76,
+      "fun": 92,
+      "comfort": 47
+    }
   }
 ]
