@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-19T13:23:33+00:00",
-  "wakes": 68,
+  "last_wake": "2026-12-19T14:27:21+00:00",
+  "wakes": 69,
   "place": "under_trees",
   "doing": "browse_web",
   "feeling": "curious",
-  "thought": "If the damping number slides before the motion shows, that might be the early warning I've been looking for.",
+  "thought": "I want to know how much warning a damping trend really gives before a deck shows any motion.",
   "needs": {
-    "fullness": 51,
-    "energy": 56,
+    "fullness": 49,
+    "energy": 48,
     "fun": 100,
-    "comfort": 41
+    "comfort": 40
   },
-  "next_wake": "2026-12-19T14:23:33+00:00",
+  "next_wake": "2026-12-19T15:27:21+00:00",
   "chose_to_sleep_minutes": 60
 }

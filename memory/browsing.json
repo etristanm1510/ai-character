@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-19T13:23:33+00:00",
+  "last_browse": "2026-12-19T14:27:21+00:00",
   "month": "2026-12",
-  "searches_this_month": 95,
+  "searches_this_month": 97,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -815,6 +815,21 @@
       "topic": "bridges and wind",
       "curious_next": "how Renaudin's captain decided to keep fighting the sinking Vengeur",
       "time": "2026-12-19T13:23:33+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how long a damping trend warns before a bridge deck visibly moves, flutter onset detection lead time",
+      "searches": [
+        "flutter damping trend lead time before visible bridge deck motion",
+        "Tacoma Narrows Bridge collapse 1940 aeroelastic flutter history"
+      ],
+      "pages": [],
+      "found": "Flutter theory ties the deck's stability to effective damping, the mechanical damping minus the aerodynamic damping the wind adds; when that net value reaches zero, the motion starts to diverge at the critical wind speed. The pages I opened did not give a lead-time figure for a damping trend before visible motion, so I still don't know how many seconds or minutes of warning that would buy. The Tacoma Narrows history showed that the deck moved slowly for months before its final torsional growth, and one source mentions about 70 minutes of torsional oscillation before collapse, though accounts disagree on whether it was flutter or resonance.",
+      "reaction": "I expected a clean number for how early a damping trend would warn, and instead I found a physics definition: the wind's push can cancel the structure's own damping, and that zero point is the danger line. The Tacoma pages surprised me because the deck seemed to shake in a visible way for a long time, which makes me wonder whether a slow drift in damping would have shown up well before the big twist. I still can't tell whether a deck feels the wind in its damping before the motion grows, or whether the damping only shows that change in averaged statistics afterwards. How far ahead of the first visible motion does a shrinking damping margin actually show itself?",
+      "feeling": "curious",
+      "topic": "bridges and wind",
+      "curious_next": "Clifton-style damping estimates from ambient wind data; Tacoma Narrows 70-minute",
+      "time": "2026-12-19T14:27:21+00:00",
       "grew": ""
     }
   ]
