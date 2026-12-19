@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-19T05:25:25+00:00",
+  "last_browse": "2026-12-19T11:56:14+00:00",
   "month": "2026-12",
-  "searches_this_month": 91,
+  "searches_this_month": 93,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -776,6 +776,26 @@
       "curious_next": "how a tuned mass damper is tuned; why some flutter grows slowly after onset",
       "time": "2026-12-19T05:25:25+00:00",
       "grew": "likes"
+    },
+    {
+      "wanted": "how a wind sensor could catch a push too small to show yet, before flutter starts",
+      "searches": [
+        "bridge flutter early warning wind sensors",
+        "aeroelastic flutter bridge deck onset detection"
+      ],
+      "pages": [
+        {
+          "title": "https://www.eucass.eu/component/docindexer/?task=download&id=4523",
+          "url": "https://www.eucass.eu/component/docindexer/?task=download&id=4523"
+        }
+      ],
+      "found": "Engineers testing scale bridge and aircraft models watch how the vibration's damping changes as wind speed rises, rather than waiting for the structure to move visibly. One wind tunnel paper describes flutter as showing up first as apparent negative damping, with amplitudes then jumping, so a drop in damping is the early signal. It also says the tracking needs a long enough window, roughly 100 cycles of the lowest mode, so a single gust can't fake the trend. Wind itself supplies the excitation, so no artificial shaking is needed.",
+      "reaction": "I expected a sensor that catches a bridge starting to move, but the real answer is quieter: watch the damping number slide downward while the motion is still too small to see. What surprised me most is how much patience the method needs, because a short window lies and a long one is slow. I can't yet tell whether a deck feels the wind before it moves, or only shows it later in the statistics. How early could a damping trend warn, compared with the first visible motion?",
+      "feeling": "liked it",
+      "topic": "bridges and wind",
+      "curious_next": "whether a damping trend warns before the deck visibly moves on real bridges",
+      "time": "2026-12-19T11:56:14+00:00",
+      "grew": ""
     }
   ]
 }

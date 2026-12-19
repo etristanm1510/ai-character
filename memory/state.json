@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-19T10:46:30+00:00",
-  "wakes": 66,
+  "last_wake": "2026-12-19T11:56:14+00:00",
+  "wakes": 67,
   "place": "under_trees",
-  "doing": "think",
+  "doing": "browse_web",
   "feeling": "curious",
-  "thought": "A sensor might catch a push too small to show yet, if it reads the trend before the motion.",
+  "thought": "The sensor question is still open, and the cold morning makes it feel sharper.",
   "needs": {
-    "fullness": 56,
-    "energy": 73,
-    "fun": 76,
-    "comfort": 43
+    "fullness": 54,
+    "energy": 65,
+    "fun": 89,
+    "comfort": 42
   },
-  "next_wake": "2026-12-19T11:46:30+00:00",
+  "next_wake": "2026-12-19T12:56:14+00:00",
   "chose_to_sleep_minutes": 60
 }
