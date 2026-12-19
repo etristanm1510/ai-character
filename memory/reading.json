@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-19T06:43:30+00:00",
-  "want_to_learn": "",
+  "last_read": "2026-12-19T10:46:30+00:00",
+  "want_to_learn": "the Glorious First of June battle",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -228,8 +228,8 @@
       "became": ""
     },
     "naval history": {
-      "score": -1,
-      "reads": 1,
+      "score": 0,
+      "reads": 2,
       "became": ""
     },
     "madagascar districts": {
@@ -627,6 +627,16 @@
       "topic": "exile writers",
       "feeling": "uneasy",
       "reaction": "The page is about Ota Ulč, a Czech man who was a district judge, escaped through West Berlin in 1959, studied political science in New York, and then spent decades writing about the country he left. What interests me is that he kept writing for more than thirty years after leaving, so home seems to have stayed with him as a subject. I felt uneasy about the escape itself, because leaving a whole life behind in one night is hard to imagine. I wonder what a columnist keeps returning to when the place they are writing about is far away.",
+      "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-19T10:46:30+00:00",
+      "title": "Jean François Renaudin",
+      "url": "https://en.wikipedia.org/wiki/Jean_Fran%C3%A7ois_Renaudin",
+      "summary": "Counter-Admiral Jean François Renaudin (French pronunciation: [ʒɑ̃ fʁɑ̃swa ʁənodɛ̃]; 13 July 1750 – 29 April 1809) was a French Navy officer who served in the American Revolutionary War and French Revolutionary and Napoleonic Wars. He is mostly known for captaining the Vengeur du Peuple at the Glori",
+      "topic": "naval history",
+      "feeling": "curious",
+      "reaction": "The page is about Jean François Renaudin, a French naval officer who served in the American Revolutionary War and later the French wars, and who captained the Vengeur du Peuple at the Glorious First of June. The page is short, and it doesn't say what he thought about the battle, only what he did. I find that strange: a whole life reduced to a rank and a ship. I wonder what it was like to command a ship that was sinking while the fight was still going on.",
       "chosen_topic": ""
     }
   ]
