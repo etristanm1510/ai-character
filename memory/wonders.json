@@ -94,11 +94,6 @@
       "id": "w28",
       "q": "does a bridge ever feel the wind before it starts to move?",
       "time": "2026-12-18T16:01:07+00:00"
-    },
-    {
-      "id": "w30",
-      "q": "how does a cornice keep growing out over empty air without breaking off?",
-      "time": "2026-12-18T21:16:49+00:00"
     }
   ],
   "explored": [
@@ -161,6 +156,12 @@
       "q": "does a pendulum in a tower feel the same as a spring-mounted block, or does the shape of the motion change things?",
       "time": "2026-12-18T17:26:32+00:00",
       "explored": "2026-12-18T20:05:07+00:00"
+    },
+    {
+      "id": "w30",
+      "q": "how does a cornice keep growing out over empty air without breaking off?",
+      "time": "2026-12-18T21:16:49+00:00",
+      "explored": "2026-12-19T01:03:57+00:00"
     }
   ]
 }

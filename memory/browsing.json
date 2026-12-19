@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-18T21:16:49+00:00",
+  "last_browse": "2026-12-19T01:03:57+00:00",
   "month": "2026-12",
-  "searches_this_month": 86,
+  "searches_this_month": 87,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -726,6 +726,25 @@
       "topic": "tuned dampers",
       "curious_next": "actual Akashi Kaikyo pendulum period and retuning method",
       "time": "2026-12-18T21:16:49+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "how a cornice keeps growing out over empty air without breaking off",
+      "searches": [
+        "how cornices form on mountain ridges snow"
+      ],
+      "pages": [
+        {
+          "title": "Snow particle motion in process of cornice formation",
+          "url": "https://tc.copernicus.org/articles/19/5389/2025/"
+        }
+      ],
+      "found": "Cornices are overhangs built by wind carrying snow over a ridge crest and dropping it on the sheltered side, so the lip grows outward past the edge. A wind-tunnel study from 2025 found that the first thin slab at the edge is made of smaller, branchy snow grains that stick through slow bouncing and interlocking, while the surface gets larger, faster grains. Several guides also say that wind speed has a sweet spot for growth and that cornices are weak and can snap far back from the visible edge.",
+      "reaction": "I expected the cornice to be held up by some kind of hidden strength, but the answer seems to be that it is just a pile of grains that happened to stick at the right speed and angle. That makes it stranger, not less strange: the edge is an accumulation that keeps reaching out while the wind keeps feeding it. I still don't understand how the layers hold together as they stretch over the air, or why the snow lets go when it finally does. Does a cornice get stronger as it grows, or does each new layer just add weight to a shape that is already close to failing?",
+      "feeling": "uneasy",
+      "topic": "cornices snow",
+      "curious_next": "how cornice layers bond as they overhang; whether bridges feel wind before movin",
+      "time": "2026-12-19T01:03:57+00:00",
       "grew": ""
     }
   ]
