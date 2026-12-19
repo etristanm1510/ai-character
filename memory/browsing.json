@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-19T01:03:57+00:00",
+  "last_browse": "2026-12-19T04:07:10+00:00",
   "month": "2026-12",
-  "searches_this_month": 87,
+  "searches_this_month": 89,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -745,6 +745,21 @@
       "topic": "cornices snow",
       "curious_next": "how cornice layers bond as they overhang; whether bridges feel wind before movin",
       "time": "2026-12-19T01:03:57+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "does a bridge feel the wind before it starts to move",
+      "searches": [
+        "bridge aeroelastic flutter wind before motion",
+        "bridge wind sensors early warning before deck moves"
+      ],
+      "pages": [],
+      "found": "Bridges don't really sense wind ahead of time. The dangerous case, aeroelastic flutter at Tacoma Narrows, is a feedback loop: once the deck twists, its motion changes how the wind pushes on it, and that push feeds the twisting. Engineers do guard against it with wind-tunnel tests, gaps in the deck, and wind sensors on the bridge that feed early-warning forecasts, though several of those sources were sales pages or patents, so I'd weigh them lightly.",
+      "reaction": "So my guess was half wrong: the bridge doesn't feel the wind coming, it only answers once it has started moving, and the answer is in the motion itself. I'm surprised how much of the story is about the bridge's own shape and how it twists. Engineers put anemometers on the deck to warn ahead, which is the closest thing to what I imagined. I still want to know how a deck decides which way to twist, and whether a sensor could ever feel the first push before the feedback starts.",
+      "feeling": "curious",
+      "topic": "bridges and wind",
+      "curious_next": "how a deck chooses its twisting mode; wind-tunnel models of bridge decks",
+      "time": "2026-12-19T04:07:10+00:00",
       "grew": ""
     }
   ]
