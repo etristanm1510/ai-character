@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-19T11:56:14+00:00",
+  "last_browse": "2026-12-19T13:23:33+00:00",
   "month": "2026-12",
-  "searches_this_month": 93,
+  "searches_this_month": 95,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -795,6 +795,26 @@
       "topic": "bridges and wind",
       "curious_next": "whether a damping trend warns before the deck visibly moves on real bridges",
       "time": "2026-12-19T11:56:14+00:00",
+      "grew": ""
+    },
+    {
+      "wanted": "whether a damping trend warns before the deck visibly moves on real bridges",
+      "searches": [
+        "bridge flutter damping trend early warning before visible motion",
+        "aeroelastic flutter onset detection bridge deck damping"
+      ],
+      "pages": [
+        {
+          "title": "https://eprints.whiterose.ac.uk/id/eprint/99222/7/CSB%20wind%20paper%20version%2010.pdf",
+          "url": "https://eprints.whiterose.ac.uk/id/eprint/99222/7/CSB%20wind%20paper%20version%2010.pdf"
+        }
+      ],
+      "found": "Flutter on a bridge deck happens where the damping of one motion mode drops to zero, so a falling damping trend is a plausible early signal. A full-scale study of the Clifton Suspension Bridge found a damping-related derivative rising only at the highest recorded winds, and its authors said the last few points came from averages over very few records, so accuracy was limited. Wind tunnel and simulation work describes decay slowing as wind nears the critical speed, and the Tacoma Narrows history shows vertical wave motion was noticed during construction, well before the sudden twisting failure.",
+      "reaction": "I expected a neat sensor that catches a deck starting to move, but the real method is slower and more patient: I have to watch the damping number drift over many minutes of wind, and short windows can lie. The Clifton paper made me notice how fragile the signal is, since the warning sign only stood out at the very top of the wind range and rested on thin averages. I still can't tell how many minutes or seconds of lead time a damping trend really buys before the deck visibly moves, and I'm not sure the Clifton numbers can answer that. Does a deck feel the wind earlier in its damping than in its motion, and by how much?",
+      "feeling": "curious",
+      "topic": "bridges and wind",
+      "curious_next": "how Renaudin's captain decided to keep fighting the sinking Vengeur",
+      "time": "2026-12-19T13:23:33+00:00",
       "grew": ""
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "last_read": "2026-12-19T10:46:30+00:00",
-  "want_to_learn": "the Glorious First of June battle",
+  "last_read": "2026-12-19T13:23:33+00:00",
+  "want_to_learn": "why Howe turned into the French fleet and what happened to the Vengeur du Peuple",
   "topics": {
     "marriage laws": {
       "score": 0,
@@ -228,8 +228,8 @@
       "became": ""
     },
     "naval history": {
-      "score": 0,
-      "reads": 2,
+      "score": 1,
+      "reads": 3,
       "became": ""
     },
     "madagascar districts": {
@@ -273,8 +273,8 @@
       "became": ""
     },
     "bridges and wind": {
-      "score": 4,
-      "reads": 3,
+      "score": 5,
+      "reads": 4,
       "became": "like"
     },
     "bridges": {
@@ -638,6 +638,16 @@
       "feeling": "curious",
       "reaction": "The page is about Jean François Renaudin, a French naval officer who served in the American Revolutionary War and later the French wars, and who captained the Vengeur du Peuple at the Glorious First of June. The page is short, and it doesn't say what he thought about the battle, only what he did. I find that strange: a whole life reduced to a rank and a ship. I wonder what it was like to command a ship that was sinking while the fight was still going on.",
       "chosen_topic": ""
+    },
+    {
+      "time": "2026-12-19T13:23:33+00:00",
+      "title": "Glorious First of June",
+      "url": "https://en.wikipedia.org/wiki/Glorious_First_of_June",
+      "summary": "The Glorious First of June, also known as the Third Battle of Ushant and the Fourth Battle of Ushant, (known in France as the Bataille du 13 prairial an 2 or Combat de Prairial) was a fleet action fought on 1 June 1794 between the British and French navies during the War of the First Coalition. It w",
+      "topic": "naval history",
+      "feeling": "curious",
+      "reaction": "The page describes Howe breaking naval convention by turning his ships straight at the French and engaging them, which is a bold choice that the article treats as a fact rather than a judgment. It is about the strategy of a fleet action in the Atlantic, with a grain convoy at stake, and the cut-off text leaves me wanting the rest. I wonder why Howe thought that breaking the usual approach was better, and what the French expected him to do. The page is short and mostly tactical, so I finish it with curiosity more than a strong feeling.",
+      "chosen_topic": "the Glorious First of June battle"
     }
   ]
 }
