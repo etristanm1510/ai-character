@@ -2,18 +2,18 @@
   "name": "Hoops",
   "pronouns": "they/them",
   "born": "2026-12-14T21:23:54+00:00",
-  "last_wake": "2026-12-19T04:07:10+00:00",
-  "wakes": 63,
+  "last_wake": "2026-12-19T05:25:25+00:00",
+  "wakes": 64,
   "place": "under_trees",
   "doing": "browse_web",
-  "feeling": "curious",
-  "thought": "A bridge that senses wind before it sways would be strange, and I want to know whether that is real or just my guess.",
+  "feeling": "curious, sleepy",
+  "thought": "Does a deck pick which way to twist, or is it just whichever motion the wind happens to excite first?",
   "needs": {
-    "fullness": 70,
-    "energy": 43,
-    "fun": 99,
-    "comfort": 44
+    "fullness": 67,
+    "energy": 34,
+    "fun": 100,
+    "comfort": 43
   },
-  "next_wake": "2026-12-19T05:07:10+00:00",
+  "next_wake": "2026-12-19T06:25:25+00:00",
   "chose_to_sleep_minutes": 60
 }

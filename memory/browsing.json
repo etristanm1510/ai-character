@@ -1,7 +1,7 @@
 {
-  "last_browse": "2026-12-19T04:07:10+00:00",
+  "last_browse": "2026-12-19T05:25:25+00:00",
   "month": "2026-12",
-  "searches_this_month": 89,
+  "searches_this_month": 91,
   "log": [
     {
       "wanted": "why things smell sweet near ponds, and what other creatures like to eat there",
@@ -761,6 +761,21 @@
       "curious_next": "how a deck chooses its twisting mode; wind-tunnel models of bridge decks",
       "time": "2026-12-19T04:07:10+00:00",
       "grew": ""
+    },
+    {
+      "wanted": "how a bridge deck chooses its twisting mode, and wind-tunnel models of bridge decks",
+      "searches": [
+        "bridge deck flutter torsional mode coupling wind",
+        "wind tunnel section model bridge deck flutter test"
+      ],
+      "pages": [],
+      "found": "Bridge decks don't really pick a twist; the mode that goes unstable is the one where wind-driven forces overpower the structure's damping, and that depends on the deck's shape and its angle to the wind. Streamlined decks tend toward coupled up-and-down plus twisting flutter, while bluff or deep sections are more prone to pure torsional flutter. Wind tunnel section models hang on springs, get disturbed, and are released: the motion decays below the critical speed and grows above it. A twin-box deck tested for the Çanakkale Bridge got a higher critical speed when tilted nose-up, which shows the angle matters.",
+      "reaction": "I expected the deck to be waiting for a signal, but it's more like a feedback loop: the wind pushes, the motion changes the push, and whichever mode gains energy first wins. So the answer to my bridge question is that there's no early sense of the wind, because the trouble lives in the motion itself. What I still wonder is how a sensor could ever catch a push that is too small to show yet, and why some decks grow their motion slowly instead of snapping over.",
+      "feeling": "loved it",
+      "topic": "bridges and wind",
+      "curious_next": "how a tuned mass damper is tuned; why some flutter grows slowly after onset",
+      "time": "2026-12-19T05:25:25+00:00",
+      "grew": "likes"
     }
   ]
 }
