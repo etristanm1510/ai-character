@@ -1,3 +1,13 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "g1",
+      "time": "2026-12-19T15:58:20+00:00",
+      "kind": "poem",
+      "title": "Damping",
+      "text": "The wind leans on the oak / and the oak leans back, / a little less each time. / Nothing is pushed all the way over. / The push goes out of the branches / the way heat goes out of a stone, / and the swing comes slowly to rest / while the trees keep standing.",
+      "pixels": null,
+      "status": "kept"
+    }
+  ]
 }

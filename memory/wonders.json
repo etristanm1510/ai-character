@@ -1,11 +1,6 @@
 {
   "open": [
     {
-      "id": "w2",
-      "q": "why do stories change names when their focus shifts",
-      "time": "2026-12-15T00:38:12+00:00"
-    },
-    {
       "id": "w3",
       "q": "how does a snowflake get its shape",
       "time": "2026-12-15T05:54:25+00:00"
@@ -99,6 +94,11 @@
       "id": "w32",
       "q": "how long does a cut forest take to look old again?",
       "time": "2026-12-19T15:27:48+00:00"
+    },
+    {
+      "id": "w33",
+      "q": "why does a poem feel finished before its last line?",
+      "time": "2026-12-19T15:58:20+00:00"
     }
   ],
   "explored": [
