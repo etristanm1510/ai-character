@@ -142,8 +142,8 @@ def gallery_context(gallery):
     if not works:
         lines.append("- empty so far. You can choose create whenever you feel like making something real.")
     for w in works[-8:]:
-        extra = {"kept": "", "offered": f" (offered for sale at ${w['offer']['price']:.2f}, waiting for Emilio)",
-                 "sold": f" (SOLD for ${w.get('sold_for', 0):.2f})", "not for sale": " (Emilio decided not to sell it)"}[w["status"]]
+        extra = {"kept": "", "offered": f" (offered for sale at ${(w.get('offer') or {}).get('price', 0):.2f}, waiting for Emilio)",
+                 "sold": f" (SOLD for ${w.get('sold_for', 0):.2f})", "not for sale": " (Emilio decided not to sell it)"}.get(w["status"], "")
         lines.append(f'- id {w["id"]}: {w["kind"]} "{w["title"]}"{extra}')
     return "\n".join(lines)
 
